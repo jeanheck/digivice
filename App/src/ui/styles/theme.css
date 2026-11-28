@@ -321,10 +321,10 @@
   --color-danger-muted: #881337;
   --color-danger-surface: #1a0a0f;
 
-  --color-highlight: #bbbbbb;
+  --color-highlight: #ffffff;
   --color-highlight-bright: #ffffff;
-  --color-highlight-surface: rgb(153 153 153 / 0.15);
-  --color-highlight-border: rgb(187 187 187 / 0.8);
+  --color-highlight-surface: rgb(255 255 255 / 0.2);
+  --color-highlight-border: rgb(255 255 255 / 0.85);
 
   --color-price: #bbbbbb;
   --color-exclusive: #9ca3af;
@@ -357,7 +357,7 @@
   --pin-hover-filter: grayscale(1) brightness(1.5);
   --pin-active-filter: grayscale(1) brightness(1.5)
     drop-shadow(0 0 4px rgba(200, 200, 200, 0.65));
-  --auction-pulse-rgb: 200, 200, 200;
+  --auction-pulse-rgb: 255, 255, 255;
 
   --color-stat-base: #ffffff;
   --stat-base-outline: none;
