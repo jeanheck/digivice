@@ -78,18 +78,22 @@ export class MapService {
     return MapRepository.getMapById(id).theme ?? "asuka";
   }
 
-  public static resolveEffectiveTheme(mapId: string, previousMapId: string): MapTheme {
+  public static resolveEffectiveTheme(
+    mapId: string,
+    previousMapId: string,
+    lastConcreteTheme: MapTheme | null = null,
+  ): MapTheme {
     const currentTheme = this.getThemeByMapId(mapId);
     if (currentTheme !== "previousMap") {
       return currentTheme;
     }
 
     const previousTheme = this.getThemeByMapId(previousMapId);
-    if (previousTheme === "previousMap") {
-      return "asuka";
+    if (previousTheme !== "previousMap") {
+      return previousTheme;
     }
 
-    return previousTheme;
+    return lastConcreteTheme ?? "asuka";
   }
 
   public static getImageNameByMapId(id: string): string | null {
