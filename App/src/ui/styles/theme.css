@@ -17,10 +17,10 @@
   --color-danger-muted: #881337;
   --color-danger-surface: #1a0a0f;
 
-  --color-highlight: #00aaff;
-  --color-highlight-bright: #00aaff;
-  --color-highlight-surface: rgb(0 119 255 / 0.15);
-  --color-highlight-border: rgb(0 170 255 / 0.8);
+  --color-highlight: #22d3ee;
+  --color-highlight-bright: #22d3ee;
+  --color-highlight-surface: rgb(34 211 238 / 0.15);
+  --color-highlight-border: rgb(34 211 238 / 0.8);
 
   --color-price: #fbbf24;
   --color-exclusive: #d8b4fe;
@@ -37,15 +37,15 @@
 
   --color-req-met: #34d399;
 
-  --color-journal-emerald: #34d399;
-  --color-journal-emerald-border: #065f46;
-  --color-journal-emerald-hover: rgb(6 78 59 / 0.3);
-  --color-journal-cyan: #22d3ee;
-  --color-journal-cyan-border: #155e75;
-  --color-journal-cyan-hover: rgb(8 51 68 / 0.3);
-  --color-journal-teal: #2dd4bf;
-  --color-journal-teal-border: #115e59;
-  --color-journal-teal-hover: rgb(19 78 74 / 0.3);
+  --color-journal-emerald: #38bdf8;
+  --color-journal-emerald-border: #075985;
+  --color-journal-emerald-hover: rgb(12 74 110 / 0.3);
+  --color-journal-cyan: #38bdf8;
+  --color-journal-cyan-border: #075985;
+  --color-journal-cyan-hover: rgb(12 74 110 / 0.3);
+  --color-journal-teal: #38bdf8;
+  --color-journal-teal-border: #075985;
+  --color-journal-teal-hover: rgb(12 74 110 / 0.3);
   --color-journal-sky: #38bdf8;
   --color-journal-sky-border: #075985;
   --color-journal-sky-hover: rgb(12 74 110 / 0.3);
@@ -77,10 +77,10 @@
   --color-danger-muted: #881337;
   --color-danger-surface: #1a0a0f;
 
-  --color-highlight: #00aaff;
-  --color-highlight-bright: #00aaff;
-  --color-highlight-surface: rgb(0 119 255 / 0.15);
-  --color-highlight-border: rgb(0 170 255 / 0.8);
+  --color-highlight: #22d3ee;
+  --color-highlight-bright: #22d3ee;
+  --color-highlight-surface: rgb(34 211 238 / 0.15);
+  --color-highlight-border: rgb(34 211 238 / 0.8);
 
   --color-price: #fbbf24;
   --color-exclusive: #d8b4fe;
@@ -97,15 +97,15 @@
 
   --color-req-met: #34d399;
 
-  --color-journal-emerald: #34d399;
-  --color-journal-emerald-border: #065f46;
-  --color-journal-emerald-hover: rgb(6 78 59 / 0.3);
-  --color-journal-cyan: #22d3ee;
-  --color-journal-cyan-border: #155e75;
-  --color-journal-cyan-hover: rgb(8 51 68 / 0.3);
-  --color-journal-teal: #2dd4bf;
-  --color-journal-teal-border: #115e59;
-  --color-journal-teal-hover: rgb(19 78 74 / 0.3);
+  --color-journal-emerald: #38bdf8;
+  --color-journal-emerald-border: #075985;
+  --color-journal-emerald-hover: rgb(12 74 110 / 0.3);
+  --color-journal-cyan: #38bdf8;
+  --color-journal-cyan-border: #075985;
+  --color-journal-cyan-hover: rgb(12 74 110 / 0.3);
+  --color-journal-teal: #38bdf8;
+  --color-journal-teal-border: #075985;
+  --color-journal-teal-hover: rgb(12 74 110 / 0.3);
   --color-journal-sky: #38bdf8;
   --color-journal-sky-border: #075985;
   --color-journal-sky-hover: rgb(12 74 110 / 0.3);

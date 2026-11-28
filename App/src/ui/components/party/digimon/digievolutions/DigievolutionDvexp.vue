@@ -20,12 +20,8 @@ const progressPercentage = computed(() => {
 
 <template>
   <div
-    class="relative w-full h-[15px] hd:h-[20px] rounded overflow-hidden shadow-inner flex items-center justify-center border-2"
-    :class="
-      isActiveDigievolution
-        ? 'border-[#00154a] bg-orange-600/35'
-        : 'border-frame bg-accent/25'
-    "
+    class="relative w-full h-[15px] hd:h-[20px] rounded overflow-hidden shadow-inner flex items-center justify-center border-2 border-[#00154a]"
+    :class="isActiveDigievolution ? 'bg-orange-600/35' : 'bg-accent/25'"
   >
     <div
       class="absolute left-0 top-0 h-full transition-all duration-500"

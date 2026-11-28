@@ -13,7 +13,7 @@ function onClick(): void {
 
 <template>
   <div
-    class="w-20 h-6 bg-surface-deep border-2 border-frame rounded flex items-center justify-center cursor-pointer hover:bg-panel transition-colors"
+    class="w-20 h-6 bg-surface-deep border-2 border-[#00154a] rounded flex items-center justify-center cursor-pointer hover:bg-panel transition-colors"
     @click="onClick"
     @mouseenter="emit('showTooltip', $event)"
     @mousemove="emit('moveTooltip', $event)"
