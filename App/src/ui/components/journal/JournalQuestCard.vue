@@ -153,7 +153,8 @@ const onClick = () => {
       :class="{
         'text-highlight': quest.isDone && isMainDisplayMode,
         'text-success': quest.isDone && !isMainDisplayMode,
-        'text-ink-muted/70': !quest.isDone,
+        'text-yellow-300': !quest.isDone && isMainDisplayMode,
+        'text-ink-muted/70': !quest.isDone && !isMainDisplayMode,
         'opacity-50': !isMainDisplayMode && (quest.isDone || quest.isLocked || quest.isUnavailable),
       }"
     >

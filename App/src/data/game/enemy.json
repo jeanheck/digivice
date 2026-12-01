@@ -8078,7 +8078,7 @@
     "exp": 236,
     "bits": 460,
     "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "techniqueId": "iceRain",
     "memoryId": 409,
     "groupId": 160,
     "locations": [
@@ -9166,7 +9166,7 @@
     "exp": 221,
     "bits": 450,
     "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "techniqueId": "grandWave",
     "memoryId": 427,
     "groupId": 179,
     "drops": [
@@ -9326,7 +9326,7 @@
     "exp": 239,
     "bits": 480,
     "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "techniqueId": "darkElemental",
     "memoryId": 429,
     "groupId": 181,
     "drops": [
@@ -14712,7 +14712,7 @@
     "spdDown": "Yes",
     "canEscape": false,
     "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "techniqueId": "grandWave",
     "memoryId": 427,
     "groupId": 19
   },
@@ -14751,7 +14751,7 @@
     "spdDown": "Yes",
     "canEscape": false,
     "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "techniqueId": "iceRain",
     "memoryId": 409,
     "groupId": 19
   },
@@ -14985,7 +14985,7 @@
     "spdDown": "Yes",
     "canEscape": false,
     "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "techniqueId": "darkElemental",
     "memoryId": 429,
     "groupId": 21
   },
@@ -17676,7 +17676,7 @@
     "spdDown": "Yes",
     "canEscape": false,
     "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "techniqueId": "iceRain",
     "memoryId": 409,
     "groupId": 244
   },

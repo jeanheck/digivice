@@ -664,9 +664,9 @@
         "groupId": 18
       }
     ],
-    "exp": 0,
-    "dvexp": 0,
-    "bit": 0
+    "exp": 705,
+    "dvexp": 46,
+    "bit": 1430
   },
   "iceWitch": {
     "type": "npc",

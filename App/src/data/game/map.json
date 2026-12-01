@@ -3260,7 +3260,7 @@
     ]
   },
   "02AE": {
-    "imageName": "Suzaku UG Lake Amaterasu",
+    "imageName": "Zhu Que UG Lake",
     "theme": "amaterasu",
     "worldLocation": {
       "x": 60.5,
@@ -3288,7 +3288,12 @@
           "y": 40
         }
       }
-    ]
+    ],
+    "enemies": {
+      "walking": [
+        "195"
+      ]
+    }
   },
   "02E9": {
     "imageName": "Circuit Board",
@@ -3568,8 +3573,8 @@
       {
         "id": "iceWitch",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 21,
+          "y": 65
         },
         "labelPlacement": "below"
       }
@@ -3591,8 +3596,8 @@
       {
         "id": "fireKnight",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 45,
+          "y": 74
         },
         "labelPlacement": "below"
       }
@@ -3616,8 +3621,8 @@
       {
         "id": "darkKnight",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 19,
+          "y": 23
         },
         "labelPlacement": "below"
       }
