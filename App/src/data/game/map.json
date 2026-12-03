@@ -2920,7 +2920,8 @@
     "enemies": {
       "walking": [
         "132",
-        "130"
+        "130",
+        "164"
       ],
       "fishing": [
         "217",
@@ -2991,20 +2992,30 @@
       {
         "id": "patrol1WestWireForestAmaterasu",
         "coordinates": {
-          "x": 30,
-          "y": 50
+          "x": 49,
+          "y": 18
         },
         "labelPlacement": "below"
       },
       {
         "id": "patrol2WestWireForestAmaterasu",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 51,
+          "y": 80
         },
         "labelPlacement": "below"
       }
-    ]
+    ],
+    "enemies": {
+      "walking": [
+        "130",
+        "132"
+      ],
+      "kickingTree": [
+        "517",
+        "136"
+      ]
+    }
   },
   "0291": {
     "imageName": "East Wire Forest Amaterasu",
@@ -3131,8 +3142,8 @@
       {
         "id": "patrolWindPrairieAmaterasu",
         "coordinates": {
-          "x": 40,
-          "y": 50
+          "x": 80,
+          "y": 82
         },
         "labelPlacement": "below"
       }
@@ -3641,6 +3652,7 @@
     "theme": "undefined",
     "enemies": {
       "walking": [
+        "160",
         "161"
       ]
     }

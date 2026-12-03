@@ -4153,6 +4153,12 @@
           "walking",
           "kickingTree"
         ]
+      },
+      {
+        "id": "0290",
+        "sources": [
+          "walking"
+        ]
       }
     ]
   },
@@ -4274,6 +4280,12 @@
       },
       {
         "id": "02AA",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "0290",
         "sources": [
           "walking"
         ]
@@ -5927,6 +5939,15 @@
     "locations": [
       {
         "id": "02DB",
+        "sources": [
+          "walking"
+        ],
+        "mainQuestAvailabilityWindow": {
+          "starts": 102
+        }
+      },
+      {
+        "id": "02DA",
         "sources": [
           "walking"
         ],

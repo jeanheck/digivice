@@ -1212,8 +1212,8 @@
             "groupId": 225
           }
         ],
-        "exp": null,
-        "dvexp": null,
+        "exp": 641,
+        "dvexp": 42,
         "bit": 1220
       }
     },
@@ -1240,8 +1240,8 @@
             "groupId": 226
           }
         ],
-        "exp": null,
-        "dvexp": null,
+        "exp": 638,
+        "dvexp": 42,
         "bit": 1145
       }
     },
@@ -1264,8 +1264,8 @@
             "groupId": 227
           }
         ],
-        "exp": null,
-        "dvexp": null,
+        "exp": 342,
+        "dvexp": 34,
         "bit": 725
       }
     },
@@ -1292,8 +1292,8 @@
             "groupId": 228
           }
         ],
-        "exp": null,
-        "dvexp": null,
+        "exp": 524,
+        "dvexp": 35,
         "bit": 990
       }
     },
@@ -1320,8 +1320,8 @@
             "groupId": 229
           }
         ],
-        "exp": null,
-        "dvexp": null,
+        "exp": 533,
+        "dvexp": 35,
         "bit": 1110
       }
     },
@@ -1344,8 +1344,8 @@
             "groupId": 230
           }
         ],
-        "exp": null,
-        "dvexp": null,
+        "exp": 357,
+        "dvexp": 35,
         "bit": 715
       }
     },
@@ -1372,8 +1372,8 @@
             "groupId": 231
           }
         ],
-        "exp": null,
-        "dvexp": null,
+        "exp": 523,
+        "dvexp": 35,
         "bit": 1050
       }
     },
@@ -1396,8 +1396,8 @@
             "groupId": 232
           }
         ],
-        "exp": null,
-        "dvexp": null,
+        "exp": 361,
+        "dvexp": 36,
         "bit": 680
       }
     },
@@ -1424,8 +1424,8 @@
             "groupId": 233
           }
         ],
-        "exp": null,
-        "dvexp": null,
+        "exp": 35,
+        "dvexp": 544,
         "bit": 1110
       }
     },
