@@ -4210,5 +4210,41 @@
         "quantity": 1
       }
     ]
+  },
+  "completeDefenseFolder1": {
+    "level": 4,
+    "cards": []
+  },
+  "completeOffenseFolder1": {
+    "level": 4,
+    "cards": []
+  },
+  "criticalHitFolder1": {
+    "level": 4,
+    "cards": []
+  },
+  "outAttackFolder1": {
+    "level": 4,
+    "cards": []
+  },
+  "brownProgramFolder1": {
+    "level": 4,
+    "cards": []
+  },
+  "crueltyFolder1": {
+    "level": 4,
+    "cards": []
+  },
+  "energizedFolder1": {
+    "level": 4,
+    "cards": []
+  },
+  "wingedHopeFolder1": {
+    "level": 4,
+    "cards": []
+  },
+  "digimonCrowdFolder1": {
+    "level": 4,
+    "cards": []
   }
 }

@@ -288,9 +288,19 @@ Same MapId `0x0700` / Prev `0x0200` in both series. Other deltas first→second:
 | `52` | alice | mid-battle |
 | `54` | nakano | mid-battle |
 | `55` | haruka | `haruka-card-battle-first.bin` (Prev `0x0261`, 2026-11-09) |
+| `71` | patrol2WestWireForestAmaterasu | `west-wire-forest-amaterasu-trooper-2-card-battle.bin` (Prev `0x0290`, 2026-12-02) |
+| `73` | patrol1WestWireForestAmaterasu | `west-wire-forest-amaterasu-trooper-1-card-battle.bin` (Prev `0x0290`, 2026-12-02) |
+| `87` | patrolWindPrairieAmaterasu | `wind-prairie-amaterasu-trooper-card-battle.bin` (Prev `0x0298`, 2026-12-02) |
+| `89` | patrolKickingForestAmaterasu | `kicking-forest-amaterasu-trooper-card-battle.bin` (Prev `0x0299`, 2026-12-02) |
+| `91` | patrolBulkSwampAmaterasu | `bulk-swamp-amaterasu-trooper-card-battle.bin` (Prev `0x02A1`, 2026-12-02) |
+| `93` | patrolBulkBridgeAmaterasu | `bulk-bridge-amaterasu-trooper-card-battle.bin` (Prev `0x02A2`, 2026-12-02) |
+| `95` | patrolTranquilSwampAmaterasu | `tranquil-swamp-amaterasu-trooper-card-battle.bin` (Prev `0x02A4`, 2026-12-02) |
+| `97` | patrol1ZhuQueCity | `zhu-que-city-amaterasu-trooper-1-card-battle.bin` (Prev `0x02AB`, 2026-12-02) |
+| `99` | patrol2ZhuQueCity | `zhu-que-city-amaterasu-trooper-2-card-battle.bin` (Prev `0x02AB`, 2026-12-02) |
 
-Sources: early card-battle / Duel Island / tamer mid-battle snaps (2026-08/09).
-All non-Genji `cardBattles.second.id` are **`null`** until re-snap.
+Sources: early card-battle / Duel Island / tamer mid-battle snaps (2026-08/09);
+Amaterasu troopers (2026-12-02). All non-Genji `cardBattles.second.id` are
+**`null`** until re-snap.
 
 **Secondary field `0x4B420` (Int32):** varies by fight (Genji first `0`, second `13`;
 other series often `35`). Not the config id.

@@ -1193,6 +1193,17 @@
   },
   "patrol1WestWireForestAmaterasu": {
     "locationId": "0290",
+    "cardBattles": {
+      "first": {
+        "id": 73,
+        "charismaRequired": {
+          "min": 630,
+          "max": 989
+        },
+        "folderId": "completeOffenseFolder1",
+        "boosterId": 527
+      }
+    },
     "digimonBattles": {
       "first": {
         "charismaRequired": {
@@ -1221,6 +1232,17 @@
   },
   "patrol2WestWireForestAmaterasu": {
     "locationId": "0290",
+    "cardBattles": {
+      "first": {
+        "id": 71,
+        "charismaRequired": {
+          "min": 630,
+          "max": 989
+        },
+        "folderId": "completeDefenseFolder1",
+        "boosterId": 527
+      }
+    },
     "digimonBattles": {
       "first": {
         "charismaRequired": {
@@ -1249,6 +1271,17 @@
   },
   "patrolWindPrairieAmaterasu": {
     "locationId": "0298",
+    "cardBattles": {
+      "first": {
+        "id": 87,
+        "charismaRequired": {
+          "min": 630,
+          "max": 989
+        },
+        "folderId": "criticalHitFolder1",
+        "boosterId": 528
+      }
+    },
     "digimonBattles": {
       "first": {
         "charismaRequired": {
@@ -1273,6 +1306,17 @@
   },
   "patrolKickingForestAmaterasu": {
     "locationId": "0299",
+    "cardBattles": {
+      "first": {
+        "id": 89,
+        "charismaRequired": {
+          "min": 630,
+          "max": 989
+        },
+        "folderId": "outAttackFolder1",
+        "boosterId": 528
+      }
+    },
     "digimonBattles": {
       "first": {
         "charismaRequired": {
@@ -1301,6 +1345,17 @@
   },
   "patrolBulkSwampAmaterasu": {
     "locationId": "02A1",
+    "cardBattles": {
+      "first": {
+        "id": 91,
+        "charismaRequired": {
+          "min": 492,
+          "max": 989
+        },
+        "folderId": "crueltyFolder1",
+        "boosterId": 529
+      }
+    },
     "digimonBattles": {
       "first": {
         "charismaRequired": {
@@ -1329,6 +1384,17 @@
   },
   "patrolBulkBridgeAmaterasu": {
     "locationId": "02A2",
+    "cardBattles": {
+      "first": {
+        "id": 93,
+        "charismaRequired": {
+          "min": 492,
+          "max": 989
+        },
+        "folderId": "brownProgramFolder1",
+        "boosterId": 529
+      }
+    },
     "digimonBattles": {
       "first": {
         "charismaRequired": {
@@ -1353,6 +1419,17 @@
   },
   "patrolTranquilSwampAmaterasu": {
     "locationId": "02A4",
+    "cardBattles": {
+      "first": {
+        "id": 95,
+        "charismaRequired": {
+          "min": 492,
+          "max": 989
+        },
+        "folderId": "energizedFolder1",
+        "boosterId": 530
+      }
+    },
     "digimonBattles": {
       "first": {
         "charismaRequired": {
@@ -1381,6 +1458,17 @@
   },
   "patrol1ZhuQueCity": {
     "locationId": "02AB",
+    "cardBattles": {
+      "first": {
+        "id": 97,
+        "charismaRequired": {
+          "min": 492,
+          "max": 989
+        },
+        "folderId": "digimonCrowdFolder1",
+        "boosterId": 526
+      }
+    },
     "digimonBattles": {
       "first": {
         "charismaRequired": {
@@ -1405,6 +1493,17 @@
   },
   "patrol2ZhuQueCity": {
     "locationId": "02AB",
+    "cardBattles": {
+      "first": {
+        "id": 99,
+        "charismaRequired": {
+          "min": 492,
+          "max": 989
+        },
+        "folderId": "wingedHopeFolder1",
+        "boosterId": 530
+      }
+    },
     "digimonBattles": {
       "first": {
         "charismaRequired": {
