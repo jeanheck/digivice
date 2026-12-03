@@ -6163,7 +6163,7 @@
     "dvexp": 44,
     "exp": 222,
     "bits": 610,
-    "regularAttackId": "noElement",
+    "regularAttackId": "fireElement",
     "techniqueId": "none",
     "memoryId": 60,
     "groupId": 127,
@@ -6176,6 +6176,12 @@
       },
       {
         "id": "028C",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "028D",
         "sources": [
           "walking"
         ]
@@ -17384,7 +17390,7 @@
     "defDown": "Yes",
     "spdDown": "Yes",
     "canEscape": false,
-    "regularAttackId": "noElement",
+    "regularAttackId": "fireElement",
     "techniqueId": "none",
     "memoryId": 60,
     "groupId": 240
@@ -18086,7 +18092,7 @@
     "defDown": "Yes",
     "spdDown": "Yes",
     "canEscape": false,
-    "regularAttackId": "noElement",
+    "regularAttackId": "fireElement",
     "techniqueId": "none",
     "memoryId": 60,
     "groupId": 248
