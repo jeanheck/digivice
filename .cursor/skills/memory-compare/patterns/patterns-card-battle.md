@@ -297,10 +297,19 @@ Same MapId `0x0700` / Prev `0x0200` in both series. Other deltas first→second:
 | `95` | patrolTranquilSwampAmaterasu | `tranquil-swamp-amaterasu-trooper-card-battle.bin` (Prev `0x02A4`, 2026-12-02) |
 | `97` | patrol1ZhuQueCity | `zhu-que-city-amaterasu-trooper-1-card-battle.bin` (Prev `0x02AB`, 2026-12-02) |
 | `99` | patrol2ZhuQueCity | `zhu-que-city-amaterasu-trooper-2-card-battle.bin` (Prev `0x02AB`, 2026-12-02) |
+| `101` | patrolSouthBadlandAmaterasu | `south-badland-amaterasu-trooper-card-battle.bin` (Prev `0x02B1`, 2026-12-03) |
+| `103` | patrolNoiseDesertAmaterasu | `noise-desert-amaterasu-trooper-card-battle.bin` (Prev `0x02B2`, 2026-12-03) |
+| `105` | patrolNorthBadlandWAmaterasu | `north-badland-w-amaterasu-trooper-card-battle.bin` (Prev `0x02B4`, 2026-12-03) |
+| `107` | patrolNorthBadlandEAmaterasu | `north-badland-e-amaterasu-trooper-card-battle.bin` (Prev `0x02B5`, 2026-12-03) |
+| `109` | patrolNoiseDesertSAmaterasu | `noise-desert-s-amaterasu-trooper-card-battle.bin` (Prev `0x02C0`, 2026-12-03) |
+| `111` | heinrich | `mirage-tower-amaterasu-heinrich-card-battle.bin` (Prev `0x02C3`, 2026-12-03) |
+| `113` | takuya | `mirage-hall-amaterasu-takuya-card-battle.bin` (Prev `0x02C4`, 2026-12-03) |
+| `115` | murdock | `mirage-hall-amaterasu-murdock-card-battle.bin` (Prev `0x02C4`, 2026-12-03) |
+| `117` | banch | `mirage-hall-amaterasu-banch-card-battle.bin` (Prev `0x02C4`, 2026-12-03) |
 
 Sources: early card-battle / Duel Island / tamer mid-battle snaps (2026-08/09);
-Amaterasu troopers (2026-12-02). All non-Genji `cardBattles.second.id` are
-**`null`** until re-snap.
+Amaterasu troopers / Mirage Hall–Tower (2026-12-02/03). All non-Genji
+`cardBattles.second.id` are **`null`** until re-snap.
 
 **Secondary field `0x4B420` (Int32):** varies by fight (Genji first `0`, second `13`;
 other series often `35`). Not the config id.

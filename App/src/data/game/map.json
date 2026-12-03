@@ -4009,8 +4009,8 @@
       {
         "id": "patrolSouthBadlandAmaterasu",
         "coordinates": {
-          "x": 40,
-          "y": 50
+          "x": 60,
+          "y": 59
         },
         "labelPlacement": "below"
       }
@@ -4050,8 +4050,8 @@
       {
         "id": "patrolNoiseDesertAmaterasu",
         "coordinates": {
-          "x": 40,
-          "y": 50
+          "x": 26,
+          "y": 40
         },
         "labelPlacement": "below"
       }
@@ -4097,8 +4097,8 @@
       {
         "id": "patrolNorthBadlandWAmaterasu",
         "coordinates": {
-          "x": 40,
-          "y": 50
+          "x": 47,
+          "y": 33
         },
         "labelPlacement": "below"
       }
@@ -4281,8 +4281,8 @@
       {
         "id": "patrolNorthBadlandEAmaterasu",
         "coordinates": {
-          "x": 40,
-          "y": 50
+          "x": 36,
+          "y": 79
         },
         "labelPlacement": "below"
       }
@@ -4304,8 +4304,8 @@
       {
         "id": "patrolNoiseDesertSAmaterasu",
         "coordinates": {
-          "x": 40,
-          "y": 50
+          "x": 42.5,
+          "y": 35
         },
         "labelPlacement": "below"
       }
@@ -4352,7 +4352,17 @@
       "walking": [
         "109"
       ]
-    }
+    },
+    "tamers": [
+      {
+        "id": "heinrich",
+        "coordinates": {
+          "x": 71,
+          "y": 35
+        },
+        "labelPlacement": "below"
+      }
+    ]
   },
   "02C4": {
     "imageName": "Mirage Hall Amaterasu",
@@ -4365,24 +4375,24 @@
       {
         "id": "murdock",
         "coordinates": {
-          "x": 30,
-          "y": 50
+          "x": 53,
+          "y": 68
         },
         "labelPlacement": "below"
       },
       {
         "id": "takuya",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 47,
+          "y": 57
         },
         "labelPlacement": "below"
       },
       {
         "id": "banch",
         "coordinates": {
-          "x": 70,
-          "y": 50
+          "x": 31.5,
+          "y": 22
         },
         "labelPlacement": "below"
       }

@@ -149,7 +149,7 @@
         "boosterId": 522
       }
     },
-    "imageName": "Wong"
+    "imageName": "Man 6"
   },
   "steve": {
     "locationId": "0211",
@@ -172,7 +172,7 @@
         "boosterId": 521
       }
     },
-    "imageName": "Steve"
+    "imageName": "Man 1"
   },
   "gloria": {
     "locationId": "0211",
@@ -654,7 +654,7 @@
         "bit": 210
       }
     },
-    "imageName": "George"
+    "imageName": "Man 7"
   },
   "meiLin": {
     "locationId": "0234",
@@ -1532,6 +1532,17 @@
   },
   "patrolSouthBadlandAmaterasu": {
     "locationId": "02B1",
+    "cardBattles": {
+      "first": {
+        "id": 101,
+        "charismaRequired": {
+          "min": 795,
+          "max": 1217
+        },
+        "folderId": "deckDestroyerFolder1",
+        "boosterId": 526
+      }
+    },
     "digimonBattles": {
       "first": {
         "charismaRequired": {
@@ -1551,8 +1562,8 @@
             "groupId": 234
           }
         ],
-        "exp": null,
-        "dvexp": null,
+        "exp": 665,
+        "dvexp": 44,
         "bit": 1330
       }
     },
@@ -1560,6 +1571,17 @@
   },
   "patrolNoiseDesertAmaterasu": {
     "locationId": "02B2",
+    "cardBattles": {
+      "first": {
+        "id": 103,
+        "charismaRequired": {
+          "min": 795,
+          "max": 1217
+        },
+        "folderId": "programsOnlyFolder1",
+        "boosterId": 525
+      }
+    },
     "digimonBattles": {
       "first": {
         "charismaRequired": {
@@ -1579,8 +1601,8 @@
             "groupId": 235
           }
         ],
-        "exp": null,
-        "dvexp": null,
+        "exp": 664,
+        "dvexp": 44,
         "bit": 1510
       }
     },
@@ -1588,6 +1610,17 @@
   },
   "patrolNorthBadlandWAmaterasu": {
     "locationId": "02B4",
+    "cardBattles": {
+      "first": {
+        "id": 105,
+        "charismaRequired": {
+          "min": 795,
+          "max": 1217
+        },
+        "folderId": "punisherFolder1",
+        "boosterId": 532
+      }
+    },
     "digimonBattles": {
       "first": {
         "charismaRequired": {
@@ -1607,8 +1640,8 @@
             "groupId": 236
           }
         ],
-        "exp": null,
-        "dvexp": null,
+        "exp": 656,
+        "dvexp": 44,
         "bit": 1375
       }
     },
@@ -1616,6 +1649,17 @@
   },
   "patrolNorthBadlandEAmaterasu": {
     "locationId": "02B5",
+    "cardBattles": {
+      "first": {
+        "id": 107,
+        "charismaRequired": {
+          "min": 795,
+          "max": 1217
+        },
+        "folderId": "evilBoysFolder1",
+        "boosterId": 527
+      }
+    },
     "digimonBattles": {
       "first": {
         "charismaRequired": {
@@ -1631,8 +1675,8 @@
             "groupId": 237
           }
         ],
-        "exp": null,
-        "dvexp": null,
+        "exp": 454,
+        "dvexp": 45,
         "bit": 545
       }
     },
@@ -1640,6 +1684,17 @@
   },
   "patrolNoiseDesertSAmaterasu": {
     "locationId": "02C0",
+    "cardBattles": {
+      "first": {
+        "id": 109,
+        "charismaRequired": {
+          "min": 795,
+          "max": 1217
+        },
+        "folderId": "greatSummonFolder1",
+        "boosterId": 532
+      }
+    },
     "digimonBattles": {
       "first": {
         "charismaRequired": {
@@ -1659,15 +1714,40 @@
             "groupId": 238
           }
         ],
-        "exp": null,
-        "dvexp": null,
+        "exp": 671,
+        "dvexp": 44,
         "bit": 1320
       }
     },
     "imageName": "Trooper"
   },
+  "heinrich": {
+    "locationId": "02C3",
+    "cardBattles": {
+      "first": {
+        "id": 111,
+        "charismaRequired": {
+          "min": 795
+        },
+        "folderId": "strangeDigimonsFolder1",
+        "boosterId": 533
+      }
+    },
+    "imageName": "Man 7"
+  },
   "murdock": {
     "locationId": "02C4",
+    "cardBattles": {
+      "first": {
+        "id": 115,
+        "charismaRequired": {
+          "min": 795,
+          "max": 1217
+        },
+        "folderId": "evilOceanFolder1",
+        "boosterId": 533
+      }
+    },
     "digimonBattles": {
       "first": {
         "charismaRequired": {
@@ -1683,15 +1763,26 @@
             "groupId": 241
           }
         ],
-        "exp": null,
-        "dvexp": null,
+        "exp": 456,
+        "dvexp": 45,
         "bit": 910
       }
     },
-    "imageName": "Man 2"
+    "imageName": "Man 6"
   },
   "takuya": {
     "locationId": "02C4",
+    "cardBattles": {
+      "first": {
+        "id": 113,
+        "charismaRequired": {
+          "min": 795,
+          "max": 1217
+        },
+        "folderId": "kuwagamonFolder1",
+        "boosterId": 531
+      }
+    },
     "digimonBattles": {
       "first": {
         "charismaRequired": {
@@ -1711,15 +1802,26 @@
             "groupId": 240
           }
         ],
-        "exp": null,
-        "dvexp": null,
+        "exp": 680,
+        "dvexp": 45,
         "bit": 1485
       }
     },
-    "imageName": "Man 3"
+    "imageName": "Man 1"
   },
   "banch": {
     "locationId": "02C4",
+    "cardBattles": {
+      "first": {
+        "id": 117,
+        "charismaRequired": {
+          "min": 795,
+          "max": 1217
+        },
+        "folderId": "perfectDefenseFolder1",
+        "boosterId": 534
+      }
+    },
     "digimonBattles": {
       "first": {
         "charismaRequired": {
@@ -1735,8 +1837,8 @@
             "groupId": 242
           }
         ],
-        "exp": null,
-        "dvexp": null,
+        "exp": 458,
+        "dvexp": 45,
         "bit": 900
       }
     },

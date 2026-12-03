@@ -4246,5 +4246,41 @@
   "digimonCrowdFolder1": {
     "level": 4,
     "cards": []
+  },
+  "deckDestroyerFolder1": {
+    "level": 4,
+    "cards": []
+  },
+  "programsOnlyFolder1": {
+    "level": 4,
+    "cards": []
+  },
+  "punisherFolder1": {
+    "level": 4,
+    "cards": []
+  },
+  "evilBoysFolder1": {
+    "level": 4,
+    "cards": []
+  },
+  "greatSummonFolder1": {
+    "level": 4,
+    "cards": []
+  },
+  "perfectDefenseFolder1": {
+    "level": 4,
+    "cards": []
+  },
+  "kuwagamonFolder1": {
+    "level": 4,
+    "cards": []
+  },
+  "evilOceanFolder1": {
+    "level": 4,
+    "cards": []
+  },
+  "strangeDigimonsFolder1": {
+    "level": 4,
+    "cards": []
   }
 }
