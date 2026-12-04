@@ -306,9 +306,17 @@ Same MapId `0x0700` / Prev `0x0200` in both series. Other deltas first→second:
 | `113` | takuya | `mirage-hall-amaterasu-takuya-card-battle.bin` (Prev `0x02C4`, 2026-12-03) |
 | `115` | murdock | `mirage-hall-amaterasu-murdock-card-battle.bin` (Prev `0x02C4`, 2026-12-03) |
 | `117` | banch | `mirage-hall-amaterasu-banch-card-battle.bin` (Prev `0x02C4`, 2026-12-03) |
+| `119` | patrol1BootMountainAmaterasu | `boot-mountain-amaterasu-trooper-1-card-battle.bin` (Prev `0x02C9`, 2026-12-03) |
+| `121` | patrol2BootMountainAmaterasu | `boot-mountain-amaterasu-trooper-2-card-battle.bin` (Prev `0x02C9`, 2026-12-03) |
+| `123` | patrol2SnowMountainAmaterasu | `snow-mountain-amaterasu-trooper-2-card-battle.bin` (Prev `0x02CA`, 2026-12-03) |
+| `125` | patrol1SnowMountainAmaterasu | `snow-mountain-amaterasu-trooper-1-card-battle.bin` (Prev `0x02CA`, 2026-12-03) |
+| `127` | patrol1FreezeMountainAmaterasu | `freeze-mountain-amaterasu-trooper-1-card-battle.bin` (Prev `0x02CC`, 2026-12-03) |
+| `129` | patrol2FreezeMountainAmaterasu | `freeze-mountain-amaterasu-trooper-2-card-battle.bin` (Prev `0x02CC`, 2026-12-03) |
+| `131` | mai | `legendary-gym-amaterasu-mai-card-battle.bin` (Prev `0x02CF`, 2026-12-03) |
+| `133` | gon | `legendary-gym-amaterasu-gon-card-battle.bin` (Prev `0x02CF`, 2026-12-03) |
 
 Sources: early card-battle / Duel Island / tamer mid-battle snaps (2026-08/09);
-Amaterasu troopers / Mirage Hall–Tower (2026-12-02/03). All non-Genji
+Amaterasu troopers / Mirage / Legendary Gym (2026-12-02/03). All non-Genji
 `cardBattles.second.id` are **`null`** until re-snap.
 
 **Secondary field `0x4B420` (Int32):** varies by fight (Genji first `0`, second `13`;

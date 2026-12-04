@@ -4426,16 +4426,16 @@
       {
         "id": "patrol1BootMountainAmaterasu",
         "coordinates": {
-          "x": 30,
-          "y": 50
+          "x": 60,
+          "y": 49
         },
-        "labelPlacement": "below"
+        "labelPlacement": "above"
       },
       {
         "id": "patrol2BootMountainAmaterasu",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 43,
+          "y": 65
         },
         "labelPlacement": "below"
       }
@@ -4462,16 +4462,16 @@
       {
         "id": "patrol1SnowMountainAmaterasu",
         "coordinates": {
-          "x": 30,
-          "y": 50
+          "x": 62,
+          "y": 64
         },
         "labelPlacement": "below"
       },
       {
         "id": "patrol2SnowMountainAmaterasu",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 30,
+          "y": 35
         },
         "labelPlacement": "below"
       }
@@ -4502,16 +4502,16 @@
       {
         "id": "patrol1FreezeMountainAmaterasu",
         "coordinates": {
-          "x": 30,
-          "y": 50
+          "x": 39,
+          "y": 72
         },
         "labelPlacement": "below"
       },
       {
         "id": "patrol2FreezeMountainAmaterasu",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 70,
+          "y": 23
         },
         "labelPlacement": "below"
       }
@@ -4575,16 +4575,16 @@
       {
         "id": "mai",
         "coordinates": {
-          "x": 30,
-          "y": 50
+          "x": 41,
+          "y": 24
         },
         "labelPlacement": "below"
       },
       {
         "id": "gon",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 24,
+          "y": 17
         },
         "labelPlacement": "below"
       }
