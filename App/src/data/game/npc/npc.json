@@ -751,8 +751,7 @@
     "locationId": "02DB",
     "imageName": "Mech Soldier",
     "mainQuestAvailabilityWindow": {
-      "starts": 102,
-      "ends": 103
+      "starts": 102
     },
     "party": [
       {

@@ -433,10 +433,6 @@
       "102": {
         "description": "Talk to the Operator at the Emergency Room to return to the real world and stop the Juggernaut",
         "locationTarget": "Operator"
-      },
-      "103": {
-        "description": "Inside the Magasta base, look for a way to stop the Juggernaut",
-        "locationTarget": "Mech Soldier"
       }
     }
   }

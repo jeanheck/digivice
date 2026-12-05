@@ -173,7 +173,7 @@ Not yet validated against a lose / reload.
 [`npc-addresses.json`](../../../../App/src/data/memory-addresses/npc-addresses.json)
 (battle id `first`) and through the Npcs pipeline / frontend sync.
 
-**North Sector main quest NPCs (suspected 2026-11-05):** `before/after-{ice-witch-99,fire-knight-100,dark-knight-101,robot-103}` + mid-battle snaps.
+**North Sector main quest NPCs (suspected 2026-11-05):** `before/after-{ice-witch-99,fire-knight-100,dark-knight-101}` + mid-battle snaps. `robot-103` snaps are the optional Mech Soldier (not an MQ step).
 Group ids < 200 (not BattledTamer). Each sets a bit on **battle start** and
 (except Robot) another on **win**; rewards measured with Kotemon fighting alone.
 

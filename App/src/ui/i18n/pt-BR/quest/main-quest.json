@@ -433,10 +433,6 @@
       "102": {
         "description": "Fale com o Operador na Câmara para voltar ao mundo real e parar o Juggernaut",
         "locationTarget": "Operador"
-      },
-      "103": {
-        "description": "Dentro da base Magasta, procure por uma maneira de parar o Juggernaut",
-        "locationTarget": "Soldado Mech"
       }
     }
   }
