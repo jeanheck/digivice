@@ -9611,7 +9611,7 @@
     "exp": 272,
     "bits": 510,
     "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "techniqueId": "titanicWave",
     "memoryId": 433,
     "groupId": 186,
     "drops": [
@@ -9667,7 +9667,7 @@
     "exp": 245,
     "bits": 490,
     "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "techniqueId": "gigaFreeze",
     "memoryId": 434,
     "groupId": 187,
     "drops": [

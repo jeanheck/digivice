@@ -46,6 +46,8 @@
     "justiceStrike": "Tiro Justiceiro (Físico)",
     "atomicBlaster": "Explosão Atômica (Mágico, Fogo)",
     "cycloneTurbine": "Turbina Ciclone (Físico)",
-    "iceRain": "Chuva de Gelo (Mágico, Gelo)"
+    "iceRain": "Chuva de Gelo (Mágico, Gelo)",
+    "gigaFreeze": "Giga Congelar (Mágico, Gelo)",
+    "titanicWave": "Onda Titânica (Mágico, Água)"
   }
 }

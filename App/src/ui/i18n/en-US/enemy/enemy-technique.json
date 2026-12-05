@@ -46,6 +46,8 @@
     "justiceStrike": "Justice Strike (Physical)",
     "atomicBlaster": "Atomic Blaster (Magic, Fire)",
     "cycloneTurbine": "Cyclone Turbine (Physical)",
-    "iceRain": "Ice Rain (Magic, Ice)"
+    "iceRain": "Ice Rain (Magic, Ice)",
+    "gigaFreeze": "Giga Freeze (Magic, Ice)",
+    "titanicWave": "Titanic Wave (Magic, Water)"
   }
 }
