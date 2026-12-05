@@ -354,7 +354,7 @@ describe("QuestReader", () => {
         QuestReader.read(snapshot, addresses),
       );
 
-      expect(duelIsland).toHaveLength(2);
+      expect(duelIsland).toHaveLength(3);
 
       const asukaTrophy = findQuest(duelIsland, "asukaTrophy");
       expect(asukaTrophy.requisites).toEqual([{ id: "submarimon", value: 0x01 }]);
@@ -363,6 +363,10 @@ describe("QuestReader", () => {
       const asukaRematch = findQuest(duelIsland, "asukaRematch");
       expect(asukaRematch.requisites).toEqual([{ id: "asukaTrophy", value: 1 }]);
       expect(stepValues(asukaRematch)).toEqual([0x80, 0x01, 0x02, 0x04, 0x08, 0x08]);
+
+      const sunTrophy = findQuest(duelIsland, "sunTrophy");
+      expect(sunTrophy.requisites).toEqual([{ id: "digiEggOfKnowledge", value: 0 }]);
+      expect(stepValues(sunTrophy)).toEqual([0, 0, 0, 0, 0, 0, 0, 0]);
     });
   });
 });

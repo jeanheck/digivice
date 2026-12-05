@@ -1,0 +1,43 @@
+{
+  "sunTrophy": {
+    "title": "Amaterasu (Sun Trophy)",
+    "description": "Defeat the masters on Amaterasu Duel Island, the Black Agumons on the Circuit Board, and earn the Sun Trophy",
+    "requisites": {
+      "digiEggOfKnowledge": "Find the Digi-Egg of Knowledge"
+    },
+    "steps": {
+      "1": {
+        "description": "Defeat the Amaterasu White Master",
+        "locationTarget": "White Master"
+      },
+      "2": {
+        "description": "Defeat the Amaterasu Black Master",
+        "locationTarget": "Black Master"
+      },
+      "3": {
+        "description": "Defeat the Amaterasu Green Master",
+        "locationTarget": "Green Master"
+      },
+      "4": {
+        "description": "Defeat the first Black Agumon on the Circuit Board",
+        "locationTarget": "Black Agumon"
+      },
+      "5": {
+        "description": "Defeat the King Black Agumon on the Circuit Board",
+        "locationTarget": "King Black Agumon"
+      },
+      "6": {
+        "description": "Defeat the Amaterasu Red Master",
+        "locationTarget": "Red Master"
+      },
+      "7": {
+        "description": "Defeat the Amaterasu Blue Master",
+        "locationTarget": "Blue Master"
+      },
+      "8": {
+        "description": "Defeat the Amaterasu Duel King",
+        "locationTarget": "Duel King"
+      }
+    }
+  }
+}

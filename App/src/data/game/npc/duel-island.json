@@ -136,5 +136,117 @@
       }
     },
     "imageName": "KingDivermon"
+  },
+  "amaterasuWhiteMaster": {
+    "locationId": "0297",
+    "cardBattles": {
+      "first": {
+        "id": 85,
+        "charismaRequired": {
+          "min": 1
+        },
+        "folderId": "amaterasuWhiteMaster",
+        "boosterId": 530
+      }
+    },
+    "imageName": "Amaterasu White Master"
+  },
+  "amaterasuBlackMaster": {
+    "locationId": "0297",
+    "cardBattles": {
+      "first": {
+        "id": 83,
+        "charismaRequired": {
+          "min": 1
+        },
+        "folderId": "amaterasuBlackMaster",
+        "boosterId": 532
+      }
+    },
+    "imageName": "Amaterasu Black Master"
+  },
+  "amaterasuGreenMaster": {
+    "locationId": "0297",
+    "cardBattles": {
+      "first": {
+        "id": 81,
+        "charismaRequired": {
+          "min": 1
+        },
+        "folderId": "amaterasuGreenMaster",
+        "boosterId": 533
+      }
+    },
+    "imageName": "Amaterasu Green Master"
+  },
+  "blackAgumon1": {
+    "locationId": "02EA",
+    "cardBattles": {
+      "first": {
+        "id": 139,
+        "charismaRequired": {
+          "min": 1
+        },
+        "folderId": "fakeDeckBlack",
+        "boosterId": 517
+      }
+    },
+    "imageName": "Black Agumon"
+  },
+  "kingBlackAgumon": {
+    "locationId": "02EA",
+    "cardBattles": {
+      "first": {
+        "id": 141,
+        "charismaRequired": {
+          "min": 1
+        },
+        "folderId": "fakeDeckWhite",
+        "boosterId": 518
+      }
+    },
+    "imageName": "King Black Agumon"
+  },
+  "amaterasuRedMaster": {
+    "locationId": "0297",
+    "cardBattles": {
+      "first": {
+        "id": 79,
+        "charismaRequired": {
+          "min": 1
+        },
+        "folderId": "amaterasuRedMaster",
+        "boosterId": 534
+      }
+    },
+    "imageName": "Amaterasu Red Master"
+  },
+  "amaterasuBlueMaster": {
+    "locationId": "0297",
+    "cardBattles": {
+      "first": {
+        "id": 77,
+        "charismaRequired": {
+          "min": 1
+        },
+        "folderId": "amaterasuBlueMaster",
+        "boosterId": 518
+      }
+    },
+    "imageName": "Amaterasu Blue Master"
+  },
+  "amaterasuDuelKing": {
+    "locationId": "0297",
+    "cardBattles": {
+      "first": {
+        "id": 75,
+        "charismaRequired": {
+          "min": 1
+        },
+        "folderId": "amaterasuDuelKing",
+        "boosterId": 519
+      }
+    },
+    "imageName": "Amaterasu Duel King"
   }
 }

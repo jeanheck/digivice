@@ -338,3 +338,51 @@ KingDivermon (final) address still needs `before/after-final` snap.
 Discard: encounter cache `0x4B824+`, entity table `0x4B618+`, spawn block
 `0x48D6C–0x48D84`.
 
+---
+
+## Duel Island Amaterasu / Sun Trophy (confirmed 2026-12-05)
+
+Snapshots: `duel-island-amaterasu-card-battle-{1..8}-*.bin` (+ Black Agumon
+snaps on Circuit Board, `etemon-says-black-agumon`). Map `0297`; Black Agumon
+fights leave to `02EA` (Circuit Board tile — not yet in `map.json`).
+
+Unlike Asuka (all rounds on `0x4B3B2`/`0x4B3B3`), Amaterasu splits progress:
+
+| Step | Event | Address | BitMask | Notes |
+|------|-------|---------|---------|-------|
+| 1 | White Master win | `0x4B3B3` | `0x10` | sticky until final |
+| 2 | Black Master win | `0x4B3B3` | `0x20` | |
+| 3 | Green Master win | `0x4B3B3` | `0x40` | |
+| 4 | First Black Agumon | `0x4B3BC` | `0x80` | Circuit Board; **not** cleared on trophy |
+| 5 | King Black Agumon | `0x4B3BD` | `0x01` | sticky; byte already noisy |
+| 6 | Red Master win | `0x4B3BE` | `0x04` | sticky; byte already noisy |
+| 7 | Blue Master win | `0x4B3B4` | `0x01` | **win** bit; `0x4B3B3` `0x80` sets earlier (between after-6 and before-7 — start/approach, do not use as win) |
+| 8 | Duel King / Sun Trophy | `0x48DC4` | raw `!= 0` | already in `important-items-addresses.json` |
+
+Final win clears `0x4B3B3`/`0x4B3B4` (same idea as Asuka round reset) and sets
+`0x4B3BF` `+0x10` (unknown; keep as discard until rematch snaps). Black Agumon
++ red bits (`0x4B3BC`–`BE`) stay set after trophy.
+
+### Boosters on win (not quest steps)
+
+| Opp | Booster (user) | Qty address |
+|-----|----------------|-------------|
+| 1 | 10a | `0x48F21` |
+| 2 | 12a | `0x48F23` |
+| 3 | 13a | `0x48F24` |
+| 4 | R-02 | `0x48F37` |
+| 5 | R-03 | `0x48F38` `0→1` |
+| 6 | 14a | `0x48F25` |
+| 7 | R-03 | `0x48F38` `1→2` |
+| 8 | R-04 | `0x48F39` |
+
+### Card battle ids (`0x4B404`)
+
+85, 83, 81, 139, 141, 79, 77; **final id missing** (`card-battle-8.bin` was
+already back on `0297` with id `-1`).
+
+**Integrated (2026-12-05):** `quests/duel-island/sun-trophy-addresses.json`
+(`id` `sunTrophy`, requisite `digiEggOfKnowledge`); static quest +
+`duel-island.json` NPCs + maps `02EA`/`02EC`; Duel King card id **75**
+(inferred). Folder card lists still placeholder ids only.
+

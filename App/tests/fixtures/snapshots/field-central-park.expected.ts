@@ -266,6 +266,7 @@ export const FieldCentralParkExpected: State = {
     duelIsland: [
       questIn(DuelIsland, "asukaRematch"),
       questIn(DuelIsland, "asukaTrophy", { doneRequisites: ["submarimon"] }),
+      questIn(DuelIsland, "sunTrophy"),
     ],
   },
 };

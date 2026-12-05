@@ -14,6 +14,7 @@ import DriAgentRenamonJson from "@/data/game/quest/dri-agents/dri-agent-renamon.
 import DriAgentPatamonJson from "@/data/game/quest/dri-agents/dri-agent-patamon.json";
 import AsukaTrophyJson from "@/data/game/quest/duel-island/asuka-trophy.json";
 import AsukaRematchJson from "@/data/game/quest/duel-island/asuka-rematch.json";
+import SunTrophyJson from "@/data/game/quest/duel-island/sun-trophy.json";
 import TreeBootsJson from "@/data/game/quest/side-quest/tree-boots.json";
 import FishingPoleJson from "@/data/game/quest/side-quest/fishing-pole.json";
 import FolderBagJson from "@/data/game/quest/side-quest/folder-bag.json";
@@ -33,6 +34,7 @@ import type { DriAgentRenamonTable } from "@/presentation/repositories/tables/qu
 import type { DriAgentPatamonTable } from "@/presentation/repositories/tables/quest/dri-agents/dri-agent-patamon.table";
 import type { AsukaTrophyTable } from "@/presentation/repositories/tables/quest/duel-island/asuka-trophy.table";
 import type { AsukaRematchTable } from "@/presentation/repositories/tables/quest/duel-island/asuka-rematch.table";
+import type { SunTrophyTable } from "@/presentation/repositories/tables/quest/duel-island/sun-trophy.table";
 import type { TreeBootsTable } from "@/presentation/repositories/tables/quest/side-quest/tree-boots.table";
 import type { FishingPoleTable } from "@/presentation/repositories/tables/quest/side-quest/fishing-pole.table";
 import type { FolderBagTable } from "@/presentation/repositories/tables/quest/side-quest/folder-bag.table";
@@ -55,6 +57,7 @@ export class QuestRepository {
   private static readonly driAgentPatamonTable = DriAgentPatamonJson as DriAgentPatamonTable;
   private static readonly asukaTrophyTable = AsukaTrophyJson as AsukaTrophyTable;
   private static readonly asukaRematchTable = AsukaRematchJson as AsukaRematchTable;
+  private static readonly sunTrophyTable = SunTrophyJson as SunTrophyTable;
   private static readonly treeBootsTable = TreeBootsJson as TreeBootsTable;
   private static readonly fishingPoleTable = FishingPoleJson as FishingPoleTable;
   private static readonly folderBagTable = FolderBagJson as FolderBagTable;
@@ -87,6 +90,6 @@ export class QuestRepository {
     ];
   }
   public static getDuelIslandRaw(): QuestRaw[] {
-    return [this.asukaTrophyTable, this.asukaRematchTable];
+    return [this.asukaTrophyTable, this.asukaRematchTable, this.sunTrophyTable];
   }
 }

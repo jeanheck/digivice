@@ -17,6 +17,30 @@
     },
     "kingDivermon": {
       "name": "KingDivermon"
+    },
+    "amaterasuWhiteMaster": {
+      "name": "Maestro Amaterasu Blanco"
+    },
+    "amaterasuBlackMaster": {
+      "name": "Maestro Amaterasu Negro"
+    },
+    "amaterasuGreenMaster": {
+      "name": "Maestro Amaterasu Verde"
+    },
+    "blackAgumon1": {
+      "name": "Black Agumon"
+    },
+    "kingBlackAgumon": {
+      "name": "King Black Agumon"
+    },
+    "amaterasuRedMaster": {
+      "name": "Maestro Amaterasu Rojo"
+    },
+    "amaterasuBlueMaster": {
+      "name": "Maestro Amaterasu Azul"
+    },
+    "amaterasuDuelKing": {
+      "name": "Rey del Duelo Amaterasu"
     }
   }
 }

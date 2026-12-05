@@ -60,6 +60,10 @@ Definitions paths are relative to `App/src/data/memory-addresses/`.
 
 - `asukaRematch` — `quests/duel-island/asuka-rematch-addresses.json` (quest-level requisite `asukaTrophy`; step 6 provisional = step 5 bit `0x4B3B3` / `0x08`); provisional coords (`0228` / 50,50)
 
+### Duel Island (2026-12-05)
+
+- `sunTrophy` — `quests/duel-island/sun-trophy-addresses.json` (quest-level requisite `digiEggOfKnowledge` @ `0x48DC1` = MQ step 97); 8 steps (5 island masters + 2 Black Agumon + trophy); Black Agumon coords provisional (`02EA` / 50,50); island masters reuse Asuka Divermon quest coords on `0297`; folder ids placeholder until card lists arrive; Duel King card id `75` inferred (`77 − 2`)
+
 ### Main quest (2026-11-03)
 
 - Chapter 5 "Um novo servidor: Amaterasu!" — steps 89–99 in `quests/main-quest-addresses.json`; steps 89–92 provisional (reuse step 93 bit `0x4B3DF` `0x08`, no own flag found); provisional coords (50,50) on all chapter 5 steps

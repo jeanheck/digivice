@@ -3314,6 +3314,32 @@
       ]
     }
   },
+  "02EA": {
+    "imageName": "Circuit Board",
+    "theme": "circuitBoard",
+    "duelIsland": [
+      {
+        "id": "blackAgumon1",
+        "coordinates": {
+          "x": 50,
+          "y": 50
+        },
+        "labelPlacement": "below"
+      },
+      {
+        "id": "kingBlackAgumon",
+        "coordinates": {
+          "x": 50,
+          "y": 50
+        },
+        "labelPlacement": "above"
+      }
+    ]
+  },
+  "02EC": {
+    "imageName": "Circuit Board",
+    "theme": "circuitBoard"
+  },
   "02ED": {
     "imageName": "Circuit Board",
     "theme": "circuitBoard"
@@ -3763,7 +3789,57 @@
     "worldLocation": {
       "x": 76.5,
       "y": 24
-    }
+    },
+    "duelIsland": [
+      {
+        "id": "amaterasuWhiteMaster",
+        "coordinates": {
+          "x": 48,
+          "y": 43
+        },
+        "labelPlacement": "right"
+      },
+      {
+        "id": "amaterasuBlackMaster",
+        "coordinates": {
+          "x": 31,
+          "y": 39
+        },
+        "labelPlacement": "above"
+      },
+      {
+        "id": "amaterasuGreenMaster",
+        "coordinates": {
+          "x": 20,
+          "y": 43
+        },
+        "labelPlacement": "below"
+      },
+      {
+        "id": "amaterasuRedMaster",
+        "coordinates": {
+          "x": 23,
+          "y": 28
+        },
+        "labelPlacement": "above"
+      },
+      {
+        "id": "amaterasuBlueMaster",
+        "coordinates": {
+          "x": 27,
+          "y": 20
+        },
+        "labelPlacement": "right"
+      },
+      {
+        "id": "amaterasuDuelKing",
+        "coordinates": {
+          "x": 12.5,
+          "y": 11
+        },
+        "labelPlacement": "above"
+      }
+    ]
   },
   "02A9": {
     "imageName": "Ether Jungle Amaterasu",
