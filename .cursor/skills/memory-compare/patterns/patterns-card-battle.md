@@ -189,6 +189,25 @@ DVEXP gains fit `npc.json` `dvexp` = level of the **second** party enemy
 `type: "npc"` in `npc.json` (static only, like `gameMasterHeadquarters`; no
 `npc-addresses.json` entry — their win is a main quest step).
 
+**Amaterasu dungeon Masters (confirmed 2026-12-05):** snaps
+`before/after-{ice,fire,dark}-master.bin` + mid-battle per front enemy.
+Maps `02D2` / `02D3` / `02D4`. Group ids 27–29 (< 200, not BattledTamer).
+Progress byte **`0x4B3EE`** (sequential start/win bits). Coords same as Asuka
+Ice Witch / Fire Knight / Dark Knight (`021/65`, `045/74`, `019/23`).
+
+| Digivice `npcId` (proposed) | MapId | groupId | Start | Win | Party (`memoryId`) | EXP pool / Bits |
+|-----------------------------|-------|---------|-------|-----|--------------------|-----------------|
+| `iceMaster` | `02D2` | 27 | `0x04` | `0x08` | 431 Vikemon(Blue), 434 Antylamon(White), 433 Scorpiomon(Black) | 783 (solo) / 1515 |
+| `fireMaster` | `02D3` | 28 | `0x10` | `0x20` | 327 Lynxmon, 327 Lynxmon, 247 Creepymon | ~954 (2-way) / 1580 |
+| `darkMaster` | `02D4` | 29 | `0x40` | `0x80` | 312 Ghoulmon, 228 Piedmon, 245 Infermon | ~840 (3-way) / 1655 |
+
+Combat levels (live block): Vikemon 50, Lynxmon 52, Ghoulmon 54, Piedmon 56,
+Creepymon 55, Infermon 58, Scorpiomon 54; Antylamon White HP 1368 (attrs scaled
+from wild — combatant pair never captured). **Integrated (2026-12-05):**
+`npc.json` + `npc-addresses.json` win bits + `enemy.json` 698–705 (`groupId`
+27–29) + map markers; `starts: 97`. Dark after also set `0x48EF1`/`0x48F17`
+`0→1` (likely item drops, not win flags).
+
 **Natsumi card:** no duel flag in those snaps — only booster `0x48F19`.
 Map script does not SET a bit on `CardBattle#5`.
 

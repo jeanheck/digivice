@@ -770,5 +770,80 @@
     "exp": 672,
     "dvexp": 44,
     "bit": 1370
+  },
+  "iceMaster": {
+    "type": "npc",
+    "locationId": "02D2",
+    "imageName": "Ice Master",
+    "mainQuestAvailabilityWindow": {
+      "starts": 97
+    },
+    "party": [
+      {
+        "enemyId": 431,
+        "groupId": 27
+      },
+      {
+        "enemyId": 434,
+        "groupId": 27
+      },
+      {
+        "enemyId": 433,
+        "groupId": 27
+      }
+    ],
+    "exp": 783,
+    "dvexp": 52,
+    "bit": 1515
+  },
+  "fireMaster": {
+    "type": "npc",
+    "locationId": "02D3",
+    "imageName": "Fire Master",
+    "mainQuestAvailabilityWindow": {
+      "starts": 97
+    },
+    "party": [
+      {
+        "enemyId": 327,
+        "groupId": 28
+      },
+      {
+        "enemyId": 327,
+        "groupId": 28
+      },
+      {
+        "enemyId": 247,
+        "groupId": 28
+      }
+    ],
+    "exp": 954,
+    "dvexp": 52,
+    "bit": 1580
+  },
+  "darkMaster": {
+    "type": "npc",
+    "locationId": "02D4",
+    "imageName": "Dark Master",
+    "mainQuestAvailabilityWindow": {
+      "starts": 97
+    },
+    "party": [
+      {
+        "enemyId": 312,
+        "groupId": 29
+      },
+      {
+        "enemyId": 228,
+        "groupId": 29
+      },
+      {
+        "enemyId": 245,
+        "groupId": 29
+      }
+    ],
+    "exp": 840,
+    "dvexp": 56,
+    "bit": 1655
   }
 }

@@ -98,6 +98,15 @@
     },
     "mechSoldier": {
       "name": "Soldado Mech"
+    },
+    "iceMaster": {
+      "name": "Maestro del Hielo"
+    },
+    "fireMaster": {
+      "name": "Maestro del Fuego"
+    },
+    "darkMaster": {
+      "name": "Maestro de la Oscuridad"
     }
   }
 }

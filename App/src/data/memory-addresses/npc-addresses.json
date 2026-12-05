@@ -482,5 +482,29 @@
         "bitMask": "0x20"
       }
     }
+  },
+  "iceMaster": {
+    "battles": {
+      "first": {
+        "address": "0x0004B3EE",
+        "bitMask": "0x08"
+      }
+    }
+  },
+  "fireMaster": {
+    "battles": {
+      "first": {
+        "address": "0x0004B3EE",
+        "bitMask": "0x20"
+      }
+    }
+  },
+  "darkMaster": {
+    "battles": {
+      "first": {
+        "address": "0x0004B3EE",
+        "bitMask": "0x80"
+      }
+    }
   }
 }

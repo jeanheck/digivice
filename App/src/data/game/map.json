@@ -3307,7 +3307,12 @@
   },
   "02E9": {
     "imageName": "Circuit Board",
-    "theme": "circuitBoard"
+    "theme": "circuitBoard",
+    "enemies": {
+      "walking": [
+        "108"
+      ]
+    }
   },
   "02ED": {
     "imageName": "Circuit Board",
@@ -4624,7 +4629,17 @@
         "224",
         "166"
       ]
-    }
+    },
+    "npcs": [
+      {
+        "id": "iceMaster",
+        "coordinates": {
+          "x": 21,
+          "y": 65
+        },
+        "labelPlacement": "below"
+      }
+    ]
   },
   "02D3": {
     "imageName": "Fire Dungeon Amaterasu",
@@ -4639,7 +4654,17 @@
         "220",
         "173"
       ]
-    }
+    },
+    "npcs": [
+      {
+        "id": "fireMaster",
+        "coordinates": {
+          "x": 45,
+          "y": 74
+        },
+        "labelPlacement": "below"
+      }
+    ]
   },
   "02D4": {
     "imageName": "Dark Dungeon Amaterasu",
@@ -4653,6 +4678,16 @@
         "179",
         "218"
       ]
-    }
+    },
+    "npcs": [
+      {
+        "id": "darkMaster",
+        "coordinates": {
+          "x": 19,
+          "y": 23
+        },
+        "labelPlacement": "below"
+      }
+    ]
   }
 }
