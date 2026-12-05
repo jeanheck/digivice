@@ -4215,7 +4215,19 @@
     "level": 4,
     "cards": []
   },
+  "completeDefenseFolder2": {
+    "level": 4,
+    "cards": []
+  },
   "completeOffenseFolder1": {
+    "level": 4,
+    "cards": []
+  },
+  "completeOffenseFolder2": {
+    "level": 4,
+    "cards": []
+  },
+  "cardTakerFolder1": {
     "level": 4,
     "cards": []
   },
@@ -4243,7 +4255,15 @@
     "level": 4,
     "cards": []
   },
+  "wingedHopeFolder2": {
+    "level": 4,
+    "cards": []
+  },
   "digimonCrowdFolder1": {
+    "level": 4,
+    "cards": []
+  },
+  "digimonCrowdFolder2": {
     "level": 4,
     "cards": []
   },

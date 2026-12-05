@@ -283,6 +283,14 @@
       }
     }
   },
+  "patrolCentralParkAmaterasu": {
+    "battles": {
+      "first": {
+        "address": "0x0004B39D",
+        "bitMask": "0x08"
+      }
+    }
+  },
   "patrol1WestWireForestAmaterasu": {
     "battles": {
       "first": {

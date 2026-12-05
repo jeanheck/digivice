@@ -1191,6 +1191,46 @@
     },
     "imageName": "Man 4"
   },
+  "patrolCentralParkAmaterasu": {
+    "locationId": "028C",
+    "cardBattles": {
+      "first": {
+        "id": 69,
+        "charismaRequired": {
+          "min": 1218,
+          "max": 1784
+        },
+        "folderId": "cardTakerFolder1",
+        "boosterId": 535
+      }
+    },
+    "digimonBattles": {
+      "first": {
+        "charismaRequired": {
+          "min": 1785
+        },
+        "trophyRequired": "sunTrophy",
+        "party": [
+          {
+            "enemyId": 51,
+            "groupId": 224
+          },
+          {
+            "enemyId": 396,
+            "groupId": 224
+          },
+          {
+            "enemyId": 395,
+            "groupId": 224
+          }
+        ],
+        "exp": 904,
+        "dvexp": 58,
+        "bit": 1730
+      }
+    },
+    "imageName": "Trooper"
+  },
   "patrol1WestWireForestAmaterasu": {
     "locationId": "0290",
     "cardBattles": {
@@ -1201,6 +1241,15 @@
           "max": 989
         },
         "folderId": "completeOffenseFolder1",
+        "boosterId": 527
+      },
+      "second": {
+        "id": 72,
+        "charismaRequired": {
+          "min": 1218
+        },
+        "trophyRequired": "sunTrophy",
+        "folderId": "completeOffenseFolder2",
         "boosterId": 527
       }
     },
@@ -1240,6 +1289,15 @@
           "max": 989
         },
         "folderId": "completeDefenseFolder1",
+        "boosterId": 527
+      },
+      "second": {
+        "id": 74,
+        "charismaRequired": {
+          "min": 1218
+        },
+        "trophyRequired": "sunTrophy",
+        "folderId": "completeDefenseFolder2",
         "boosterId": 527
       }
     },
@@ -1467,6 +1525,15 @@
         },
         "folderId": "digimonCrowdFolder1",
         "boosterId": 526
+      },
+      "second": {
+        "id": 100,
+        "charismaRequired": {
+          "min": 492
+        },
+        "trophyRequired": "sunTrophy",
+        "folderId": "digimonCrowdFolder2",
+        "boosterId": 526
       }
     },
     "digimonBattles": {
@@ -1501,6 +1568,15 @@
           "max": 989
         },
         "folderId": "wingedHopeFolder1",
+        "boosterId": 530
+      },
+      "second": {
+        "id": 98,
+        "charismaRequired": {
+          "min": 492
+        },
+        "trophyRequired": "sunTrophy",
+        "folderId": "wingedHopeFolder2",
         "boosterId": 530
       }
     },

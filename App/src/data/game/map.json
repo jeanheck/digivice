@@ -2894,6 +2894,16 @@
       "x": 50.5,
       "y": 50.5
     },
+    "tamers": [
+      {
+        "id": "patrolCentralParkAmaterasu",
+        "coordinates": {
+          "x": 50,
+          "y": 50
+        },
+        "labelPlacement": "below"
+      }
+    ],
     "enemies": {
       "walking": [
         "163",

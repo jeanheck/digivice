@@ -84,6 +84,9 @@
     "mitaka": {
       "name": "Mitaka"
     },
+    "patrolCentralParkAmaterasu": {
+      "name": "Patrullero"
+    },
     "patrol1WestWireForestAmaterasu": {
       "name": "1.er Patrullero"
     },
