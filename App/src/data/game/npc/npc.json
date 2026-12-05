@@ -817,8 +817,8 @@
         "groupId": 28
       }
     ],
-    "exp": 954,
-    "dvexp": 52,
+    "exp": 795,
+    "dvexp": 53,
     "bit": 1580
   },
   "darkMaster": {
@@ -842,7 +842,7 @@
         "groupId": 29
       }
     ],
-    "exp": 840,
+    "exp": 842,
     "dvexp": 56,
     "bit": 1655
   }
