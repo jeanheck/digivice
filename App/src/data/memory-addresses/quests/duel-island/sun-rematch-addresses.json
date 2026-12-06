@@ -1,0 +1,51 @@
+{
+  "id": "sunRematch",
+  "requisites": [
+    {
+      "id": "sunTrophy",
+      "address": "0x00048DC4"
+    }
+  ],
+  "steps": [
+    {
+      "number": 1,
+      "address": "0x0004B3B3",
+      "bitMasks": ["0x10"]
+    },
+    {
+      "number": 2,
+      "address": "0x0004B3B3",
+      "bitMasks": ["0x20"]
+    },
+    {
+      "number": 3,
+      "address": "0x0004B3B3",
+      "bitMasks": ["0x40"]
+    },
+    {
+      "number": 4,
+      "address": "0x0004B3BC",
+      "bitMasks": ["0x80"]
+    },
+    {
+      "number": 5,
+      "address": "0x0004B3BD",
+      "bitMasks": ["0x01"]
+    },
+    {
+      "number": 6,
+      "address": "0x0004B3BE",
+      "bitMasks": ["0x04"]
+    },
+    {
+      "number": 7,
+      "address": "0x0004B3B4",
+      "bitMasks": ["0x01"]
+    },
+    {
+      "number": 8,
+      "address": "0x0004B3B4",
+      "bitMasks": ["0x01"]
+    }
+  ]
+}

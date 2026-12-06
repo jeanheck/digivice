@@ -1,0 +1,43 @@
+{
+  "sunRematch": {
+    "title": "Amaterasu (Revancha)",
+    "description": "Vuelve a derrotar a los maestros en la Isla de Duelos de Amaterasu y a los Black Agumon en el Circuit Board",
+    "requisites": {
+      "sunTrophy": "Trofeo Sol"
+    },
+    "steps": {
+      "1": {
+        "description": "Derrota al Maestro Amaterasu Blanco",
+        "locationTarget": "Maestro Blanco"
+      },
+      "2": {
+        "description": "Derrota al Maestro Amaterasu Negro",
+        "locationTarget": "Maestro Negro"
+      },
+      "3": {
+        "description": "Derrota al Maestro Amaterasu Verde",
+        "locationTarget": "Maestro Verde"
+      },
+      "4": {
+        "description": "Derrota al primer Black Agumon en el Circuit Board",
+        "locationTarget": "Black Agumon"
+      },
+      "5": {
+        "description": "Derrota al King Black Agumon en el Circuit Board",
+        "locationTarget": "King Black Agumon"
+      },
+      "6": {
+        "description": "Derrota al Maestro Amaterasu Rojo",
+        "locationTarget": "Maestro Rojo"
+      },
+      "7": {
+        "description": "Derrota al Maestro Amaterasu Azul",
+        "locationTarget": "Maestro Azul"
+      },
+      "8": {
+        "description": "Derrota al Rey del Duelo Amaterasu",
+        "locationTarget": "Rey del Duelo"
+      }
+    }
+  }
+}

@@ -45,6 +45,7 @@ import driAgentPatamon from "./quest/dri-agents/dri-agent-patamon.json";
 import asukaTrophy from "./quest/duel-island/asuka-trophy.json";
 import asukaRematch from "./quest/duel-island/asuka-rematch.json";
 import sunTrophy from "./quest/duel-island/sun-trophy.json";
+import sunRematch from "./quest/duel-island/sun-rematch.json";
 import player from "./player.json";
 import party from "./party.json";
 import connection from "./connection.json";
@@ -102,6 +103,7 @@ export default {
   ...asukaTrophy,
   ...asukaRematch,
   ...sunTrophy,
+  ...sunRematch,
   ...player,
   ...party,
   ...connection,

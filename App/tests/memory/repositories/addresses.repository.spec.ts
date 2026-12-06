@@ -83,7 +83,7 @@ describe("AddressesRepository", () => {
       expect(AddressesRepository.getAllSideQuests()).toHaveLength(3);
       expect(AddressesRepository.getAllLegendaryWeapons()).toHaveLength(5);
       expect(AddressesRepository.getAllDriAgents()).toHaveLength(8);
-      expect(AddressesRepository.getAllDuelIsland()).toHaveLength(3);
+      expect(AddressesRepository.getAllDuelIsland()).toHaveLength(4);
       for (const quest of folderQuests) {
         expect(quest.id).not.toBe("");
         expect(quest.steps).not.toHaveLength(0);
@@ -118,6 +118,7 @@ describe("AddressesRepository", () => {
       expect(ids(AddressesRepository.getAllDuelIsland())).toEqual([
         "asukaRematch",
         "asukaTrophy",
+        "sunRematch",
         "sunTrophy",
       ]);
     });
