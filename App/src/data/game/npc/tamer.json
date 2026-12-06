@@ -1240,7 +1240,7 @@
           "min": 630,
           "max": 989
         },
-        "folderId": "completeOffenseFolder1",
+        "folderId": "completeAttackFolder1",
         "boosterId": 527
       },
       "second": {
@@ -1249,7 +1249,7 @@
           "min": 1218
         },
         "trophyRequired": "sunTrophy",
-        "folderId": "completeOffenseFolder2",
+        "folderId": "completeAttackFolder2",
         "boosterId": 527
       }
     },
@@ -1288,7 +1288,7 @@
           "min": 630,
           "max": 989
         },
-        "folderId": "completeDefenseFolder1",
+        "folderId": "completeGuardFolder1",
         "boosterId": 527
       },
       "second": {
@@ -1297,7 +1297,7 @@
           "min": 1218
         },
         "trophyRequired": "sunTrophy",
-        "folderId": "completeDefenseFolder2",
+        "folderId": "completeGuardFolder2",
         "boosterId": 527
       }
     },
@@ -1371,7 +1371,7 @@
           "min": 630,
           "max": 989
         },
-        "folderId": "outAttackFolder1",
+        "folderId": "allOutAttackFolder1",
         "boosterId": 528
       }
     },
@@ -1449,7 +1449,7 @@
           "min": 492,
           "max": 989
         },
-        "folderId": "brownProgramFolder1",
+        "folderId": "brownFolder1",
         "boosterId": 529
       }
     },
@@ -1654,7 +1654,7 @@
           "min": 795,
           "max": 1217
         },
-        "folderId": "programsOnlyFolder1",
+        "folderId": "programOnlyFolder1",
         "boosterId": 525
       }
     },
@@ -1693,7 +1693,7 @@
           "min": 795,
           "max": 1217
         },
-        "folderId": "punisherFolder1",
+        "folderId": "punishmentFolder1",
         "boosterId": 532
       }
     },
@@ -1732,7 +1732,7 @@
           "min": 795,
           "max": 1217
         },
-        "folderId": "evilBoysFolder1",
+        "folderId": "badBoyFolder1",
         "boosterId": 527
       }
     },
@@ -1805,7 +1805,7 @@
         "charismaRequired": {
           "min": 795
         },
-        "folderId": "strangeDigimonsFolder1",
+        "folderId": "strangeFolder1",
         "boosterId": 533
       }
     },
@@ -1820,7 +1820,7 @@
           "min": 795,
           "max": 1217
         },
-        "folderId": "evilOceanFolder1",
+        "folderId": "oceanEvilFolder1",
         "boosterId": 533
       }
     },
@@ -1894,7 +1894,7 @@
           "min": 795,
           "max": 1217
         },
-        "folderId": "perfectDefenseFolder1",
+        "folderId": "perfectGuardFolder1",
         "boosterId": 534
       }
     },
@@ -2007,7 +2007,7 @@
           "min": 990,
           "max": 1481
         },
-        "folderId": "monstrousStrengthFolder1",
+        "folderId": "monsterForceFolder1",
         "boosterId": 534
       }
     },
@@ -2046,7 +2046,7 @@
           "min": 990,
           "max": 1481
         },
-        "folderId": "angelicStrengthFolder1",
+        "folderId": "angelForceFolder1",
         "boosterId": 528
       }
     },
@@ -2081,7 +2081,7 @@
           "min": 990,
           "max": 1481
         },
-        "folderId": "confusedFolder1",
+        "folderId": "confuseFolder1",
         "boosterId": 531
       }
     },
@@ -2198,7 +2198,7 @@
           "min": 990,
           "max": 1481
         },
-        "folderId": "muscularFolder1",
+        "folderId": "muscleFolder1",
         "boosterId": 535
       }
     },
