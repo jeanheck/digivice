@@ -4390,10 +4390,6 @@
       }
     ]
   },
-  "energizedFolder1": {
-    "level": 4,
-    "cards": []
-  },
   "wingedHopeFolder1": {
     "level": 39,
     "cards": [
@@ -4535,14 +4531,6 @@
         "quantity": 1
       }
     ]
-  },
-  "digimonCrowdFolder1": {
-    "level": 4,
-    "cards": []
-  },
-  "digimonCrowdFolder2": {
-    "level": 4,
-    "cards": []
   },
   "deckDestroyerFolder1": {
     "level": 51,
@@ -4724,8 +4712,65 @@
     ]
   },
   "blazingFolder1": {
-    "level": 4,
-    "cards": []
+    "level": 61,
+    "cards": [
+      {
+        "id": "1020",
+        "quantity": 4
+      },
+      {
+        "id": "1021",
+        "quantity": 4
+      },
+      {
+        "id": "1039",
+        "quantity": 4
+      },
+      {
+        "id": "1046",
+        "quantity": 4
+      },
+      {
+        "id": "1056",
+        "quantity": 2
+      },
+      {
+        "id": "1193",
+        "quantity": 2
+      },
+      {
+        "id": "1202",
+        "quantity": 2
+      },
+      {
+        "id": "1207",
+        "quantity": 4
+      },
+      {
+        "id": "1210",
+        "quantity": 2
+      },
+      {
+        "id": "1211",
+        "quantity": 2
+      },
+      {
+        "id": "1214",
+        "quantity": 2
+      },
+      {
+        "id": "1215",
+        "quantity": 2
+      },
+      {
+        "id": "1229",
+        "quantity": 4
+      },
+      {
+        "id": "1231",
+        "quantity": 2
+      }
+    ]
   },
   "fewDigimonFolder1": {
     "level": 62,
@@ -6790,6 +6835,1413 @@
       {
         "id": "1278",
         "quantity": 2
+      }
+    ]
+  },
+  "digimonParadeFolder1": {
+    "level": 40,
+    "cards": [
+      {
+        "id": "1035",
+        "quantity": 4
+      },
+      {
+        "id": "1041",
+        "quantity": 3
+      },
+      {
+        "id": "1042",
+        "quantity": 4
+      },
+      {
+        "id": "1043",
+        "quantity": 4
+      },
+      {
+        "id": "1044",
+        "quantity": 4
+      },
+      {
+        "id": "1047",
+        "quantity": 4
+      },
+      {
+        "id": "1049",
+        "quantity": 2
+      },
+      {
+        "id": "1289",
+        "quantity": 4
+      },
+      {
+        "id": "1290",
+        "quantity": 2
+      },
+      {
+        "id": "1294",
+        "quantity": 2
+      },
+      {
+        "id": "1295",
+        "quantity": 2
+      },
+      {
+        "id": "1296",
+        "quantity": 2
+      },
+      {
+        "id": "1313",
+        "quantity": 3
+      }
+    ]
+  },
+  "digimonParadeFolder2": {
+    "level": 40,
+    "cards": [
+      {
+        "id": "1010",
+        "quantity": 2
+      },
+      {
+        "id": "1014",
+        "quantity": 2
+      },
+      {
+        "id": "1022",
+        "quantity": 2
+      },
+      {
+        "id": "1028",
+        "quantity": 2
+      },
+      {
+        "id": "1042",
+        "quantity": 2
+      },
+      {
+        "id": "1079",
+        "quantity": 2
+      },
+      {
+        "id": "1103",
+        "quantity": 2
+      },
+      {
+        "id": "1109",
+        "quantity": 2
+      },
+      {
+        "id": "1119",
+        "quantity": 2
+      },
+      {
+        "id": "1161",
+        "quantity": 2
+      },
+      {
+        "id": "1194",
+        "quantity": 2
+      },
+      {
+        "id": "1203",
+        "quantity": 2
+      },
+      {
+        "id": "1206",
+        "quantity": 2
+      },
+      {
+        "id": "1216",
+        "quantity": 2
+      },
+      {
+        "id": "1224",
+        "quantity": 4
+      },
+      {
+        "id": "1226",
+        "quantity": 2
+      },
+      {
+        "id": "1245",
+        "quantity": 2
+      },
+      {
+        "id": "1257",
+        "quantity": 2
+      },
+      {
+        "id": "1288",
+        "quantity": 2
+      }
+    ]
+  },
+  "powerUpFolder1": {
+    "level": 38,
+    "cards": [
+      {
+        "id": "1002",
+        "quantity": 2
+      },
+      {
+        "id": "1003",
+        "quantity": 4
+      },
+      {
+        "id": "1015",
+        "quantity": 4
+      },
+      {
+        "id": "1040",
+        "quantity": 2
+      },
+      {
+        "id": "1041",
+        "quantity": 2
+      },
+      {
+        "id": "1043",
+        "quantity": 4
+      },
+      {
+        "id": "1044",
+        "quantity": 2
+      },
+      {
+        "id": "1058",
+        "quantity": 4
+      },
+      {
+        "id": "1059",
+        "quantity": 4
+      },
+      {
+        "id": "1157",
+        "quantity": 2
+      },
+      {
+        "id": "1170",
+        "quantity": 3
+      },
+      {
+        "id": "1175",
+        "quantity": 2
+      },
+      {
+        "id": "1188",
+        "quantity": 4
+      },
+      {
+        "id": "1302",
+        "quantity": 1
+      }
+    ]
+  },
+  "powerUpFolder2": {
+    "level": 38,
+    "cards": [
+      {
+        "id": "1001",
+        "quantity": 3
+      },
+      {
+        "id": "1002",
+        "quantity": 4
+      },
+      {
+        "id": "1007",
+        "quantity": 3
+      },
+      {
+        "id": "1011",
+        "quantity": 2
+      },
+      {
+        "id": "1017",
+        "quantity": 2
+      },
+      {
+        "id": "1019",
+        "quantity": 1
+      },
+      {
+        "id": "1020",
+        "quantity": 4
+      },
+      {
+        "id": "1023",
+        "quantity": 2
+      },
+      {
+        "id": "1027",
+        "quantity": 3
+      },
+      {
+        "id": "1029",
+        "quantity": 3
+      },
+      {
+        "id": "1036",
+        "quantity": 1
+      },
+      {
+        "id": "1039",
+        "quantity": 2
+      },
+      {
+        "id": "1041",
+        "quantity": 4
+      },
+      {
+        "id": "1049",
+        "quantity": 3
+      },
+      {
+        "id": "1061",
+        "quantity": 1
+      },
+      {
+        "id": "1103",
+        "quantity": 1
+      },
+      {
+        "id": "1147",
+        "quantity": 1
+      }
+    ]
+  },
+  "blazingFolder2": {
+    "level": 61,
+    "cards": [
+      {
+        "id": "1008",
+        "quantity": 3
+      },
+      {
+        "id": "1015",
+        "quantity": 2
+      },
+      {
+        "id": "1018",
+        "quantity": 1
+      },
+      {
+        "id": "1020",
+        "quantity": 2
+      },
+      {
+        "id": "1021",
+        "quantity": 4
+      },
+      {
+        "id": "1022",
+        "quantity": 2
+      },
+      {
+        "id": "1023",
+        "quantity": 1
+      },
+      {
+        "id": "1025",
+        "quantity": 2
+      },
+      {
+        "id": "1039",
+        "quantity": 2
+      },
+      {
+        "id": "1041",
+        "quantity": 4
+      },
+      {
+        "id": "1042",
+        "quantity": 2
+      },
+      {
+        "id": "1116",
+        "quantity": 2
+      },
+      {
+        "id": "1193",
+        "quantity": 2
+      },
+      {
+        "id": "1194",
+        "quantity": 1
+      },
+      {
+        "id": "1195",
+        "quantity": 2
+      },
+      {
+        "id": "1209",
+        "quantity": 2
+      },
+      {
+        "id": "1218",
+        "quantity": 2
+      },
+      {
+        "id": "1219",
+        "quantity": 2
+      },
+      {
+        "id": "1249",
+        "quantity": 2
+      }
+    ]
+  },
+  "amaterasuGreenMaster1": {
+    "level": 70,
+    "cards": [
+      {
+        "id": "1013",
+        "quantity": 2
+      },
+      {
+        "id": "1014",
+        "quantity": 4
+      },
+      {
+        "id": "1015",
+        "quantity": 4
+      },
+      {
+        "id": "1152",
+        "quantity": 2
+      },
+      {
+        "id": "1153",
+        "quantity": 2
+      },
+      {
+        "id": "1156",
+        "quantity": 2
+      },
+      {
+        "id": "1157",
+        "quantity": 2
+      },
+      {
+        "id": "1161",
+        "quantity": 2
+      },
+      {
+        "id": "1160",
+        "quantity": 4
+      },
+      {
+        "id": "1166",
+        "quantity": 2
+      },
+      {
+        "id": "1169",
+        "quantity": 2
+      },
+      {
+        "id": "1170",
+        "quantity": 2
+      },
+      {
+        "id": "1173",
+        "quantity": 2
+      },
+      {
+        "id": "1181",
+        "quantity": 4
+      },
+      {
+        "id": "1182",
+        "quantity": 4
+      }
+    ]
+  },
+  "amaterasuGreenMaster2": {
+    "level": 70,
+    "cards": [
+      {
+        "id": "1008",
+        "quantity": 3
+      },
+      {
+        "id": "1012",
+        "quantity": 1
+      },
+      {
+        "id": "1013",
+        "quantity": 1
+      },
+      {
+        "id": "1014",
+        "quantity": 4
+      },
+      {
+        "id": "1015",
+        "quantity": 4
+      },
+      {
+        "id": "1041",
+        "quantity": 2
+      },
+      {
+        "id": "1146",
+        "quantity": 1
+      },
+      {
+        "id": "1148",
+        "quantity": 1
+      },
+      {
+        "id": "1147",
+        "quantity": 2
+      },
+      {
+        "id": "1152",
+        "quantity": 1
+      },
+      {
+        "id": "1153",
+        "quantity": 1
+      },
+      {
+        "id": "1154",
+        "quantity": 1
+      },
+      {
+        "id": "1155",
+        "quantity": 1
+      },
+      {
+        "id": "1156",
+        "quantity": 1
+      },
+      {
+        "id": "1157",
+        "quantity": 1
+      },
+      {
+        "id": "1160",
+        "quantity": 1
+      },
+      {
+        "id": "1165",
+        "quantity": 2
+      },
+      {
+        "id": "1166",
+        "quantity": 2
+      },
+      {
+        "id": "1167",
+        "quantity": 2
+      },
+      {
+        "id": "1168",
+        "quantity": 2
+      },
+      {
+        "id": "1181",
+        "quantity": 2
+      },
+      {
+        "id": "1182",
+        "quantity": 2
+      },
+      {
+        "id": "1184",
+        "quantity": 2
+      }
+    ]
+  },
+  "amaterasuBlackMaster1": {
+    "level": 60,
+    "cards": [
+      {
+        "id": "1026",
+        "quantity": 2
+      },
+      {
+        "id": "1027",
+        "quantity": 2
+      },
+      {
+        "id": "1028",
+        "quantity": 4
+      },
+      {
+        "id": "1029",
+        "quantity": 2
+      },
+      {
+        "id": "1248",
+        "quantity": 2
+      },
+      {
+        "id": "1249",
+        "quantity": 2
+      },
+      {
+        "id": "1250",
+        "quantity": 2
+      },
+      {
+        "id": "1251",
+        "quantity": 2
+      },
+      {
+        "id": "1252",
+        "quantity": 2
+      },
+      {
+        "id": "1254",
+        "quantity": 2
+      },
+      {
+        "id": "1255",
+        "quantity": 2
+      },
+      {
+        "id": "1258",
+        "quantity": 4
+      },
+      {
+        "id": "1259",
+        "quantity": 4
+      },
+      {
+        "id": "1261",
+        "quantity": 4
+      },
+      {
+        "id": "1273",
+        "quantity": 4
+      }
+    ]
+  },
+  "amaterasuBlackMaster2": {
+    "level": 60,
+    "cards": [
+      {
+        "id": "1008",
+        "quantity": 3
+      },
+      {
+        "id": "1024",
+        "quantity": 1
+      },
+      {
+        "id": "1025",
+        "quantity": 3
+      },
+      {
+        "id": "1026",
+        "quantity": 4
+      },
+      {
+        "id": "1027",
+        "quantity": 2
+      },
+      {
+        "id": "1028",
+        "quantity": 4
+      },
+      {
+        "id": "1029",
+        "quantity": 4
+      },
+      {
+        "id": "1033",
+        "quantity": 1
+      },
+      {
+        "id": "1041",
+        "quantity": 2
+      },
+      {
+        "id": "1232",
+        "quantity": 2
+      },
+      {
+        "id": "1233",
+        "quantity": 2
+      },
+      {
+        "id": "1234",
+        "quantity": 2
+      },
+      {
+        "id": "1237",
+        "quantity": 2
+      },
+      {
+        "id": "1241",
+        "quantity": 1
+      },
+      {
+        "id": "1242",
+        "quantity": 1
+      },
+      {
+        "id": "1243",
+        "quantity": 1
+      },
+      {
+        "id": "1244",
+        "quantity": 1
+      },
+      {
+        "id": "1252",
+        "quantity": 2
+      },
+      {
+        "id": "1253",
+        "quantity": 2
+      }
+    ]
+  },
+  "amaterasuWhiteMaster1": {
+    "level": 50,
+    "cards": [
+      {
+        "id": "1001",
+        "quantity": 2
+      },
+      {
+        "id": "1002",
+        "quantity": 4
+      },
+      {
+        "id": "1003",
+        "quantity": 2
+      },
+      {
+        "id": "1004",
+        "quantity": 2
+      },
+      {
+        "id": "1005",
+        "quantity": 2
+      },
+      {
+        "id": "1072",
+        "quantity": 2
+      },
+      {
+        "id": "1074",
+        "quantity": 2
+      },
+      {
+        "id": "1078",
+        "quantity": 4
+      },
+      {
+        "id": "1079",
+        "quantity": 2
+      },
+      {
+        "id": "1080",
+        "quantity": 4
+      },
+      {
+        "id": "1081",
+        "quantity": 4
+      },
+      {
+        "id": "1085",
+        "quantity": 4
+      },
+      {
+        "id": "1088",
+        "quantity": 4
+      },
+      {
+        "id": "1099",
+        "quantity": 2
+      }
+    ]
+  },
+  "amaterasuWhiteMaster2": {
+    "level": 50,
+    "cards": [
+      {
+        "id": "1000",
+        "quantity": 1
+      },
+      {
+        "id": "1001",
+        "quantity": 4
+      },
+      {
+        "id": "1002",
+        "quantity": 3
+      },
+      {
+        "id": "1003",
+        "quantity": 2
+      },
+      {
+        "id": "1004",
+        "quantity": 4
+      },
+      {
+        "id": "1008",
+        "quantity": 3
+      },
+      {
+        "id": "1033",
+        "quantity": 1
+      },
+      {
+        "id": "1039",
+        "quantity": 1
+      },
+      {
+        "id": "1041",
+        "quantity": 2
+      },
+      {
+        "id": "1043",
+        "quantity": 2
+      },
+      {
+        "id": "1060",
+        "quantity": 2
+      },
+      {
+        "id": "1061",
+        "quantity": 2
+      },
+      {
+        "id": "1062",
+        "quantity": 2
+      },
+      {
+        "id": "1063",
+        "quantity": 2
+      },
+      {
+        "id": "1068",
+        "quantity": 1
+      },
+      {
+        "id": "1070",
+        "quantity": 1
+      },
+      {
+        "id": "1071",
+        "quantity": 1
+      },
+      {
+        "id": "1072",
+        "quantity": 1
+      },
+      {
+        "id": "1074",
+        "quantity": 1
+      },
+      {
+        "id": "1079",
+        "quantity": 2
+      },
+      {
+        "id": "1082",
+        "quantity": 2
+      }
+    ]
+  },
+  "amaterasuDuelKing1": {
+    "level": 85,
+    "cards": [
+      {
+        "id": "1002",
+        "quantity": 2
+      },
+      {
+        "id": "1007",
+        "quantity": 2
+      },
+      {
+        "id": "1008",
+        "quantity": 3
+      },
+      {
+        "id": "1014",
+        "quantity": 4
+      },
+      {
+        "id": "1015",
+        "quantity": 2
+      },
+      {
+        "id": "1021",
+        "quantity": 2
+      },
+      {
+        "id": "1027",
+        "quantity": 2
+      },
+      {
+        "id": "1038",
+        "quantity": 1
+      },
+      {
+        "id": "1039",
+        "quantity": 4
+      },
+      {
+        "id": "1041",
+        "quantity": 4
+      },
+      {
+        "id": "1138",
+        "quantity": 2
+      },
+      {
+        "id": "1147",
+        "quantity": 3
+      },
+      {
+        "id": "1152",
+        "quantity": 4
+      },
+      {
+        "id": "1153",
+        "quantity": 2
+      },
+      {
+        "id": "1160",
+        "quantity": 3
+      }
+    ]
+  },
+  "amaterasuDuelKing2": {
+    "level": 85,
+    "cards": [
+      {
+        "id": "1000",
+        "quantity": 1
+      },
+      {
+        "id": "1003",
+        "quantity": 1
+      },
+      {
+        "id": "1006",
+        "quantity": 1
+      },
+      {
+        "id": "1008",
+        "quantity": 4
+      },
+      {
+        "id": "1012",
+        "quantity": 1
+      },
+      {
+        "id": "1014",
+        "quantity": 2
+      },
+      {
+        "id": "1015",
+        "quantity": 2
+      },
+      {
+        "id": "1016",
+        "quantity": 1
+      },
+      {
+        "id": "1018",
+        "quantity": 1
+      },
+      {
+        "id": "1024",
+        "quantity": 1
+      },
+      {
+        "id": "1025",
+        "quantity": 1
+      },
+      {
+        "id": "1027",
+        "quantity": 1
+      },
+      {
+        "id": "1030",
+        "quantity": 1
+      },
+      {
+        "id": "1032",
+        "quantity": 1
+      },
+      {
+        "id": "1033",
+        "quantity": 2
+      },
+      {
+        "id": "1034",
+        "quantity": 1
+      },
+      {
+        "id": "1038",
+        "quantity": 1
+      },
+      {
+        "id": "1039",
+        "quantity": 4
+      },
+      {
+        "id": "1041",
+        "quantity": 1
+      },
+      {
+        "id": "1060",
+        "quantity": 1
+      },
+      {
+        "id": "1146",
+        "quantity": 3
+      },
+      {
+        "id": "1152",
+        "quantity": 1
+      },
+      {
+        "id": "1197",
+        "quantity": 1
+      },
+      {
+        "id": "1232",
+        "quantity": 1
+      },
+      {
+        "id": "1240",
+        "quantity": 1
+      },
+      {
+        "id": "1267",
+        "quantity": 1
+      },
+      {
+        "id": "1275",
+        "quantity": 1
+      },
+      {
+        "id": "1276",
+        "quantity": 1
+      },
+      {
+        "id": "1277",
+        "quantity": 1
+      }
+    ]
+  },
+  "amaterasuBlueMaster1": {
+    "level": 80,
+    "cards": [
+      {
+        "id": "1007",
+        "quantity": 4
+      },
+      {
+        "id": "1008",
+        "quantity": 4
+      },
+      {
+        "id": "1009",
+        "quantity": 2
+      },
+      {
+        "id": "1010",
+        "quantity": 4
+      },
+      {
+        "id": "1011",
+        "quantity": 2
+      },
+      {
+        "id": "1104",
+        "quantity": 2
+      },
+      {
+        "id": "1107",
+        "quantity": 2
+      },
+      {
+        "id": "1109",
+        "quantity": 2
+      },
+      {
+        "id": "1113",
+        "quantity": 2
+      },
+      {
+        "id": "1119",
+        "quantity": 2
+      },
+      {
+        "id": "1123",
+        "quantity": 2
+      },
+      {
+        "id": "1125",
+        "quantity": 2
+      },
+      {
+        "id": "1134",
+        "quantity": 2
+      },
+      {
+        "id": "1140",
+        "quantity": 4
+      },
+      {
+        "id": "1144",
+        "quantity": 4
+      }
+    ]
+  },
+  "amaterasuBlueMaster2": {
+    "level": 80,
+    "cards": [
+      {
+        "id": "1006",
+        "quantity": 1
+      },
+      {
+        "id": "1007",
+        "quantity": 4
+      },
+      {
+        "id": "1008",
+        "quantity": 2
+      },
+      {
+        "id": "1009",
+        "quantity": 2
+      },
+      {
+        "id": "1010",
+        "quantity": 3
+      },
+      {
+        "id": "1011",
+        "quantity": 4
+      },
+      {
+        "id": "1033",
+        "quantity": 1
+      },
+      {
+        "id": "1041",
+        "quantity": 2
+      },
+      {
+        "id": "1103",
+        "quantity": 2
+      },
+      {
+        "id": "1104",
+        "quantity": 2
+      },
+      {
+        "id": "1105",
+        "quantity": 2
+      },
+      {
+        "id": "1107",
+        "quantity": 1
+      },
+      {
+        "id": "1108",
+        "quantity": 1
+      },
+      {
+        "id": "1111",
+        "quantity": 1
+      },
+      {
+        "id": "1114",
+        "quantity": 1
+      },
+      {
+        "id": "1115",
+        "quantity": 1
+      },
+      {
+        "id": "1119",
+        "quantity": 1
+      },
+      {
+        "id": "1121",
+        "quantity": 1
+      },
+      {
+        "id": "1124",
+        "quantity": 4
+      },
+      {
+        "id": "1138",
+        "quantity": 2
+      },
+      {
+        "id": "1139",
+        "quantity": 2
+      }
+    ]
+  },
+  "amaterasuRedMaster1": {
+    "level": 75,
+    "cards": [
+      {
+        "id": "1019",
+        "quantity": 4
+      },
+      {
+        "id": "1020",
+        "quantity": 4
+      },
+      {
+        "id": "1021",
+        "quantity": 4
+      },
+      {
+        "id": "1022",
+        "quantity": 4
+      },
+      {
+        "id": "1192",
+        "quantity": 2
+      },
+      {
+        "id": "1200",
+        "quantity": 4
+      },
+      {
+        "id": "1204",
+        "quantity": 4
+      },
+      {
+        "id": "1211",
+        "quantity": 4
+      },
+      {
+        "id": "1218",
+        "quantity": 4
+      },
+      {
+        "id": "1224",
+        "quantity": 3
+      },
+      {
+        "id": "1225",
+        "quantity": 3
+      }
+    ]
+  },
+  "amaterasuRedMaster2": {
+    "level": 75,
+    "cards": [
+      {
+        "id": "1008",
+        "quantity": 3
+      },
+      {
+        "id": "1018",
+        "quantity": 2
+      },
+      {
+        "id": "1019",
+        "quantity": 2
+      },
+      {
+        "id": "1021",
+        "quantity": 4
+      },
+      {
+        "id": "1022",
+        "quantity": 4
+      },
+      {
+        "id": "1025",
+        "quantity": 1
+      },
+      {
+        "id": "1033",
+        "quantity": 1
+      },
+      {
+        "id": "1041",
+        "quantity": 2
+      },
+      {
+        "id": "1043",
+        "quantity": 1
+      },
+      {
+        "id": "1189",
+        "quantity": 2
+      },
+      {
+        "id": "1190",
+        "quantity": 2
+      },
+      {
+        "id": "1191",
+        "quantity": 2
+      },
+      {
+        "id": "1197",
+        "quantity": 2
+      },
+      {
+        "id": "1200",
+        "quantity": 1
+      },
+      {
+        "id": "1206",
+        "quantity": 1
+      },
+      {
+        "id": "1209",
+        "quantity": 1
+      },
+      {
+        "id": "1211",
+        "quantity": 3
+      },
+      {
+        "id": "1212",
+        "quantity": 1
+      },
+      {
+        "id": "1217",
+        "quantity": 1
+      },
+      {
+        "id": "1218",
+        "quantity": 1
+      },
+      {
+        "id": "1224",
+        "quantity": 1
+      },
+      {
+        "id": "1225",
+        "quantity": 1
+      },
+      {
+        "id": "1226",
+        "quantity": 1
+      }
+    ]
+  },
+  "blackFakeFolder": {
+    "level": 41,
+    "cards": [
+      {
+        "id": "1027",
+        "quantity": 4
+      },
+      {
+        "id": "1026",
+        "quantity": 4
+      },
+      {
+        "id": "1029",
+        "quantity": 4
+      },
+      {
+        "id": "1039",
+        "quantity": 3
+      },
+      {
+        "id": "1041",
+        "quantity": 2
+      },
+      {
+        "id": "1248",
+        "quantity": 4
+      },
+      {
+        "id": "1251",
+        "quantity": 4
+      },
+      {
+        "id": "1262",
+        "quantity": 1
+      },
+      {
+        "id": "1263",
+        "quantity": 1
+      },
+      {
+        "id": "1267",
+        "quantity": 4
+      },
+      {
+        "id": "1270",
+        "quantity": 4
+      },
+      {
+        "id": "1274",
+        "quantity": 4
+      },
+      {
+        "id": "1289",
+        "quantity": 1
+      }
+    ]
+  },
+  "whiteFakeFolder": {
+    "level": 42,
+    "cards": [
+      {
+        "id": "1001",
+        "quantity": 4
+      },
+      {
+        "id": "1003",
+        "quantity": 4
+      },
+      {
+        "id": "1005",
+        "quantity": 3
+      },
+      {
+        "id": "1039",
+        "quantity": 3
+      },
+      {
+        "id": "1041",
+        "quantity": 2
+      },
+      {
+        "id": "1071",
+        "quantity": 4
+      },
+      {
+        "id": "1080",
+        "quantity": 4
+      },
+      {
+        "id": "1096",
+        "quantity": 4
+      },
+      {
+        "id": "1099",
+        "quantity": 4
+      },
+      {
+        "id": "1101",
+        "quantity": 4
+      },
+      {
+        "id": "1102",
+        "quantity": 3
+      },
+      {
+        "id": "1290",
+        "quantity": 1
       }
     ]
   }

@@ -3237,8 +3237,8 @@
       {
         "id": "patrol1ZhuQueCity",
         "coordinates": {
-          "x": 30,
-          "y": 50
+          "x": 38,
+          "y": 65
         },
         "labelPlacement": "below"
       },
@@ -3246,9 +3246,9 @@
         "id": "patrol2ZhuQueCity",
         "coordinates": {
           "x": 50,
-          "y": 50
+          "y": 60
         },
-        "labelPlacement": "below"
+        "labelPlacement": "above"
       }
     ]
   },
