@@ -256,8 +256,10 @@ Below are the links to where the Digimon images were taken from, as well as the 
 - **SkullMeramon** *by KrytenKoro* [Digimon Wiki](https://digimon.fandom.com/wiki/SkullMeramon?file=SkullMeramon_b.jpg)
 - **SkullSatamon** *by Kamirisu JxS* [Digimon Wiki](https://digitalmonster.fandom.com/pt/wiki/SkullSatamon?file=SkullSatamon_b.jpg)
 - **Snimon** *by ShikaSS* [Digimon Wiki](https://digitalmonster.fandom.com/pt/wiki/Snimon/Galeria?file=Snimon_b.jpg)
+- **Snimon(Orange)** *by Me, using the follow image as inspiration* [Digimon Wiki](https://digitalmonster.fandom.com/pt/wiki/Snimon/Galeria?file=Snimon_b.jpg)
 - **Sukamon** *by KrytenKoro* [Digimon Wiki](https://digimon.fandom.com/wiki/Sukamon?file=Sukamon_b.jpg)
 - **Tankmon** *by ShikaSS* [Digimon Wiki](https://digitalmonster.fandom.com/pt/wiki/Tankmon/Galeria?file=Tankmon_b.jpg)
+- **Tankmon(Blue)** *by Me, using the follow image as inspiration* [Digimon Wiki](https://digitalmonster.fandom.com/pt/wiki/Tankmon/Galeria?file=Tankmon_b.jpg)
 - **Tapirmon** *by KrytenKoro* [Digimon Wiki](https://digimon.fandom.com/wiki/Tapirmon?file=Tapirmon_b.jpg)
 - **Thundermon** *by KrytenKoro* [Digimon Wiki](https://digimon.fandom.com/wiki/Thundermon?file=Thundermon_b.jpg)
 - **Tortomon** *by ShikaSS* [Digimon Wiki](https://digitalmonster.fandom.com/pt/wiki/Tortamon?file=Tortamon_b.jpg)
@@ -265,9 +267,11 @@ Below are the links to where the Digimon images were taken from, as well as the 
 - **Tuskmon** *by Kamirisu JxS* [Digimon Wiki](https://digitalmonster.fandom.com/pt/wiki/Tuskmon?file=Tuskmon_b.jpg)
 - **Tyrannomon** *by KrytenKoro* [Digimon Wiki](https://digimon.fandom.com/wiki/Tyrannomon?file=Tyrannomon_b.jpg)
 - **Vademon** *by Kamirisu JxS* [Digimon Wiki](https://digitalmonster.fandom.com/pt/wiki/Vademon/Galeria?file=Vademon_b.jpg)
+- **Vademon(Red)** *by Me, using the follow image as inspiration* [Digimon Wiki](https://digitalmonster.fandom.com/pt/wiki/Vademon/Galeria?file=Vademon_b.jpg)
 - **Vegiemon** *by Kamirisu JxS* [Digimon Wiki](https://digitalmonster.fandom.com/pt/wiki/Vegimon/Galeria?file=Vegimon_b.jpg)
 - **Vemmon** *by ShikaSS* [Digimon Wiki](https://digitalmonster.fandom.com/pt/wiki/Bemmon/Galeria?file=Bemmon_b.jpg)
 - **Vikemon** *by Kamirisu JxS* [Digimon Wiki](https://digitalmonster.fandom.com/pt/wiki/Vikemon?file=Vikemon_b.jpg)
+- **Vikemon(Blue)** *by Me, using the follow image as inspiration* [Digimon Wiki](https://digitalmonster.fandom.com/pt/wiki/Vikemon?file=Vikemon_b.jpg)
 - **Vilemon** *by KrytenKoro* [Digimon Wiki](https://digimon.fandom.com/wiki/Vilemon?file=Vilemon_b.jpg)
 - **Vilemon(Purple)** *by Digital Monsters Almanac* [Digital Monsters Almanac](http://dma.wtw-x.net/dexvile2.shtml)
 - **WaruMonzaemon** *by ShikaSS* [Digimon Wiki](https://digitalmonster.fandom.com/pt/wiki/WaruMonzaemon?file=WaruMonzaemon_b.jpg)
@@ -303,6 +307,7 @@ Below are the links to where the Digimon images were taken from, as well as the 
 - **Piedmon** *by Lanate* [Digimon Wiki](https://digimon.fandom.com/wiki/Piedmon?file=Piedmon_b.jpg)
 - **Infermon** *by Kamirisu JxS* [Digimon Wiki](https://digitalmonster.fandom.com/pt/wiki/Infermon?file=Infermon_b.jpg)
 - **Creepymon** *by Final Cannon* [Digimon Universe Wiki](https://digimon.fandom.com/pl/wiki/Creepymon?file=Daemon_normal_mode.jpg)
+- **BK Seraphimon** *by Me, using the follow image as inspiration* [Digimon Wiki](https://digimon.fandom.com/wiki/Seraphimon?file=Seraphimon_b.jpg)
 
 ### Digievolutions
 
