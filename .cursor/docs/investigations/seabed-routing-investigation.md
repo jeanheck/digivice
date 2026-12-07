@@ -24,6 +24,7 @@ Example routes (confirmed):
 | `023E` Suzaku City | `02E2` → `02E0` | `0241` Suzaku UG Lake | `0x07` |
 | `0227` Divermon's Lake | `02E2` → `02E0` | `0228` Duel Island | `0x08` |
 | `0228` Duel Island | `02E0` → `02E2` | `0227` Divermon's Lake | `0x08` *(same corridor, reverse)* |
+| `0296` Divermon's Lake Amaterasu | `02E2` → `02E0` | `0297` Duel Island Amaterasu | `0x12` *(dive→Duel Island confirmed; reverse not snapped)* |
 
 Location IDs reference `App/src/data/game/map.json`.
 

@@ -51,8 +51,15 @@ Wired as `player.seabedRoute` in the TS memory layer (`PlayerReader` / `PlayerAs
 |-----------|---------------------------|
 | `0x07` | Suzaku City (`023E`) ↔ Suzaku UG Lake (`0241`) |
 | `0x08` | Divermon's Lake (`0227`) ↔ Duel Island (`0228`) *(both directions)* |
+| `0x12` | Divermon's Lake Amaterasu (`0296`) ↔ Duel Island Amaterasu (`0297`) *(dive→Duel Island confirmed; reverse suspected)* |
 
 Table incomplete — more dive points not yet mapped.
+
+**Asuka vs Amaterasu same corridor (confirmed, 2026-05-07 snaps):** shared seabed
+segment path `02E2` → `02E0`, same `MapVariant` `0x01`, same addresses. Only
+`seabedRoute` and first-segment `PreviousMapId` differ (`0x08`/`0227` vs
+`0x12`/`0296`). Snaps: `seabed-1`/`seabed-2` (Amaterasu) +
+`seabed-1-asuka`/`seabed-2-asuka`.
 
 ### IsSubmerged / MapVariant — `0x48D7A` (confirmed, in `player-addresses.json`)
 
@@ -101,7 +108,8 @@ Amaterasu ids ≥ `0x80`) and heap noise `0x145C5A`. Pair-only candidates
 
 Resolve the server from the MapId range, using `0x4B410` (field MapId) in
 battle. Shared maps (seabed `02E0`–`02E7`, Circuit `02E9`/`02ED`) remain
-ambiguous; no Asuka-side seabed snapshot was available to test them.
+ambiguous by MapId alone; on seabed use `seabedRoute` (`0x48D78`) — e.g.
+Divermon's↔Duel Island is `0x08` Asuka vs `0x12` Amaterasu (confirmed).
 
 ---
 

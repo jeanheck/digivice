@@ -442,5 +442,40 @@
         ]
       }
     }
+  },
+  "18": {
+    "enemies": {
+      "walking": [
+        "101"
+      ]
+    },
+    "maps": {
+      "02E2-1": {
+        "emerge": [
+          {
+            "on": "topLeft",
+            "location": "0296"
+          }
+        ],
+        "left": [],
+        "right": [
+          "02E0",
+          "0297"
+        ]
+      },
+      "02E0-1": {
+        "emerge": [
+          {
+            "on": "topRight",
+            "location": "0297"
+          }
+        ],
+        "left": [
+          "02E2",
+          "0296"
+        ],
+        "right": []
+      }
+    }
   }
 }
