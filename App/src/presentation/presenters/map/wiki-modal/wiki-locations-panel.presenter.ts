@@ -17,6 +17,7 @@ import { EquipmentShopRepository } from "@/presentation/repositories/equipment-s
 import { ItemShopRepository } from "@/presentation/repositories/item-shop.repository";
 import type { MapTamerRaw } from "@/presentation/repositories/tables/raws/map/map-tamer.raw";
 import type { CoordinatesRaw } from "@/presentation/repositories/tables/raws/quest/coordinates.raw";
+import { MapService } from "@/presentation/services/map.service";
 import { MomentService } from "@/presentation/services/moment.service";
 import { QuestService } from "@/presentation/services/quest.service";
 import type { EnemySource } from "@/shared/types/enemy-source.type";
@@ -36,11 +37,13 @@ export class WikiLocationsPanelPresenter {
   ): WikiLocationsPanelViewModel {
     const locationRaw = MapRepository.getMapById(locationId);
     const worldLocation = WikiLocationsPanelPresenter.toCoordinates(locationRaw.worldLocation);
+    const worldImageName =
+      MapService.getThemeByMapId(locationId) === "amaterasu" ? "Amaterasu" : "Asuka";
     const localImageUrl = ImageCatalog.getLocationImageUrl(locationRaw.imageName);
 
     return {
-      asukaSlides: WikiLocationsPanelPresenter.getSlides(
-        ImageCatalog.getLocationImageUrl("Asuka"),
+      worldSlides: WikiLocationsPanelPresenter.getSlides(
+        ImageCatalog.getLocationImageUrl(worldImageName),
         worldLocation,
       ),
       localSlides: WikiLocationsPanelPresenter.getSlides(localImageUrl, null),

@@ -3,7 +3,6 @@ import { computed, onUnmounted, ref, watch, type Ref } from "vue";
 import MapFrame from "@/ui/components/map-frame/MapFrame.vue";
 import WikiLocalMap from "@/ui/components/wiki-modal/wiki-locations-panel/WikiLocalMap.vue";
 import WikiLocationEncounters from "@/ui/components/wiki-modal/wiki-locations-panel/WikiLocationEncounters.vue";
-import { ImageCatalog } from "@/ui/catalogs/image.catalog";
 import { MapFrameWidthPx } from "@/shared/constants/map-display.constant";
 import { useImageNaturalAspectRatio } from "@/ui/composables/use-image-natural-aspect-ratio";
 import { WikiLocationsPanelPresenter } from "@/presentation/presenters/map/wiki-modal/wiki-locations-panel.presenter";
@@ -51,15 +50,15 @@ const interactionLines = computed(() => {
   });
 });
 
-const asukaImageUrl = computed(() => {
-  return ImageCatalog.getLocationImageUrl("Asuka");
+const worldImageUrl = computed(() => {
+  return locationsViewModel.value.worldSlides[0]?.imageUrl ?? null;
 });
 
 const localImageUrl = computed(() => {
   return locationsViewModel.value.localSlides[0]?.imageUrl ?? null;
 });
 
-const { aspectRatio: asukaAspectRatio } = useImageNaturalAspectRatio(asukaImageUrl);
+const { aspectRatio: worldAspectRatio } = useImageNaturalAspectRatio(worldImageUrl);
 const { aspectRatio: localAspectRatio } = useImageNaturalAspectRatio(localImageUrl);
 
 const LocalMapMaxSlotRatio = 0.95;
@@ -131,7 +130,7 @@ onUnmounted(() => {
 });
 
 const worldMapWidth = computed(() => {
-  return computeMapWidth(worldMapSlotHeightPx.value, asukaAspectRatio.value);
+  return computeMapWidth(worldMapSlotHeightPx.value, worldAspectRatio.value);
 });
 
 const localMapWidth = computed(() => {
@@ -183,8 +182,8 @@ const handleOpenItemShop = (itemShopId: string): void => {
           class="flex-[0_0_75%] min-h-0 flex flex-col justify-center items-center"
         >
           <MapFrame
-            v-if="locationsViewModel.asukaSlides.length > 0"
-            :slides="locationsViewModel.asukaSlides"
+            v-if="locationsViewModel.worldSlides.length > 0"
+            :slides="locationsViewModel.worldSlides"
             :width="worldMapWidth"
             :max-height="null"
           />
