@@ -52,6 +52,13 @@ Wired as `player.seabedRoute` in the TS memory layer (`PlayerReader` / `PlayerAs
 | `0x07` | Suzaku City (`023E`) ↔ Suzaku UG Lake (`0241`) |
 | `0x08` | Divermon's Lake (`0227`) ↔ Duel Island (`0228`) *(both directions)* |
 | `0x12` | Divermon's Lake Amaterasu (`0296`) ↔ Duel Island Amaterasu (`0297`) *(dive→Duel Island confirmed; reverse suspected)* |
+| `0x0B` | Central Park Amaterasu (`028C`) / Kicking Forest Amaterasu (`0299`) / Bulk Bridge Amaterasu (`02A2`) — mirror of Asuka route `0x01` *(on `02E5` after battle confirmed)* |
+| `0x0D` | Plug Cape Amaterasu (`028F`) ↔ North Badland E Amaterasu (`02B5`) — mirror of Asuka route `0x03` *(dive from `028F` confirmed)* |
+| `0x0E` | Shell Beach Amaterasu (`028E`) / Phoenix Bay Amaterasu (`02A8`) / Ether Jungle Amaterasu (`02A9`) — mirror of Asuka route `0x04` *(dive from `028E` confirmed)* |
+| `0x0F` | Lake of Ice Amaterasu (`02CE`) ↔ Pelche Oasis Amaterasu (`02B3`) — mirror of Asuka route `0x05` *(route id + Whamon(Blue) confirmed)* |
+| `0x10` | Lake of Ice Amaterasu (`02CE`) dead-end — mirror of Asuka route `0x06` *(user: lake-of-ice-2 ends in dead-end)* |
+| `0x11` | Zhu Que City (`02AB`) ↔ Zhu Que UG Lake (`02AE`) — mirror of Asuka Suzaku route `0x07` *(dive from `02AB` confirmed)* |
+| `0x13` | South Cape Amaterasu (`02AA`) ↔ South Badland Amaterasu (`02B1`) — mirror of Asuka route `0x09` *(dive from `02AA` confirmed)* |
 
 Table incomplete — more dive points not yet mapped.
 

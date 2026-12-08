@@ -443,6 +443,328 @@
       }
     }
   },
+  "11": {
+    "enemies": {
+      "walking": [
+        "140"
+      ]
+    },
+    "maps": {
+      "02E0-1": {
+        "emerge": [
+          {
+            "on": "topRight",
+            "location": "0299"
+          }
+        ],
+        "left": [
+          "02E6",
+          "028C"
+        ],
+        "right": []
+      },
+      "02E6-1": {
+        "emerge": [],
+        "left": [
+          "02E5",
+          "028C"
+        ],
+        "right": [
+          "02E0",
+          "0299"
+        ]
+      },
+      "02E5-1": {
+        "emerge": [
+          {
+            "on": "top",
+            "location": "028C"
+          }
+        ],
+        "left": [
+          "02E4",
+          "02A2"
+        ],
+        "right": [
+          "02E6",
+          "0299"
+        ]
+      },
+      "02E4-1": {
+        "emerge": [],
+        "left": [
+          "02E5",
+          "02A2"
+        ],
+        "right": [
+          "02E5",
+          "028C"
+        ]
+      },
+      "02E5-2": {
+        "emerge": [
+          {
+            "on": "top",
+            "location": "02A2"
+          }
+        ],
+        "left": [
+          "02E7"
+        ],
+        "right": [
+          "02E4",
+          "028C"
+        ]
+      },
+      "02E7-1": {
+        "emerge": [],
+        "left": [],
+        "right": [
+          "02E5",
+          "02A2"
+        ]
+      }
+    }
+  },
+  "13": {
+    "enemies": {
+      "walking": [
+        "141"
+      ]
+    },
+    "maps": {
+      "02E3-1": {
+        "emerge": [
+          {
+            "on": "topRight",
+            "location": "028F"
+          }
+        ],
+        "left": [
+          "02E6",
+          "02B5"
+        ],
+        "right": []
+      },
+      "02E6-1": {
+        "emerge": [],
+        "left": [
+          "02E2",
+          "02B5"
+        ],
+        "right": [
+          "02E3",
+          "028F"
+        ]
+      },
+      "02E2-1": {
+        "emerge": [
+          {
+            "on": "topLeft",
+            "location": "02B5"
+          }
+        ],
+        "left": [],
+        "right": [
+          "02E6",
+          "028F"
+        ]
+      }
+    }
+  },
+  "14": {
+    "enemies": {
+      "walking": [
+        "140"
+      ]
+    },
+    "maps": {
+      "02E3-1": {
+        "emerge": [
+          {
+            "on": "topRight",
+            "location": "028E"
+          }
+        ],
+        "left": [
+          "02E4",
+          "02A8"
+        ],
+        "right": []
+      },
+      "02E4-1": {
+        "emerge": [],
+        "left": [
+          "02E5",
+          "02A8"
+        ],
+        "right": [
+          "02E3",
+          "028E"
+        ]
+      },
+      "02E5-1": {
+        "emerge": [
+          {
+            "on": "top",
+            "location": "02A8"
+          }
+        ],
+        "left": [
+          "02E2",
+          "02A9"
+        ],
+        "right": [
+          "02E4",
+          "028E"
+        ]
+      },
+      "02E2-1": {
+        "emerge": [
+          {
+            "on": "topLeft",
+            "location": "02A9"
+          }
+        ],
+        "left": [],
+        "right": [
+          "02E5",
+          "02A8"
+        ]
+      }
+    }
+  },
+  "15": {
+    "enemies": {
+      "walking": [
+        "215"
+      ]
+    },
+    "maps": {
+      "02E3-1": {
+        "emerge": [
+          {
+            "on": "topRight",
+            "location": "02CE"
+          }
+        ],
+        "left": [
+          "02E4",
+          "02B3"
+        ],
+        "right": []
+      },
+      "02E4-1": {
+        "emerge": [],
+        "left": [
+          "02E6",
+          "02B3"
+        ],
+        "right": [
+          "02E3",
+          "02CE"
+        ]
+      },
+      "02E6-1": {
+        "emerge": [],
+        "left": [
+          "02E2",
+          "02B3"
+        ],
+        "right": [
+          "02E4",
+          "02CE"
+        ]
+      },
+      "02E2-1": {
+        "emerge": [
+          {
+            "on": "topLeft",
+            "location": "02B3"
+          }
+        ],
+        "left": [],
+        "right": [
+          "02E6",
+          "02CE"
+        ]
+      }
+    }
+  },
+  "16": {
+    "enemies": {
+      "walking": [
+        "215"
+      ]
+    },
+    "maps": {
+      "02E3-1": {
+        "emerge": [
+          {
+            "on": "topRight",
+            "location": "02CE"
+          }
+        ],
+        "left": [
+          "02E4"
+        ],
+        "right": []
+      },
+      "02E4-1": {
+        "emerge": [],
+        "left": [
+          "02E7"
+        ],
+        "right": [
+          "02E3",
+          "02CE"
+        ]
+      },
+      "02E7-1": {
+        "emerge": [],
+        "left": [],
+        "right": [
+          "02E4",
+          "02CE"
+        ]
+      }
+    }
+  },
+  "17": {
+    "enemies": {
+      "walking": [
+        "140"
+      ]
+    },
+    "maps": {
+      "02E2-1": {
+        "emerge": [
+          {
+            "on": "topLeft",
+            "location": "02AB"
+          }
+        ],
+        "left": [],
+        "right": [
+          "02E0",
+          "02AE"
+        ]
+      },
+      "02E0-1": {
+        "emerge": [
+          {
+            "on": "topRight",
+            "location": "02AE"
+          }
+        ],
+        "left": [
+          "02E2",
+          "02AB"
+        ],
+        "right": []
+      }
+    }
+  },
   "18": {
     "enemies": {
       "walking": [
@@ -475,6 +797,52 @@
           "0296"
         ],
         "right": []
+      }
+    }
+  },
+  "19": {
+    "enemies": {
+      "walking": [
+        "141"
+      ]
+    },
+    "maps": {
+      "02E3-1": {
+        "emerge": [
+          {
+            "on": "topRight",
+            "location": "02AA"
+          }
+        ],
+        "left": [
+          "02E6",
+          "02B1"
+        ],
+        "right": []
+      },
+      "02E6-1": {
+        "emerge": [],
+        "left": [
+          "02E2",
+          "02B1"
+        ],
+        "right": [
+          "02E3",
+          "02AA"
+        ]
+      },
+      "02E2-1": {
+        "emerge": [
+          {
+            "on": "topLeft",
+            "location": "02B1"
+          }
+        ],
+        "left": [],
+        "right": [
+          "02E6",
+          "02AA"
+        ]
       }
     }
   }

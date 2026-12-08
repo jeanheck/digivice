@@ -25,6 +25,11 @@ Example routes (confirmed):
 | `0227` Divermon's Lake | `02E2` → `02E0` | `0228` Duel Island | `0x08` |
 | `0228` Duel Island | `02E0` → `02E2` | `0227` Divermon's Lake | `0x08` *(same corridor, reverse)* |
 | `0296` Divermon's Lake Amaterasu | `02E2` → `02E0` | `0297` Duel Island Amaterasu | `0x12` *(dive→Duel Island confirmed; reverse not snapped)* |
+| `028C` Central Park Amaterasu | mirror of Asuka route `0x01` | `0299` Kicking Forest / `02A2` Bulk Bridge Amaterasu | `0x0B` |
+| `028F` Plug Cape Amaterasu | mirror of Asuka route `0x03` | `02B5` North Badland E Amaterasu | `0x0D` |
+| `028E` Shell Beach Amaterasu | mirror of Asuka route `0x04` (`02E3`/`02E4`/`02E5`/`02E2`) | `02A8` Phoenix Bay Amaterasu / `02A9` Ether Jungle Amaterasu | `0x0E` |
+| `02AB` Zhu Que City | `02E2` → `02E0` | `02AE` Zhu Que UG Lake | `0x11` |
+| `02AA` South Cape Amaterasu | mirror of Asuka route `0x09` | `02B1` South Badland Amaterasu | `0x13` |
 
 Location IDs reference `App/src/data/game/map.json`.
 
