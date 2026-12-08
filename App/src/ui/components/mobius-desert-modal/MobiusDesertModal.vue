@@ -63,7 +63,7 @@ function closeModal(): void {
         />
       </div>
       <div class="h-full min-h-0 w-1/2">
-        <MobiusDesertAreaDetails :selected-area="selectedArea" />
+        <MobiusDesertAreaDetails :selected-area="selectedArea" :location-id="location.id" />
       </div>
     </div>
   </Modal>

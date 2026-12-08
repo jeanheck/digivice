@@ -15,9 +15,17 @@ const emit = defineEmits<{
   "select-area": [area: DesertAreaViewModel];
 }>();
 
-const desertAreasViewModel = MobiusDesertAreasPresenter.getAreas();
-const desertAreas = desertAreasViewModel.areas.flat();
-const desertGridSize = desertAreasViewModel.gridSize;
+const desertAreasViewModel = computed(() => {
+  return MobiusDesertAreasPresenter.getAreas(props.location.id);
+});
+
+const desertAreas = computed(() => {
+  return desertAreasViewModel.value.areas.flat();
+});
+
+const desertGridSize = computed(() => {
+  return desertAreasViewModel.value.gridSize;
+});
 
 const currentAreaLabel = computed(() => {
   return MobiusDesertAreasPresenter.getCurrentAreaLabel(props.location.id, props.mapVariant);
@@ -44,23 +52,23 @@ function onAreaClick(area: DesertAreaViewModel): void {
 }
 
 function getRightNeighbor(areaIndex: number): DesertAreaViewModel | null {
-  if ((areaIndex + 1) % desertGridSize === 0) {
+  if ((areaIndex + 1) % desertGridSize.value === 0) {
     return null;
   }
 
-  return desertAreas[areaIndex + 1] ?? null;
+  return desertAreas.value[areaIndex + 1] ?? null;
 }
 
 function getBottomNeighbor(areaIndex: number): DesertAreaViewModel | null {
-  if (areaIndex >= desertAreas.length - desertGridSize) {
+  if (areaIndex >= desertAreas.value.length - desertGridSize.value) {
     return null;
   }
 
-  return desertAreas[areaIndex + desertGridSize] ?? null;
+  return desertAreas.value[areaIndex + desertGridSize.value] ?? null;
 }
 
 function hasRightConnection(areaIndex: number): boolean {
-  const source = desertAreas[areaIndex];
+  const source = desertAreas.value[areaIndex];
   if (source === undefined) {
     return false;
   }
@@ -69,7 +77,7 @@ function hasRightConnection(areaIndex: number): boolean {
 }
 
 function hasBottomConnection(areaIndex: number): boolean {
-  const source = desertAreas[areaIndex];
+  const source = desertAreas.value[areaIndex];
   if (source === undefined) {
     return false;
   }

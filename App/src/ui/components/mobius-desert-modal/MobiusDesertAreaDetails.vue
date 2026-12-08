@@ -8,10 +8,11 @@ import type { MapFrameSlideViewModel } from "@/presentation/viewmodels/map-frame
 
 const props = defineProps<{
   selectedArea: DesertAreaViewModel | null;
+  locationId: string;
 }>();
 
 const areaDetails = computed(() => {
-  return MobiusDesertAreaDetailsPresenter.getAreaDetails(props.selectedArea);
+  return MobiusDesertAreaDetailsPresenter.getAreaDetails(props.selectedArea, props.locationId);
 });
 
 const selectedImageUrl = computed(() => {
