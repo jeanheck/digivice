@@ -101,6 +101,11 @@ RAM scan found no other byte with that topology.
 
 Identity: `(MapId, 0x48D7A)` with `D7A ∈ 1..8`.
 
+**Amaterasu (confirmed A1–A3):** same addresses and same `D7A` / `D78`
+semantics. MapId pair is `02C1`/`02C2` (not `0258`/`0259`). A1 =
+`02C1`+`2`, A2 = `02C2`+`2`, A3 = `02C1`+`1` (prev `02C0`). Snaps:
+`mobius-desert-amaterasu-a{1,2,3}.bin`.
+
 ---
 
 ## Server Asuka vs Amaterasu — no global flag (2026-11-04)
