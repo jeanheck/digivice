@@ -4,6 +4,7 @@ import SeabedDockLabel from "@/ui/components/seabed-modal/SeabedDockLabel.vue";
 import SeabedDockMarker from "@/ui/components/seabed-modal/SeabedDockMarker.vue";
 import SeabedRouteLines from "@/ui/components/seabed-modal/SeabedRouteLines.vue";
 import { MapFrameMaxHeightPx, MapFrameWidthPx } from "@/shared/constants/map-display.constant";
+import { useGameState } from "@/ui/composables/use-game-state";
 import { useMapFrame } from "@/ui/composables/use-map-frame";
 import { SeabedDocksPresenter } from "@/presentation/presenters/map/seabed-docks.presenter";
 
@@ -11,8 +12,13 @@ const emit = defineEmits<{
   "select-dock": [locationId: string];
 }>();
 
+const gameState = useGameState();
+
 const imageUrl = computed(() => {
-  return SeabedDocksPresenter.getAsukaImageUrl();
+  return SeabedDocksPresenter.getWorldMapImageUrl(
+    gameState.value.player.mapId,
+    gameState.value.player.previousMapId,
+  );
 });
 
 const routes = SeabedDocksPresenter.getRoutes();
