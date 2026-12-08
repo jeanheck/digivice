@@ -4,6 +4,7 @@ import LanguageSelector from "@/ui/components/footer/LanguageSelector.vue";
 import DnaDigievolutionsButton from "@/ui/components/footer/DnaDigievolutionsButton.vue";
 import SeabedButton from "@/ui/components/footer/SeabedButton.vue";
 import MobiusDesertButton from "@/ui/components/footer/MobiusDesertButton.vue";
+import CircuitBoardButton from "@/ui/components/footer/CircuitBoardButton.vue";
 import BuyMeACoffeeButton from "@/ui/components/footer/BuyMeACoffeeButton.vue";
 import DescriptiveTooltip from "@/ui/components/tooltip/DescriptiveTooltip.vue";
 import Tooltip from "@/ui/components/tooltip/Tooltip.vue";
@@ -105,6 +106,11 @@ const groupPartyLevel = computed(() => {
         />
         <MobiusDesertButton
           @show-tooltip="(event) => showTitleTooltip(event, t('mobiusDesert.title'))"
+          @move-tooltip="moveTooltip"
+          @hide-tooltip="hideTooltip"
+        />
+        <CircuitBoardButton
+          @show-tooltip="(event) => showTitleTooltip(event, t('circuitBoard.title'))"
           @move-tooltip="moveTooltip"
           @hide-tooltip="hideTooltip"
         />

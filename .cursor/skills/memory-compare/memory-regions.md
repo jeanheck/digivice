@@ -22,8 +22,8 @@ each investigation. Append new entries; do not remove without strong evidence.
 | 0x0004B41C | Card deck level (Int32, suspected) | genji mid-battle — `4` (matches RA deck-level note); not config id |
 | 0x0004B410 | Field MapId (Int16) — mirrors MapId on field, keeps the field map during battle (`0600`) | seabed-routing investigation; server scan 2026-11-04 |
 | 0x0004B420 | Card battle context id (Int32) | card-battle-natsumi — `0x23` (35) in card battle vs `0x03` in digimon battle; Genji card battle `0` |
-| 0x00048D78 | SeabedRoute | player-addresses.json — seabed corridor / dock pair; **Mobius: constant `0x01`** (not cell id) |
-| 0x00048D7A | MapVariant | player-addresses.json — seabed: `0x01` underwater; **Mobius: cell-pair `0x01`–`0x08`** (with MapId `0258`/`0259`) |
+| 0x00048D78 | SeabedRoute | player-addresses.json — seabed corridor; Mobius constant `0x01`; **Circuit route id** (`0x01` / `0x02` / `0x08` Asuka→Amaterasu; `0` on surface) |
+| 0x00048D7A | MapVariant | player-addresses.json — seabed submerged; Mobius cell-pair `1`–`8`; **Circuit: tile variant — key `(D78, MapId, D7A)`** |
 
 See also **Map / location** for seabed routing fields (including investigation-only mirrors).
 
@@ -37,8 +37,8 @@ See also **Map / location** for seabed routing fields (including investigation-o
 | 0x0004B410 | Field MapId (Int16) — mirrors MapId on field, keeps the field map during battle (`0600`) | seabed-routing investigation; server scan 2026-11-04 |
 | 0x0004B420 | Card battle context id (Int32) | card-battle snapshots — Natsumi `0x23` in card battle; role TBD |
 | 0x00048D68 | PreviousMapId mirror (player block) | seabed-routing investigation — mirrors `0x4B400` |
-| 0x00048D78 | SeabedRoute (corridor / dock pair) | player-addresses.json — set on dive, persists underwater; same from either entry; Mobius always `0x01` |
-| 0x00048D7A | MapVariant / Mobius cell-pair | player-addresses.json — seabed submerged `0`/`1`; Mobius pair index `1`–`8` (see mobius-desert-investigation.md) |
+| 0x00048D78 | SeabedRoute (corridor / dock pair) | player-addresses.json — set on dive; Mobius always `0x01`; Circuit route id `0x01`/`0x02`/`0x08`/… (`0` surface) |
+| 0x00048D7A | MapVariant / Mobius cell-pair | player-addresses.json — seabed submerged `0`/`1`; Mobius pair `1`–`8`; Circuit tile in key `(D78, MapId, D7A)` |
 | 0x0000E2E0 | Player facing / direction (0–3) | map-subzones — discarded as area index; all forward-facing snaps = 1 |
 | 0x0004DE30 | Zone resource pointer (suspected) | map-subzones — PSX `0x801Fxxxx`; companions `0x4DE34`/`38` fixed |
 | 0x00048D82 | Room / sub-area byte (suspected) | map-subzones — volatile; not stable named-area enum |
@@ -48,6 +48,7 @@ See also **Map / location** for seabed routing fields (including investigation-o
 
 Details: [seabed-routing-investigation.md](../../docs/investigations/seabed-routing-investigation.md),
 [mobius-desert-investigation.md](../../docs/investigations/mobius-desert-investigation.md),
+[circuit-board-routing-investigation.md](../../docs/investigations/circuit-board-routing-investigation.md),
 [map-subzones-investigation.md](../../docs/investigations/map-subzones-investigation.md).
 
 ## Party

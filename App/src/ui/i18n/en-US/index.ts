@@ -1,5 +1,6 @@
 import seabed from "./seabed.json";
 import mobiusDesert from "./mobius-desert.json";
+import circuitBoard from "./circuit-board.json";
 import buyMeACoffee from "./buy-me-a-coffee.json";
 import enemy from "./enemy/enemy.json";
 import species from "./enemy/specie.json";
@@ -58,6 +59,7 @@ import npcs from "./npcs.json";
 export default {
   ...seabed,
   ...mobiusDesert,
+  ...circuitBoard,
   ...buyMeACoffee,
   ...enemy,
   ...species,

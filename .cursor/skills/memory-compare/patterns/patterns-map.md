@@ -106,6 +106,31 @@ semantics. MapId pair is `02C1`/`02C2` (not `0258`/`0259`). A1 =
 `02C1`+`2`, A2 = `02C2`+`2`, A3 = `02C1`+`1` (prev `02C0`). Snaps:
 `mobius-desert-amaterasu-a{1,2,3}.bin`.
 
+### Circuit Board — route `0x48D78` + tile `(D78, MapId, D7A)` (partial)
+
+Full evidence:
+[circuit-board-routing-investigation.md](../../../docs/investigations/circuit-board-routing-investigation.md).
+
+**Domain (user):** every Circuit route is a graph (many entries/exits). A route
+may link Asuka ↔ Amaterasu — **confirmed** on route `0x08`.
+
+| `D78` | Path (`MapId`+`D7A`) |
+|-------|----------------------|
+| **`0x01`** | Wind Prairie `0229` → `02E9+1 → 02ED+2 → 02EE+1 → 02E9+2` → Ether Jungle `023C` |
+| **`0x02`** | Plug → Boot: `02E9+2 → 02ED+2 → 02EE+1 → 02EC+1 → 02E8+1 → 0261` |
+| **`0x02`** | Plug → Kicking: `02E9+2 → 02ED+2 → 02EE+1 → 02ED+1 → 02E9+1 → 022A` |
+| **`0x08`** | North Badland W `024A` (Asuka) → `02E9+1 → 02ED+1 → 02E8+1` → Noise Desert `02B2` (Amaterasu) |
+
+| Address | Behavior |
+|---------|----------|
+| `0x48D78` | Surface `0`; Circuit **route id** (`01` / `02` / `08`) |
+| `0x48D7A` | With **route + MapId**, labels logical tile |
+
+Full cell key: **`(D78, MapId, D7A)`**. Exit not in `D78` alone. Gate by
+`circuitBoard` MapId/theme (Seabed reuses numeric route ids, e.g. `08`).
+
+`map.json` missing Circuit labels for RAM MapIds `02E8` / `02EE`.
+
 ---
 
 ## Server Asuka vs Amaterasu — no global flag (2026-11-04)
