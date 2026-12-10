@@ -1,5 +1,29 @@
 {
   "circuitBoard": {
-    "title": "Circuito"
+    "title": "Circuito",
+    "pocBadge": "POC",
+    "searchPlaceholder": "Buscar mapa ou rota",
+    "noResults": "Nenhum resultado",
+    "currentLocation": "Localização Atual",
+    "pickHole": "Escolha um buraco para ver a rota",
+    "noEntryFromHere": "Não é possível entrar no Circuit Board a partir daqui",
+    "routeNotFound": "Rota não encontrada no mock",
+    "selectSomething": "Selecione um mapa ou rota",
+    "detailPlaceholder": "Detalhes",
+    "routeLabel": "Rota {route}",
+    "route": {
+      "01": "Rota 1 — Campina / Éter",
+      "02": "Rota 2 — Plug / Boot / Kicking"
+    },
+    "searchKind": {
+      "map": "Mapa",
+      "route": "Rota"
+    },
+    "hint": {
+      "south": "S",
+      "nearBridge": "baixo",
+      "high": "alto",
+      "noExit": "sem saída"
+    }
   }
 }

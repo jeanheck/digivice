@@ -1,5 +1,29 @@
 {
   "circuitBoard": {
-    "title": "Circuit Board"
+    "title": "Circuit Board",
+    "pocBadge": "POC",
+    "searchPlaceholder": "Search map or route",
+    "noResults": "No results",
+    "currentLocation": "Current Location",
+    "pickHole": "Pick a hole to see the route",
+    "noEntryFromHere": "You cannot enter the Circuit Board from here",
+    "routeNotFound": "Route not found in mock",
+    "selectSomething": "Select a map or route",
+    "detailPlaceholder": "Details",
+    "routeLabel": "Route {route}",
+    "route": {
+      "01": "Route 1 — Prairie / Ether",
+      "02": "Route 2 — Plug / Boot / Kicking"
+    },
+    "searchKind": {
+      "map": "Map",
+      "route": "Route"
+    },
+    "hint": {
+      "south": "S",
+      "nearBridge": "low",
+      "high": "high",
+      "noExit": "no exit"
+    }
   }
 }

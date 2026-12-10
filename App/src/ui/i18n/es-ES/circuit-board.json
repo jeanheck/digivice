@@ -1,5 +1,29 @@
 {
   "circuitBoard": {
-    "title": "Circuit Board"
+    "title": "Circuit Board",
+    "pocBadge": "POC",
+    "searchPlaceholder": "Buscar mapa o ruta",
+    "noResults": "Sin resultados",
+    "currentLocation": "Ubicación actual",
+    "pickHole": "Elige un agujero para ver la ruta",
+    "noEntryFromHere": "No es posible entrar al Circuit Board desde aquí",
+    "routeNotFound": "Ruta no encontrada en el mock",
+    "selectSomething": "Selecciona un mapa o ruta",
+    "detailPlaceholder": "Detalles",
+    "routeLabel": "Ruta {route}",
+    "route": {
+      "01": "Ruta 1 — Pradera / Éter",
+      "02": "Ruta 2 — Plug / Boot / Kicking"
+    },
+    "searchKind": {
+      "map": "Mapa",
+      "route": "Ruta"
+    },
+    "hint": {
+      "south": "S",
+      "nearBridge": "bajo",
+      "high": "alto",
+      "noExit": "sin salida"
+    }
   }
 }

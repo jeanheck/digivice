@@ -1,0 +1,101 @@
+{
+  "routes": [
+    {
+      "id": "01",
+      "routeValue": 1,
+      "labelKey": "circuitBoard.route.01",
+      "cells": [
+        { "id": "r01-c1", "mapId": "02E9", "mapVariant": 1, "label": "E9-1", "x": 120, "y": 200 },
+        { "id": "r01-c2", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 220, "y": 140 },
+        { "id": "r01-c3", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 220, "y": 60 },
+        { "id": "r01-c4", "mapId": "02E9", "mapVariant": 2, "label": "E9-2", "x": 320, "y": 60 }
+      ],
+      "entries": [
+        {
+          "id": "r01-ether",
+          "surfaceMapId": "023C",
+          "routeCellId": "r01-c1",
+          "pin": { "x": 48, "y": 62 },
+          "x": 40,
+          "y": 200
+        },
+        {
+          "id": "r01-wind",
+          "surfaceMapId": "0229",
+          "routeCellId": "r01-c4",
+          "pin": { "x": 55, "y": 40 },
+          "x": 400,
+          "y": 60
+        }
+      ],
+      "edges": [
+        { "from": "r01-ether", "to": "r01-c1" },
+        { "from": "r01-c1", "to": "r01-c2" },
+        { "from": "r01-c2", "to": "r01-c3" },
+        { "from": "r01-c3", "to": "r01-c4" },
+        { "from": "r01-c4", "to": "r01-wind" }
+      ]
+    },
+    {
+      "id": "02",
+      "routeValue": 2,
+      "labelKey": "circuitBoard.route.02",
+      "cells": [
+        { "id": "r02-c1", "mapId": "02E9", "mapVariant": 2, "label": "E9-2", "x": 200, "y": 220 },
+        { "id": "r02-c2", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 200, "y": 150 },
+        { "id": "r02-c3", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 200, "y": 80 },
+        { "id": "r02-c4", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 120, "y": 80 },
+        { "id": "r02-c5", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 120, "y": 20 }
+      ],
+      "entries": [
+        {
+          "id": "r02-plug-high",
+          "surfaceMapId": "0220",
+          "routeCellId": "r02-c1",
+          "hintKey": "circuitBoard.hint.high",
+          "pin": { "x": 72, "y": 28 },
+          "x": 320,
+          "y": 220
+        },
+        {
+          "id": "r02-plug-low",
+          "surfaceMapId": "0220",
+          "routeCellId": "r02-c2",
+          "hintKey": "circuitBoard.hint.nearBridge",
+          "pin": { "x": 30, "y": 70 },
+          "x": 320,
+          "y": 150
+        },
+        {
+          "id": "r02-boot",
+          "surfaceMapId": "0261",
+          "routeCellId": "r02-c5",
+          "hintKey": "circuitBoard.hint.south",
+          "pin": { "x": 50, "y": 80 },
+          "x": 40,
+          "y": 20
+        },
+        {
+          "id": "r02-kicking",
+          "surfaceMapId": "022A",
+          "routeCellId": "r02-c3",
+          "hintKey": "circuitBoard.hint.noExit",
+          "exitAllowed": false,
+          "pin": { "x": 45, "y": 50 },
+          "x": 320,
+          "y": 80
+        }
+      ],
+      "edges": [
+        { "from": "r02-plug-high", "to": "r02-c1" },
+        { "from": "r02-plug-low", "to": "r02-c2" },
+        { "from": "r02-c1", "to": "r02-c2" },
+        { "from": "r02-c2", "to": "r02-c3" },
+        { "from": "r02-c3", "to": "r02-c4" },
+        { "from": "r02-c4", "to": "r02-c5" },
+        { "from": "r02-c5", "to": "r02-boot" },
+        { "from": "r02-c3", "to": "r02-kicking" }
+      ]
+    }
+  ]
+}
