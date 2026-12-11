@@ -1,11 +1,11 @@
-import CircuitBoardRoutesMockJson from "@/data/game/circuit-board/circuit-board-routes.mock.json";
+import CircuitBoardRoutesJson from "@/data/game/circuit-board/circuit-board-routes.json";
 import type {
   CircuitBoardRouteRaw,
-  CircuitBoardRoutesMockRaw,
-} from "@/presentation/repositories/tables/raws/circuit-board/circuit-board-route.mock.raw";
+  CircuitBoardRoutesRaw,
+} from "@/presentation/repositories/tables/raws/circuit-board/circuit-board-route.raw";
 
-export class CircuitBoardRoutesMockRepository {
-  private static readonly table = CircuitBoardRoutesMockJson as CircuitBoardRoutesMockRaw;
+export class CircuitBoardRoutesRepository {
+  private static readonly table = CircuitBoardRoutesJson as CircuitBoardRoutesRaw;
 
   public static getAll(): CircuitBoardRouteRaw[] {
     return this.table.routes;

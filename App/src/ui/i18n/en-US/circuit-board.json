@@ -6,23 +6,16 @@
     "currentLocationTooltip": "View current location",
     "pickHole": "CLICK A HOLE ON THE MAP TO SEE THE ROUTE",
     "noEntryFromHere": "YOU CANNOT ENTER THE CIRCUIT BOARD FROM HERE",
-    "routeNotFound": "ROUTE NOT FOUND IN MOCK",
+    "routeNotFound": "ROUTE NOT FOUND",
     "selectSomething": "SELECT A MAP OR ROUTE",
     "detailPlaceholder": "DETAILS",
     "routeLabel": "Route {route}",
     "route": {
-      "01": "Route 1 — Prairie / Ether",
       "02": "Route 2 — Badland / Plug / Boot / Kicking"
     },
     "searchKind": {
       "map": "Map",
       "route": "Route"
-    },
-    "hint": {
-      "south": "S",
-      "nearBridge": "low",
-      "high": "high",
-      "noExit": "no exit"
     }
   }
 }

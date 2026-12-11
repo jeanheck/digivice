@@ -6,23 +6,16 @@
     "currentLocationTooltip": "Ver localização atual",
     "pickHole": "CLIQUE EM UM BURACO NO MAPA PARA VER A ROTA",
     "noEntryFromHere": "NÃO É POSSÍVEL ENTRAR NO CIRCUIT BOARD A PARTIR DAQUI",
-    "routeNotFound": "ROTA NÃO ENCONTRADA NO MOCK",
+    "routeNotFound": "ROTA NÃO ENCONTRADA",
     "selectSomething": "SELECIONE UM MAPA OU ROTA",
     "detailPlaceholder": "DETALHES",
     "routeLabel": "Rota {route}",
     "route": {
-      "01": "Rota 1 — Campina / Éter",
       "02": "Rota 2 — Badland / Plug / Boot / Kicking"
     },
     "searchKind": {
       "map": "Mapa",
       "route": "Rota"
-    },
-    "hint": {
-      "south": "S",
-      "nearBridge": "baixo",
-      "high": "alto",
-      "noExit": "sem saída"
     }
   }
 }

@@ -16,8 +16,6 @@ export interface CircuitBoardEntryRaw {
   id: string;
   surfaceMapId: string;
   routeCellId: string;
-  hintKey?: string;
-  exitAllowed?: boolean;
   pin: CircuitBoardCoordinatesRaw;
   x: number;
   y: number;
@@ -37,6 +35,6 @@ export interface CircuitBoardRouteRaw {
   edges: CircuitBoardEdgeRaw[];
 }
 
-export interface CircuitBoardRoutesMockRaw {
+export interface CircuitBoardRoutesRaw {
   routes: CircuitBoardRouteRaw[];
 }

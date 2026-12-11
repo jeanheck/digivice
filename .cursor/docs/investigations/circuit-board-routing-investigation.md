@@ -1,7 +1,7 @@
 # Circuit Board routing — memory investigation
 
 Domain: map / location  
-Status: **partial** — `0x48D78` discriminates Circuit routes (`0x01` / `0x02` / `0x08`); cross-server Asuka→Amaterasu confirmed on route `0x08`; logical tile = `(D78, MapId, D7A)`  
+Status: **partial** — memory model confirmed; UI/data **v1** ships official route `02` only (`01`/`08` still to remap); logical tile = `(D78, MapId, D7A)`  
 Related: [seabed-routing-investigation.md](seabed-routing-investigation.md), [mobius-desert-investigation.md](mobius-desert-investigation.md), [patterns-map.md](../../skills/memory-compare/patterns/patterns-map.md)
 
 ---
@@ -265,8 +265,11 @@ schema; more routes can extend it.
 - [x] **Cross-server** — Asuka North Badland W → Amaterasu Noise Desert (`D78=0x08`)
 - [ ] **Same route `02`, third surface entry** — expect `D78=0x02`; first-tile MapId/`D7A`
 - [ ] Full reverse walks / Amaterasu→Asuka reverse of route `08`
-- [ ] Catalogue missing MapIds `02E8`, `02EE` in `map.json`
+- [x] Catalogue MapIds `02E8`, `02EE` in `map.json` (images still provisional)
 - [ ] More Circuit `D78` values beyond `01`/`02`/`08`
+- [ ] Remap route `01` (Wind Prairie / Ether) from scratch into official JSON
+- [ ] Remap / add route `08` (Badland ↔ Noise Amaterasu) into official JSON
+- [ ] Real surface pin coordinates (placeholders in v1)
 
 ---
 
@@ -278,5 +281,5 @@ schema; more routes can extend it.
 - [x] Confirmed: logical tile key is **`(D78, MapId, D7A)`**
 - [x] Confirmed: one `D78` ≠ one surface dock pair (branching graphs)
 - [x] Confirmed: Asuka entry ↔ Amaterasu exit on same Circuit route
-- [ ] Integrated in Definitions / UI
+- [x] Integrated in UI/data **v1** — official `circuit-board-routes.json` with **route `02` only**
 - [x] Retrofed to `patterns-map.md` / `memory-regions.md`

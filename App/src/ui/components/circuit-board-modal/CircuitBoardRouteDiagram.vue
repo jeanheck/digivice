@@ -96,7 +96,7 @@ const connectionBars = computed(() => {
     <p class="px-3 py-2 text-[0.65rem] tracking-wider uppercase text-ink-muted border-b border-frame/30">
       {{ diagram.routeLabel }}
     </p>
-    <div class="flex-1 min-h-0 overflow-auto custom-scroll flex items-center justify-center p-4">
+    <div class="flex-1 min-h-0 overflow-auto custom-scroll flex items-start justify-center p-2">
       <div
         class="relative shrink-0"
         :style="{

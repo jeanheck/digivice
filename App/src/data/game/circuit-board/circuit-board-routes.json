@@ -1,0 +1,72 @@
+{
+  "routes": [
+    {
+      "id": "02",
+      "routeValue": 2,
+      "labelKey": "circuitBoard.route.02",
+      "cells": [
+        { "id": "r02-c1", "mapId": "02E9", "mapVariant": 3, "label": "E9-3", "x": 324, "y": 494 },
+        { "id": "r02-c2", "mapId": "02EE", "mapVariant": 2, "label": "EE-2", "x": 324, "y": 418 },
+        { "id": "r02-c3", "mapId": "02EA", "mapVariant": 2, "label": "EA-2", "x": 248, "y": 342 },
+        { "id": "r02-c4", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 400, "y": 342 },
+        { "id": "r02-c5", "mapId": "02E9", "mapVariant": 2, "label": "E9-2", "x": 476, "y": 418 },
+        { "id": "r02-c6", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 400, "y": 266 },
+        { "id": "r02-c7", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 324, "y": 190 },
+        { "id": "r02-c8", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 324, "y": 114 },
+        { "id": "r02-c9", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 476, "y": 190 },
+        { "id": "r02-c10", "mapId": "02EA", "mapVariant": 1, "label": "EA-1", "x": 476, "y": 114 },
+        { "id": "r02-c11", "mapId": "02E9", "mapVariant": 1, "label": "E9-1", "x": 552, "y": 266 }
+      ],
+      "entries": [
+        {
+          "id": "r02-badland",
+          "surfaceMapId": "024A",
+          "routeCellId": "r02-c1",
+          "pin": { "x": 50, "y": 50 },
+          "x": 324,
+          "y": 570
+        },
+        {
+          "id": "r02-plug",
+          "surfaceMapId": "0220",
+          "routeCellId": "r02-c5",
+          "pin": { "x": 50, "y": 50 },
+          "x": 476,
+          "y": 494
+        },
+        {
+          "id": "r02-boot",
+          "surfaceMapId": "0261",
+          "routeCellId": "r02-c8",
+          "pin": { "x": 50, "y": 80 },
+          "x": 324,
+          "y": 38
+        },
+        {
+          "id": "r02-kicking",
+          "surfaceMapId": "022A",
+          "routeCellId": "r02-c11",
+          "pin": { "x": 45, "y": 50 },
+          "x": 552,
+          "y": 342
+        }
+      ],
+      "edges": [
+        { "from": "r02-badland", "to": "r02-c1" },
+        { "from": "r02-c1", "to": "r02-c2" },
+        { "from": "r02-c2", "to": "r02-c3" },
+        { "from": "r02-c2", "to": "r02-c4" },
+        { "from": "r02-c4", "to": "r02-c5" },
+        { "from": "r02-plug", "to": "r02-c5" },
+        { "from": "r02-c4", "to": "r02-c6" },
+        { "from": "r02-c6", "to": "r02-c7" },
+        { "from": "r02-c7", "to": "r02-c8" },
+        { "from": "r02-boot", "to": "r02-c8" },
+        { "from": "r02-c6", "to": "r02-c9" },
+        { "from": "r02-c9", "to": "r02-c10" },
+        { "from": "r02-c9", "to": "r02-c11" },
+        { "from": "r02-kicking", "to": "r02-c11" }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 import { ImageCatalog } from "@/ui/catalogs/image.catalog";
 import { MapService } from "@/presentation/services/map.service";
-import { CircuitBoardRoutesMockRepository } from "@/presentation/repositories/circuit-board-routes-mock.repository";
-import type { CircuitBoardRouteRaw } from "@/presentation/repositories/tables/raws/circuit-board/circuit-board-route.mock.raw";
+import { CircuitBoardRoutesRepository } from "@/presentation/repositories/circuit-board-routes.repository";
+import type { CircuitBoardRouteRaw } from "@/presentation/repositories/tables/raws/circuit-board/circuit-board-route.raw";
 import type { SearchItemViewModel } from "@/presentation/viewmodels/search/search-item.viewmodel";
 import type { MapFrameSlideViewModel } from "@/presentation/viewmodels/map-frame/map-frame-slide.viewmodel";
 import type { CircuitBoardDiagramViewModel } from "@/presentation/viewmodels/circuit-board/circuit-board-diagram.viewmodel";
@@ -25,7 +25,7 @@ export class CircuitBoardModalPresenter {
     const mapIds = new Set<string>();
     const items: SearchItemViewModel[] = [];
 
-    for (const route of CircuitBoardRoutesMockRepository.getAll()) {
+    for (const route of CircuitBoardRoutesRepository.getAll()) {
       items.push({
         id: route.id,
         name: translate(route.labelKey),
@@ -89,7 +89,7 @@ export class CircuitBoardModalPresenter {
     translateMap: (mapId: string) => string,
     translate: Translate,
   ): CircuitBoardModalViewModel {
-    const holes = this.getHolesForSurfaceMap(surfaceOrCircuitMapId, translateMap, translate);
+    const holes = this.getHolesForSurfaceMap(surfaceOrCircuitMapId, translateMap);
     const leftMapSlide = this.buildMapSlide(surfaceOrCircuitMapId, holes);
 
     if (holes.length === 0) {
@@ -138,7 +138,7 @@ export class CircuitBoardModalPresenter {
     });
     const route =
       selectedHole !== undefined
-        ? CircuitBoardRoutesMockRepository.getById(selectedHole.routeId)
+        ? CircuitBoardRoutesRepository.getById(selectedHole.routeId)
         : undefined;
 
     return {
@@ -164,7 +164,7 @@ export class CircuitBoardModalPresenter {
     translateMap: (mapId: string) => string,
     translate: Translate,
   ): CircuitBoardModalViewModel {
-    const route = CircuitBoardRoutesMockRepository.getById(routeId);
+    const route = CircuitBoardRoutesRepository.getById(routeId);
     if (route === undefined) {
       return this.emptyView("searchRoute", "circuitBoard.routeNotFound");
     }
@@ -192,7 +192,7 @@ export class CircuitBoardModalPresenter {
     translateMap: (mapId: string) => string,
     translate: Translate,
   ): CircuitBoardModalViewModel {
-    const holes = this.getHolesForSurfaceMap(mapId, translateMap, translate);
+    const holes = this.getHolesForSurfaceMap(mapId, translateMap);
     const leftMapSlide = this.buildMapSlide(mapId, holes);
 
     if (holes.length === 0) {
@@ -214,7 +214,7 @@ export class CircuitBoardModalPresenter {
     });
     const route =
       selectedHole !== undefined
-        ? CircuitBoardRoutesMockRepository.getById(selectedHole.routeId)
+        ? CircuitBoardRoutesRepository.getById(selectedHole.routeId)
         : undefined;
 
     return {
@@ -243,7 +243,7 @@ export class CircuitBoardModalPresenter {
   ): CircuitBoardModalViewModel {
     const route =
       seabedRoute !== null
-        ? CircuitBoardRoutesMockRepository.getByRouteValue(seabedRoute)
+        ? CircuitBoardRoutesRepository.getByRouteValue(seabedRoute)
         : this.findRouteContainingCircuitTile(mapId, mapVariant);
 
     if (route === undefined) {
@@ -276,20 +276,15 @@ export class CircuitBoardModalPresenter {
   private static getHolesForSurfaceMap(
     surfaceMapId: string,
     translateMap: (mapId: string) => string,
-    translate: Translate,
   ): CircuitBoardHoleViewModel[] {
-    return CircuitBoardRoutesMockRepository.getEntriesForSurfaceMap(surfaceMapId).map(
+    return CircuitBoardRoutesRepository.getEntriesForSurfaceMap(surfaceMapId).map(
       ({ route, entry }) => {
-        const base = translateMap(entry.surfaceMapId);
-        const hint =
-          entry.hintKey !== undefined ? ` (${translate(entry.hintKey)})` : "";
-
         return {
           entryId: entry.id,
           routeId: route.id,
           routeValue: route.routeValue,
           surfaceMapId: entry.surfaceMapId,
-          label: `${base}${hint}`,
+          label: translateMap(entry.surfaceMapId),
           pin: { x: entry.pin.x, y: entry.pin.y },
         };
       },
@@ -344,14 +339,11 @@ export class CircuitBoardModalPresenter {
     translateMap: (mapId: string) => string,
     translate: Translate,
   ): CircuitBoardDiagramViewModel {
-    const nodesById = new Map<string, { x: number; y: number }>();
-    let maxX = 0;
-    let maxY = 0;
+    const diagramCellSizePx = 64;
+    const diagramCellHalfPx = diagramCellSizePx / 2;
+    const diagramEdgePaddingPx = 8;
 
     const cellNodes = route.cells.map((cell) => {
-      nodesById.set(cell.id, { x: cell.x, y: cell.y });
-      maxX = Math.max(maxX, cell.x);
-      maxY = Math.max(maxY, cell.y);
       return {
         id: cell.id,
         kind: "cell" as const,
@@ -363,20 +355,37 @@ export class CircuitBoardModalPresenter {
     });
 
     const entryNodes = route.entries.map((entry) => {
-      nodesById.set(entry.id, { x: entry.x, y: entry.y });
-      maxX = Math.max(maxX, entry.x);
-      maxY = Math.max(maxY, entry.y);
-      const base = translateMap(entry.surfaceMapId);
-      const hint = entry.hintKey !== undefined ? ` (${translate(entry.hintKey)})` : "";
       return {
         id: entry.id,
         kind: "entry" as const,
-        label: `${base}${hint}`,
+        label: translateMap(entry.surfaceMapId),
         x: entry.x,
         y: entry.y,
         isCurrent: false,
       };
     });
+
+    const nodes = [...cellNodes, ...entryNodes];
+    const minX = Math.min(...nodes.map((node) => node.x));
+    const maxX = Math.max(...nodes.map((node) => node.x));
+    const minY = Math.min(...nodes.map((node) => node.y));
+    const maxY = Math.max(...nodes.map((node) => node.y));
+    const offsetX = minX - diagramCellHalfPx - diagramEdgePaddingPx;
+    const offsetY = minY - diagramCellHalfPx - diagramEdgePaddingPx;
+
+    const normalizedNodes = nodes.map((node) => {
+      return {
+        ...node,
+        x: node.x - offsetX,
+        y: node.y - offsetY,
+      };
+    });
+
+    const nodesById = new Map(
+      normalizedNodes.map((node) => {
+        return [node.id, { x: node.x, y: node.y }];
+      }),
+    );
 
     const edges = route.edges.flatMap((edge, index) => {
       const fromNode = nodesById.get(edge.from);
@@ -398,9 +407,9 @@ export class CircuitBoardModalPresenter {
     return {
       routeId: route.id,
       routeLabel: translate(route.labelKey),
-      width: maxX + 90,
-      height: maxY + 90,
-      nodes: [...cellNodes, ...entryNodes],
+      width: maxX - minX + diagramCellSizePx + diagramEdgePaddingPx * 2,
+      height: maxY - minY + diagramCellSizePx + diagramEdgePaddingPx * 2,
+      nodes: normalizedNodes,
       edges,
     };
   }
@@ -432,7 +441,7 @@ export class CircuitBoardModalPresenter {
     mapId: string,
     mapVariant: number | null,
   ): CircuitBoardRouteRaw | undefined {
-    return CircuitBoardRoutesMockRepository.getAll().find((route) => {
+    return CircuitBoardRoutesRepository.getAll().find((route) => {
       return route.cells.some((cell) => {
         if (cell.mapId !== mapId) {
           return false;

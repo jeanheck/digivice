@@ -8,7 +8,7 @@ import Tooltip from "@/ui/components/tooltip/Tooltip.vue";
 import CircuitBoardRouteDiagram from "@/ui/components/circuit-board-modal/CircuitBoardRouteDiagram.vue";
 import CircuitBoardDetailMessage from "@/ui/components/circuit-board-modal/CircuitBoardDetailMessage.vue";
 import { CircuitBoardModalPresenter } from "@/presentation/presenters/circuit-board-modal/circuit-board-modal.presenter";
-import { CircuitBoardRoutesMockRepository } from "@/presentation/repositories/circuit-board-routes-mock.repository";
+import { CircuitBoardRoutesRepository } from "@/presentation/repositories/circuit-board-routes.repository";
 import { useGameState } from "@/ui/composables/use-game-state";
 import { useTooltipPosition } from "@/ui/composables/use-tooltip-position";
 import { MapFrameWidthPx } from "@/shared/constants/map-display.constant";
@@ -136,7 +136,7 @@ const showPickHoleHint = computed(() => {
 });
 
 function onSearchSelect(payload: { id: string }): void {
-  const isRoute = CircuitBoardRoutesMockRepository.getById(payload.id) !== undefined;
+  const isRoute = CircuitBoardRoutesRepository.getById(payload.id) !== undefined;
   navigationKind.value = isRoute ? "route" : "map";
   selectedSearchId.value = payload.id;
   selectedSearchKind.value = "location";
