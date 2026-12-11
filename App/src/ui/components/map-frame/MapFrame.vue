@@ -34,6 +34,10 @@ const props = withDefaults(
   },
 );
 
+const emit = defineEmits<{
+  (e: "pin-click", pinId: string): void;
+}>();
+
 const currentSlideIndex = ref(0);
 
 const activeSlide = computed(() => {
@@ -97,6 +101,18 @@ function getPinLabelVerticalAnchorStyle(coordinateY: number): Record<string, str
 
 function hasPinLabel(pin: MapFramePinViewModel): boolean {
   return pin.label != null && pin.label !== "";
+}
+
+function isPinClickable(pin: MapFramePinViewModel): boolean {
+  return typeof pin.id === "string" && pin.id.length > 0;
+}
+
+function onPinClick(pin: MapFramePinViewModel): void {
+  if (!isPinClickable(pin) || pin.id === undefined) {
+    return;
+  }
+
+  emit("pin-click", pin.id);
 }
 
 function showPreviousSlide(): void {
@@ -178,13 +194,15 @@ watch(
       <div
         v-for="(pin, pinIndex) in activeSlide.pins"
         :key="pinIndex"
-        class="absolute z-10 -translate-x-1/2 -translate-y-1/2 flex items-center justify-center pointer-events-none"
+        class="absolute z-10 -translate-x-1/2 -translate-y-1/2 flex items-center justify-center"
+        :class="isPinClickable(pin) ? 'pointer-events-auto cursor-pointer' : 'pointer-events-none'"
         :style="{
           left: pin.coordinates.x + '%',
           top: pin.coordinates.y + '%',
           width: pinWrapperSizePx + 'px',
           height: pinWrapperSizePx + 'px',
         }"
+        @click="onPinClick(pin)"
       >
         <div
           class="absolute inset-0 rounded-full border border-yellow-400 animate-ping opacity-90"

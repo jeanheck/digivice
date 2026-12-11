@@ -1,15 +1,14 @@
 {
   "circuitBoard": {
     "title": "Circuit Board",
-    "pocBadge": "POC",
     "searchPlaceholder": "Search map or route",
     "noResults": "No results",
-    "currentLocation": "Current Location",
-    "pickHole": "Pick a hole to see the route",
-    "noEntryFromHere": "You cannot enter the Circuit Board from here",
-    "routeNotFound": "Route not found in mock",
-    "selectSomething": "Select a map or route",
-    "detailPlaceholder": "Details",
+    "currentLocationTooltip": "View current location",
+    "pickHole": "CLICK A HOLE ON THE MAP TO SEE THE ROUTE",
+    "noEntryFromHere": "YOU CANNOT ENTER THE CIRCUIT BOARD FROM HERE",
+    "routeNotFound": "ROUTE NOT FOUND IN MOCK",
+    "selectSomething": "SELECT A MAP OR ROUTE",
+    "detailPlaceholder": "DETAILS",
     "routeLabel": "Route {route}",
     "route": {
       "01": "Route 1 — Prairie / Ether",

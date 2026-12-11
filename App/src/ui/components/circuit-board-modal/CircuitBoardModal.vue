@@ -4,12 +4,13 @@ import { useI18n } from "vue-i18n";
 import Modal from "@/ui/components/modal/Modal.vue";
 import SearchBar from "@/ui/components/search/SearchBar.vue";
 import MapFrame from "@/ui/components/map-frame/MapFrame.vue";
+import Tooltip from "@/ui/components/tooltip/Tooltip.vue";
 import CircuitBoardRouteDiagram from "@/ui/components/circuit-board-modal/CircuitBoardRouteDiagram.vue";
-import CircuitBoardHolePicker from "@/ui/components/circuit-board-modal/CircuitBoardHolePicker.vue";
 import CircuitBoardDetailMessage from "@/ui/components/circuit-board-modal/CircuitBoardDetailMessage.vue";
 import { CircuitBoardModalPresenter } from "@/presentation/presenters/circuit-board-modal/circuit-board-modal.presenter";
 import { CircuitBoardRoutesMockRepository } from "@/presentation/repositories/circuit-board-routes-mock.repository";
 import { useGameState } from "@/ui/composables/use-game-state";
+import { useTooltipPosition } from "@/ui/composables/use-tooltip-position";
 import { MapFrameWidthPx } from "@/shared/constants/map-display.constant";
 
 const props = defineProps<{
@@ -22,6 +23,14 @@ const emit = defineEmits<{
 
 const gameState = useGameState();
 const { t } = useI18n();
+const {
+  show: tooltipShow,
+  x: tooltipX,
+  y: tooltipY,
+  showAt,
+  move,
+  hide,
+} = useTooltipPosition();
 
 const isModalOpen = computed(() => {
   return props.isOpen;
@@ -33,6 +42,7 @@ const navigationKind = ref<NavigationKind>("default");
 const selectedSearchId = ref<string | null>(null);
 const selectedSearchKind = ref<"location" | undefined>(undefined);
 const selectedEntryId = ref<string | null>(null);
+const tooltipTitle = ref("");
 
 function translateMap(mapId: string): string {
   return t(`map.${mapId}`);
@@ -43,6 +53,20 @@ function resetToCurrentLocation(): void {
   selectedSearchId.value = null;
   selectedSearchKind.value = undefined;
   selectedEntryId.value = null;
+}
+
+function showCurrentLocationTooltip(event: MouseEvent): void {
+  tooltipTitle.value = t("circuitBoard.currentLocationTooltip");
+  showAt(event, { placement: "below", align: "left" });
+}
+
+function moveCurrentLocationTooltip(event: MouseEvent): void {
+  move(event, "below");
+}
+
+function hideCurrentLocationTooltip(): void {
+  hide();
+  tooltipTitle.value = "";
 }
 
 watch(
@@ -103,7 +127,7 @@ const rightMapSlides = computed(() => {
   return viewModel.value.rightMapSlide !== null ? [viewModel.value.rightMapSlide] : [];
 });
 
-const showHolePicker = computed(() => {
+const showPickHoleHint = computed(() => {
   return (
     viewModel.value.holes.length > 1 &&
     viewModel.value.rightDiagram === null &&
@@ -140,9 +164,6 @@ function closeModal(): void {
       <div class="flex items-center gap-4 flex-1 min-w-0">
         <h2 class="text-white font-bold tracking-widest drop-shadow whitespace-nowrap shrink-0">
           {{ $t("circuitBoard.title") }}
-          <span class="ml-2 text-[0.65rem] tracking-wider text-zinc-300 font-normal">
-            {{ $t("circuitBoard.pocBadge") }}
-          </span>
         </h2>
 
         <SearchBar
@@ -156,10 +177,13 @@ function closeModal(): void {
 
         <button
           type="button"
-          class="shrink-0 px-3 py-1 text-[0.65rem] tracking-wider uppercase border border-zinc-500 rounded text-zinc-200 hover:bg-zinc-700/60 transition-colors"
+          class="shrink-0 inline-flex items-center justify-center leading-none text-[1.2rem] cursor-pointer hover:opacity-100 opacity-90 transition-opacity"
           @click="resetToCurrentLocation"
+          @mouseenter="showCurrentLocationTooltip"
+          @mousemove="moveCurrentLocationTooltip"
+          @mouseleave="hideCurrentLocationTooltip"
         >
-          {{ $t("circuitBoard.currentLocation") }}
+          <span class="font-emoji-color emoji-shadow leading-none">&#x1F4CC;</span>
         </button>
       </div>
     </template>
@@ -169,6 +193,7 @@ function closeModal(): void {
         <MapFrame
           v-if="leftMapSlides.length > 0"
           :slides="leftMapSlides"
+          @pin-click="onSelectHole"
         />
         <CircuitBoardRouteDiagram
           v-else-if="viewModel.leftDiagram !== null"
@@ -188,11 +213,9 @@ function closeModal(): void {
         class="flex-1 min-w-0 min-h-0 flex items-stretch justify-center border border-frame/30 rounded bg-surface/20"
         :style="{ minWidth: `${Math.min(MapFrameWidthPx, 420)}px` }"
       >
-        <CircuitBoardHolePicker
-          v-if="showHolePicker"
-          :holes="viewModel.holes"
-          :selected-entry-id="viewModel.selectedEntryId"
-          @select="onSelectHole"
+        <CircuitBoardDetailMessage
+          v-if="showPickHoleHint"
+          message-key="circuitBoard.pickHole"
         />
         <CircuitBoardRouteDiagram
           v-else-if="viewModel.rightDiagram !== null"
@@ -213,4 +236,13 @@ function closeModal(): void {
       </div>
     </div>
   </Modal>
+
+  <Tooltip
+    :show="tooltipShow"
+    :x="tooltipX"
+    :y="tooltipY"
+    :title="tooltipTitle"
+    placement="below"
+    horizontal-align="left"
+  />
 </template>

@@ -330,6 +330,7 @@ export class CircuitBoardModalPresenter {
       imageUrl: ImageCatalog.getLocationImageUrl(imageName),
       pins: holes.map((hole) => {
         return {
+          id: hole.entryId,
           coordinates: { x: hole.pin.x, y: hole.pin.y },
           label: hole.label,
         };
@@ -397,8 +398,8 @@ export class CircuitBoardModalPresenter {
     return {
       routeId: route.id,
       routeLabel: translate(route.labelKey),
-      width: maxX + 90,
-      height: maxY + 90,
+      width: maxX + 110,
+      height: maxY + 110,
       nodes: [...cellNodes, ...entryNodes],
       edges,
     };

@@ -1,12 +1,47 @@
 <script setup lang="ts">
-import type { CircuitBoardDiagramViewModel } from "@/presentation/viewmodels/circuit-board/circuit-board-diagram.viewmodel";
+import type {
+  CircuitBoardDiagramNodeViewModel,
+  CircuitBoardDiagramViewModel,
+} from "@/presentation/viewmodels/circuit-board/circuit-board-diagram.viewmodel";
 
 defineProps<{
   diagram: CircuitBoardDiagramViewModel;
 }>();
 
-const cellSize = 44;
-const entrySize = 48;
+const cellSize = 64;
+const entrySize = 64;
+const nodeFontFamily = "Exo 2";
+const cellFill = "#e0db8e";
+const cellTextFill = "#1e40af";
+const currentFill = "#fecdd3";
+const currentTextFill = "#fb7185";
+const entryFill = "#67e8f9";
+const edgeStroke = "#06b6d4";
+const entryLabelFill = "#1e40af";
+
+function nodeSize(node: CircuitBoardDiagramNodeViewModel): number {
+  return node.kind === "entry" ? entrySize : cellSize;
+}
+
+function nodeFill(node: CircuitBoardDiagramNodeViewModel): string {
+  if (node.isCurrent) {
+    return currentFill;
+  }
+
+  if (node.kind === "entry") {
+    return entryFill;
+  }
+
+  return cellFill;
+}
+
+function nodeTextFill(node: CircuitBoardDiagramNodeViewModel): string {
+  if (node.isCurrent) {
+    return currentTextFill;
+  }
+
+  return cellTextFill;
+}
 </script>
 
 <template>
@@ -29,32 +64,19 @@ const entrySize = 48;
           :y1="edge.y1"
           :x2="edge.x2"
           :y2="edge.y2"
-          stroke="var(--color-frame)"
-          stroke-width="2"
+          :stroke="edgeStroke"
+          stroke-width="3"
         />
         <g
           v-for="node in diagram.nodes"
           :key="node.id"
         >
           <rect
-            :x="node.x - (node.kind === 'entry' ? entrySize : cellSize) / 2"
-            :y="node.y - (node.kind === 'entry' ? entrySize : cellSize) / 2"
-            :width="node.kind === 'entry' ? entrySize : cellSize"
-            :height="node.kind === 'entry' ? entrySize : cellSize"
-            :fill="
-              node.isCurrent
-                ? 'color-mix(in srgb, var(--color-highlight) 40%, var(--color-surface))'
-                : 'var(--color-panel)'
-            "
-            :stroke="
-              node.isCurrent
-                ? 'var(--color-highlight-bright)'
-                : node.kind === 'entry'
-                  ? 'var(--color-accent)'
-                  : 'var(--color-frame)'
-            "
-            :stroke-width="node.isCurrent ? 3 : 2"
-            rx="2"
+            :x="node.x - nodeSize(node) / 2"
+            :y="node.y - nodeSize(node) / 2"
+            :width="nodeSize(node)"
+            :height="nodeSize(node)"
+            :fill="nodeFill(node)"
           />
           <text
             v-if="node.kind === 'entry'"
@@ -62,8 +84,9 @@ const entrySize = 48;
             :y="node.y + 1"
             text-anchor="middle"
             dominant-baseline="middle"
-            fill="var(--color-ink)"
-            font-size="16"
+            :fill="nodeTextFill(node)"
+            :font-family="nodeFontFamily"
+            font-size="20"
             font-weight="bold"
           >
             ↑
@@ -74,18 +97,22 @@ const entrySize = 48;
             :y="node.y + 1"
             text-anchor="middle"
             dominant-baseline="middle"
-            fill="var(--color-ink)"
-            font-size="9"
+            :fill="nodeTextFill(node)"
+            :font-family="nodeFontFamily"
+            font-size="20"
+            font-weight="bold"
           >
             {{ node.label }}
           </text>
           <text
             v-if="node.kind === 'entry'"
             :x="node.x"
-            :y="node.y + entrySize / 2 + 11"
+            :y="node.y + entrySize / 2 + 14"
             text-anchor="middle"
-            fill="var(--color-ink-muted)"
-            font-size="7"
+            :fill="entryLabelFill"
+            :font-family="nodeFontFamily"
+            font-size="11"
+            font-weight="bold"
           >
             {{ node.label }}
           </text>

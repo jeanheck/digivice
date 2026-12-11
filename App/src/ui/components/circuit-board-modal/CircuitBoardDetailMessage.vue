@@ -6,7 +6,7 @@ defineProps<{
 
 <template>
   <div class="flex flex-1 items-center justify-center p-8 h-full">
-    <p class="text-sm text-ink-muted tracking-wider text-center max-w-sm">
+    <p class="text-accent/60 text-sm tracking-widest text-center animate-pulse max-w-sm">
       {{ $t(messageKey) }}
     </p>
   </div>

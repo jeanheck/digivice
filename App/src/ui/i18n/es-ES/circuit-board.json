@@ -1,15 +1,14 @@
 {
   "circuitBoard": {
     "title": "Circuit Board",
-    "pocBadge": "POC",
     "searchPlaceholder": "Buscar mapa o ruta",
     "noResults": "Sin resultados",
-    "currentLocation": "Ubicación actual",
-    "pickHole": "Elige un agujero para ver la ruta",
-    "noEntryFromHere": "No es posible entrar al Circuit Board desde aquí",
-    "routeNotFound": "Ruta no encontrada en el mock",
-    "selectSomething": "Selecciona un mapa o ruta",
-    "detailPlaceholder": "Detalles",
+    "currentLocationTooltip": "Ver ubicación actual",
+    "pickHole": "HAZ CLIC EN UN AGUJERO DEL MAPA PARA VER LA RUTA",
+    "noEntryFromHere": "NO ES POSIBLE ENTRAR AL CIRCUIT BOARD DESDE AQUÍ",
+    "routeNotFound": "RUTA NO ENCONTRADA EN EL MOCK",
+    "selectSomething": "SELECCIONA UN MAPA O RUTA",
+    "detailPlaceholder": "DETALLES",
     "routeLabel": "Ruta {route}",
     "route": {
       "01": "Ruta 1 — Pradera / Éter",
