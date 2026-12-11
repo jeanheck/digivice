@@ -90,6 +90,68 @@
         { "from": "r0F-plug", "to": "r0F-c1" },
         { "from": "r0F-c1", "to": "r0F-c2" }
       ]
+    },
+    {
+      "id": "0A",
+      "routeValue": 10,
+      "labelKey": "circuitBoard.route.0A",
+      "cells": [
+        { "id": "r0A-c1", "mapId": "02E9", "mapVariant": 2, "label": "E9-2", "x": 248, "y": 266 },
+        { "id": "r0A-c2", "mapId": "02EC", "mapVariant": 2, "label": "EC-2", "x": 248, "y": 190 },
+        { "id": "r0A-c3", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 172, "y": 114 },
+        { "id": "r0A-c4", "mapId": "02E8", "mapVariant": 2, "label": "E8-2", "x": 172, "y": 38 },
+        { "id": "r0A-c5", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 96, "y": 190 },
+        { "id": "r0A-c6", "mapId": "02E9", "mapVariant": 1, "label": "E9-1", "x": 96, "y": 266 },
+        { "id": "r0A-c7", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 20, "y": 114 },
+        { "id": "r0A-c8", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 20, "y": 38 }
+      ],
+      "entries": [
+        {
+          "id": "r0A-badland-ne",
+          "surfaceMapId": "024B",
+          "routeCellId": "r0A-c1",
+          "pin": { "x": 50, "y": 50 },
+          "x": 248,
+          "y": 342
+        },
+        {
+          "id": "r0A-freeze",
+          "surfaceMapId": "0264",
+          "routeCellId": "r0A-c4",
+          "pin": { "x": 50, "y": 50 },
+          "x": 172,
+          "y": -38
+        },
+        {
+          "id": "r0A-south-badland",
+          "surfaceMapId": "0247",
+          "routeCellId": "r0A-c6",
+          "pin": { "x": 50, "y": 50 },
+          "x": 96,
+          "y": 342
+        },
+        {
+          "id": "r0A-kulon",
+          "surfaceMapId": "0265",
+          "routeCellId": "r0A-c8",
+          "pin": { "x": 50, "y": 50 },
+          "x": 20,
+          "y": -38
+        }
+      ],
+      "edges": [
+        { "from": "r0A-badland-ne", "to": "r0A-c1" },
+        { "from": "r0A-c1", "to": "r0A-c2" },
+        { "from": "r0A-c2", "to": "r0A-c3" },
+        { "from": "r0A-c3", "to": "r0A-c4" },
+        { "from": "r0A-freeze", "to": "r0A-c4" },
+        { "from": "r0A-c3", "to": "r0A-c5" },
+        { "from": "r0A-c5", "to": "r0A-c6" },
+        { "from": "r0A-south-badland", "to": "r0A-c6" },
+        { "from": "r0A-c5", "to": "r0A-c7" },
+        { "from": "r0A-c7", "to": "r0A-c8" },
+        { "from": "r0A-kulon", "to": "r0A-c8" }
+      ]
     }
   ]
 }

@@ -12,6 +12,7 @@
     "routeLabel": "Route {route}",
     "route": {
       "02": "Route 2",
+      "0A": "Route 10",
       "0F": "Route 15"
     },
     "searchKind": {
