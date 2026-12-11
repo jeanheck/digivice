@@ -194,29 +194,29 @@ watch(
       <div
         v-for="(pin, pinIndex) in activeSlide.pins"
         :key="pinIndex"
-        class="absolute z-10 -translate-x-1/2 -translate-y-1/2 flex items-center justify-center"
-        :class="isPinClickable(pin) ? 'pointer-events-auto cursor-pointer' : 'pointer-events-none'"
+        class="absolute z-10 -translate-x-1/2 -translate-y-1/2 flex items-center justify-center pointer-events-none"
         :style="{
           left: pin.coordinates.x + '%',
           top: pin.coordinates.y + '%',
           width: pinWrapperSizePx + 'px',
           height: pinWrapperSizePx + 'px',
         }"
-        @click="onPinClick(pin)"
       >
         <div
-          class="absolute inset-0 rounded-full border border-yellow-400 animate-ping opacity-90"
+          class="absolute inset-0 rounded-full border border-yellow-400 animate-ping opacity-90 pointer-events-none"
         />
         <div
           class="rounded-full bg-yellow-400 shadow-[0_0_8px_rgba(250,204,21,0.85)]"
+          :class="isPinClickable(pin) ? 'pointer-events-auto cursor-pointer' : 'pointer-events-none'"
           :style="{
             width: pinDotSizePx + 'px',
             height: pinDotSizePx + 'px',
           }"
+          @click="onPinClick(pin)"
         />
         <div
           v-if="hasPinLabel(pin)"
-          class="absolute w-max whitespace-nowrap text-white drop-shadow bg-zinc-900/95 rounded border border-zinc-500 text-center z-20 shadow-[0_0_10px_rgba(0,0,0,0.5)] leading-tight"
+          class="absolute w-max whitespace-nowrap text-white drop-shadow bg-zinc-900/95 rounded border border-zinc-500 text-center z-20 shadow-[0_0_10px_rgba(0,0,0,0.5)] leading-tight pointer-events-none"
           :class="[pinLabelClass, getPinLabelHorizontalAnchorClass(pin.coordinates.x)]"
           :style="getPinLabelVerticalAnchorStyle(pin.coordinates.y)"
         >

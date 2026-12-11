@@ -398,8 +398,8 @@ export class CircuitBoardModalPresenter {
     return {
       routeId: route.id,
       routeLabel: translate(route.labelKey),
-      width: maxX + 110,
-      height: maxY + 110,
+      width: maxX + 90,
+      height: maxY + 90,
       nodes: [...cellNodes, ...entryNodes],
       edges,
     };

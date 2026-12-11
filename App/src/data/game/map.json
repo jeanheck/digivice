@@ -3315,6 +3315,10 @@
       ]
     }
   },
+  "02E8": {
+    "imageName": "Circuit Board",
+    "theme": "circuitBoard"
+  },
   "02E9": {
     "imageName": "Circuit Board",
     "theme": "circuitBoard",
@@ -3351,6 +3355,10 @@
     "theme": "circuitBoard"
   },
   "02ED": {
+    "imageName": "Circuit Board",
+    "theme": "circuitBoard"
+  },
+  "02EE": {
     "imageName": "Circuit Board",
     "theme": "circuitBoard"
   },

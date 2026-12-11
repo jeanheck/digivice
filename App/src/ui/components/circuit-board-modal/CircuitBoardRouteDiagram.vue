@@ -1,47 +1,92 @@
 <script setup lang="ts">
+import { computed } from "vue";
 import type {
+  CircuitBoardDiagramEdgeViewModel,
   CircuitBoardDiagramNodeViewModel,
   CircuitBoardDiagramViewModel,
 } from "@/presentation/viewmodels/circuit-board/circuit-board-diagram.viewmodel";
 
-defineProps<{
+const props = defineProps<{
   diagram: CircuitBoardDiagramViewModel;
 }>();
 
-const cellSize = 64;
-const entrySize = 64;
-const nodeFontFamily = "Exo 2";
-const cellFill = "#e0db8e";
-const cellTextFill = "#1e40af";
-const currentFill = "#fecdd3";
-const currentTextFill = "#fb7185";
-const entryFill = "#67e8f9";
-const edgeStroke = "#06b6d4";
-const entryLabelFill = "#1e40af";
+const cellSizePx = 64;
+const cellHalfPx = cellSizePx / 2;
+const connectionThicknessPx = 3;
 
-function nodeSize(node: CircuitBoardDiagramNodeViewModel): number {
-  return node.kind === "entry" ? entrySize : cellSize;
+interface ConnectionBarViewModel {
+  id: string;
+  left: number;
+  top: number;
+  width: number;
+  angleDeg: number;
 }
 
-function nodeFill(node: CircuitBoardDiagramNodeViewModel): string {
+function nodeBackgroundClass(node: CircuitBoardDiagramNodeViewModel): string {
   if (node.isCurrent) {
-    return currentFill;
+    return "bg-rose-200";
   }
 
   if (node.kind === "entry") {
-    return entryFill;
+    return "bg-cyan-300";
   }
 
-  return cellFill;
+  return "bg-[#e0db8e]";
 }
 
-function nodeTextFill(node: CircuitBoardDiagramNodeViewModel): string {
+function nodeTextClass(node: CircuitBoardDiagramNodeViewModel): string {
   if (node.isCurrent) {
-    return currentTextFill;
+    return "text-[20px] text-rose-400";
   }
 
-  return cellTextFill;
+  if (node.kind === "entry") {
+    return "text-[11px] text-blue-800";
+  }
+
+  return "text-[20px] text-blue-800";
 }
+
+function buildConnectionBar(edge: CircuitBoardDiagramEdgeViewModel): ConnectionBarViewModel | null {
+  const deltaX = edge.x2 - edge.x1;
+  const deltaY = edge.y2 - edge.y1;
+  const distance = Math.hypot(deltaX, deltaY);
+
+  if (distance <= cellSizePx) {
+    return null;
+  }
+
+  const unitX = deltaX / distance;
+  const unitY = deltaY / distance;
+  const startX = edge.x1 + unitX * cellHalfPx;
+  const startY = edge.y1 + unitY * cellHalfPx;
+  const endX = edge.x2 - unitX * cellHalfPx;
+  const endY = edge.y2 - unitY * cellHalfPx;
+  const length = Math.hypot(endX - startX, endY - startY);
+
+  if (length <= 0) {
+    return null;
+  }
+
+  const angleDeg = (Math.atan2(endY - startY, endX - startX) * 180) / Math.PI;
+
+  return {
+    id: edge.id,
+    left: startX,
+    top: startY - connectionThicknessPx / 2,
+    width: length,
+    angleDeg,
+  };
+}
+
+const connectionBars = computed(() => {
+  return props.diagram.edges
+    .map((edge) => {
+      return buildConnectionBar(edge);
+    })
+    .filter((bar): bar is ConnectionBarViewModel => {
+      return bar !== null;
+    });
+});
 </script>
 
 <template>
@@ -52,72 +97,47 @@ function nodeTextFill(node: CircuitBoardDiagramNodeViewModel): string {
       {{ diagram.routeLabel }}
     </p>
     <div class="flex-1 min-h-0 overflow-auto custom-scroll flex items-center justify-center p-4">
-      <svg
-        :viewBox="`0 0 ${diagram.width} ${diagram.height}`"
-        class="w-full h-full max-h-full"
-        xmlns="http://www.w3.org/2000/svg"
+      <div
+        class="relative shrink-0"
+        :style="{
+          width: `${diagram.width}px`,
+          height: `${diagram.height}px`,
+        }"
       >
-        <line
-          v-for="edge in diagram.edges"
-          :key="edge.id"
-          :x1="edge.x1"
-          :y1="edge.y1"
-          :x2="edge.x2"
-          :y2="edge.y2"
-          :stroke="edgeStroke"
-          stroke-width="3"
+        <div
+          v-for="bar in connectionBars"
+          :key="bar.id"
+          class="absolute bg-cyan-500"
+          :style="{
+            left: `${bar.left}px`,
+            top: `${bar.top}px`,
+            width: `${bar.width}px`,
+            height: `${connectionThicknessPx}px`,
+            transform: `rotate(${bar.angleDeg}deg)`,
+            transformOrigin: 'left center',
+          }"
         />
-        <g
+
+        <div
           v-for="node in diagram.nodes"
           :key="node.id"
+          class="absolute flex items-center justify-center"
+          :class="nodeBackgroundClass(node)"
+          :style="{
+            left: `${node.x - cellHalfPx}px`,
+            top: `${node.y - cellHalfPx}px`,
+            width: `${cellSizePx}px`,
+            height: `${cellSizePx}px`,
+          }"
         >
-          <rect
-            :x="node.x - nodeSize(node) / 2"
-            :y="node.y - nodeSize(node) / 2"
-            :width="nodeSize(node)"
-            :height="nodeSize(node)"
-            :fill="nodeFill(node)"
-          />
-          <text
-            v-if="node.kind === 'entry'"
-            :x="node.x"
-            :y="node.y + 1"
-            text-anchor="middle"
-            dominant-baseline="middle"
-            :fill="nodeTextFill(node)"
-            :font-family="nodeFontFamily"
-            font-size="20"
-            font-weight="bold"
-          >
-            ↑
-          </text>
-          <text
-            v-else
-            :x="node.x"
-            :y="node.y + 1"
-            text-anchor="middle"
-            dominant-baseline="middle"
-            :fill="nodeTextFill(node)"
-            :font-family="nodeFontFamily"
-            font-size="20"
-            font-weight="bold"
+          <span
+            class="relative z-10 overflow-hidden px-0.5 text-center font-['Exo_2'] font-bold leading-tight"
+            :class="nodeTextClass(node)"
           >
             {{ node.label }}
-          </text>
-          <text
-            v-if="node.kind === 'entry'"
-            :x="node.x"
-            :y="node.y + entrySize / 2 + 14"
-            text-anchor="middle"
-            :fill="entryLabelFill"
-            :font-family="nodeFontFamily"
-            font-size="11"
-            font-weight="bold"
-          >
-            {{ node.label }}
-          </text>
-        </g>
-      </svg>
+          </span>
+        </div>
+      </div>
     </div>
   </div>
 </template>
