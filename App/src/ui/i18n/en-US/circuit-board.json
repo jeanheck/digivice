@@ -11,7 +11,8 @@
     "detailPlaceholder": "DETAILS",
     "routeLabel": "Route {route}",
     "route": {
-      "02": "Route 2 — Badland / Plug / Boot / Kicking"
+      "02": "Route 2",
+      "0F": "Route 15"
     },
     "searchKind": {
       "map": "Map",

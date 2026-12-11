@@ -11,7 +11,8 @@
     "detailPlaceholder": "DETALHES",
     "routeLabel": "Rota {route}",
     "route": {
-      "02": "Rota 2 — Badland / Plug / Boot / Kicking"
+      "02": "Rota 2",
+      "0F": "Rota 15"
     },
     "searchKind": {
       "map": "Mapa",

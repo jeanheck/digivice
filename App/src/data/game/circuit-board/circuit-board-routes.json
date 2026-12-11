@@ -67,6 +67,29 @@
         { "from": "r02-c9", "to": "r02-c11" },
         { "from": "r02-kicking", "to": "r02-c11" }
       ]
+    },
+    {
+      "id": "0F",
+      "routeValue": 15,
+      "labelKey": "circuitBoard.route.0F",
+      "cells": [
+        { "id": "r0F-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 114, "y": 114 },
+        { "id": "r0F-c2", "mapId": "02EB", "mapVariant": 1, "label": "EB-1", "x": 114, "y": 190 }
+      ],
+      "entries": [
+        {
+          "id": "r0F-plug",
+          "surfaceMapId": "0220",
+          "routeCellId": "r0F-c1",
+          "pin": { "x": 50, "y": 50 },
+          "x": 114,
+          "y": 38
+        }
+      ],
+      "edges": [
+        { "from": "r0F-plug", "to": "r0F-c1" },
+        { "from": "r0F-c1", "to": "r0F-c2" }
+      ]
     }
   ]
 }
