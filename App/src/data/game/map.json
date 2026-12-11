@@ -3316,50 +3316,31 @@
     }
   },
   "02E8": {
-    "imageName": "Circuit Board",
+    "imageName": "Circuit Board 6",
     "theme": "circuitBoard"
   },
   "02E9": {
-    "imageName": "Circuit Board",
-    "theme": "circuitBoard",
-    "enemies": {
-      "walking": [
-        "108"
-      ]
-    }
+    "imageName": "Circuit Board 1",
+    "theme": "circuitBoard"
   },
   "02EA": {
-    "imageName": "Circuit Board",
-    "theme": "circuitBoard",
-    "duelIsland": [
-      {
-        "id": "blackAgumon1",
-        "coordinates": {
-          "x": 50,
-          "y": 50
-        },
-        "labelPlacement": "below"
-      },
-      {
-        "id": "kingBlackAgumon",
-        "coordinates": {
-          "x": 50,
-          "y": 50
-        },
-        "labelPlacement": "above"
-      }
-    ]
+    "imageName": "Circuit Board 4",
+    "theme": "circuitBoard"
   },
   "02EC": {
-    "imageName": "Circuit Board",
+    "imageName": "Circuit Board 5",
     "theme": "circuitBoard"
   },
   "02ED": {
-    "imageName": "Circuit Board",
+    "imageName": "Circuit Board 2",
     "theme": "circuitBoard"
   },
   "02EE": {
-    "imageName": "Circuit Board",
+    "imageName": "Circuit Board 3",
+    "theme": "circuitBoard"
+  },
+  "02EB": {
+    "imageName": "Circuit Board 7",
     "theme": "circuitBoard"
   },
   "0261": {
