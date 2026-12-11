@@ -11,6 +11,7 @@
     "detailPlaceholder": "DETAILS",
     "routeLabel": "Route {route}",
     "route": {
+      "01": "Route 1",
       "02": "Route 2",
       "0A": "Route 10",
       "0F": "Route 15"

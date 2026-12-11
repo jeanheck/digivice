@@ -152,6 +152,70 @@
         { "from": "r0A-c7", "to": "r0A-c8" },
         { "from": "r0A-kulon", "to": "r0A-c8" }
       ]
+    },
+    {
+      "id": "01",
+      "routeValue": 1,
+      "labelKey": "circuitBoard.route.01",
+      "cells": [
+        { "id": "r01-c1", "mapId": "02E9", "mapVariant": 1, "label": "E9-1", "x": 342, "y": 342 },
+        { "id": "r01-c2", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 266, "y": 266 },
+        { "id": "r01-c3", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 266, "y": 190 },
+        { "id": "r01-c4", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 266, "y": 114 },
+        { "id": "r01-c5", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 190, "y": 342 },
+        { "id": "r01-c6", "mapId": "02E9", "mapVariant": 2, "label": "E9-2", "x": 190, "y": 418 },
+        { "id": "r01-c7", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 114, "y": 266 },
+        { "id": "r01-c8", "mapId": "02E8", "mapVariant": 2, "label": "E8-2", "x": 114, "y": 190 },
+        { "id": "r01-c9", "mapId": "02EB", "mapVariant": 1, "label": "EB-1", "x": 38, "y": 342 }
+      ],
+      "entries": [
+        {
+          "id": "r01-wind",
+          "surfaceMapId": "0229",
+          "routeCellId": "r01-c1",
+          "pin": { "x": 50, "y": 50 },
+          "x": 342,
+          "y": 418
+        },
+        {
+          "id": "r01-central",
+          "surfaceMapId": "021D",
+          "routeCellId": "r01-c4",
+          "pin": { "x": 50, "y": 50 },
+          "x": 266,
+          "y": 38
+        },
+        {
+          "id": "r01-ether",
+          "surfaceMapId": "023C",
+          "routeCellId": "r01-c6",
+          "pin": { "x": 50, "y": 50 },
+          "x": 190,
+          "y": 494
+        },
+        {
+          "id": "r01-noise",
+          "surfaceMapId": "0248",
+          "routeCellId": "r01-c8",
+          "pin": { "x": 50, "y": 50 },
+          "x": 114,
+          "y": 114
+        }
+      ],
+      "edges": [
+        { "from": "r01-wind", "to": "r01-c1" },
+        { "from": "r01-c1", "to": "r01-c2" },
+        { "from": "r01-c2", "to": "r01-c3" },
+        { "from": "r01-c3", "to": "r01-c4" },
+        { "from": "r01-central", "to": "r01-c4" },
+        { "from": "r01-c2", "to": "r01-c5" },
+        { "from": "r01-c5", "to": "r01-c6" },
+        { "from": "r01-ether", "to": "r01-c6" },
+        { "from": "r01-c5", "to": "r01-c7" },
+        { "from": "r01-c7", "to": "r01-c8" },
+        { "from": "r01-noise", "to": "r01-c8" },
+        { "from": "r01-c7", "to": "r01-c9" }
+      ]
     }
   ]
 }
