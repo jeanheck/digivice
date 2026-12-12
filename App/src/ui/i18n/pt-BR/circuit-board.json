@@ -14,11 +14,19 @@
       "01": "Rota 1",
       "02": "Rota 2",
       "0A": "Rota 10",
+      "0B": "Rota 11",
       "0E": "Rota 14",
       "0F": "Rota 15",
+      "10": "Rota 16",
       "11": "Rota 17",
+      "12": "Rota 18",
       "15": "Rota 21",
-      "1A": "Rota 26"
+      "18": "Rota 24",
+      "19": "Rota 25",
+      "1A": "Rota 26",
+      "1B": "Rota 27",
+      "1C": "Rota 28",
+      "1D": "Rota 29"
     },
     "searchKind": {
       "map": "Mapa",
