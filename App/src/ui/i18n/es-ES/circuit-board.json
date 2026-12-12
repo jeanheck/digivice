@@ -14,7 +14,11 @@
       "01": "Ruta 1",
       "02": "Ruta 2",
       "0A": "Ruta 10",
-      "0F": "Ruta 15"
+      "0E": "Ruta 14",
+      "0F": "Ruta 15",
+      "11": "Ruta 17",
+      "15": "Ruta 21",
+      "1A": "Ruta 26"
     },
     "searchKind": {
       "map": "Mapa",

@@ -14,7 +14,11 @@
       "01": "Route 1",
       "02": "Route 2",
       "0A": "Route 10",
-      "0F": "Route 15"
+      "0E": "Route 14",
+      "0F": "Route 15",
+      "11": "Route 17",
+      "15": "Route 21",
+      "1A": "Route 26"
     },
     "searchKind": {
       "map": "Map",
