@@ -589,6 +589,66 @@
       ]
     },
     {
+      "id": "0D",
+      "routeValue": 13,
+      "labelKey": "circuitBoard.route.0D",
+      "cells": [
+        { "id": "r0D-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 504, "y": 114 },
+        { "id": "r0D-c2", "mapId": "02EC", "mapVariant": 2, "label": "EC-2", "x": 504, "y": 190 },
+        { "id": "r0D-c3", "mapId": "02EE", "mapVariant": 2, "label": "EE-2", "x": 428, "y": 266 },
+        { "id": "r0D-c4", "mapId": "02EC", "mapVariant": 6, "label": "EC-6", "x": 428, "y": 342 },
+        { "id": "r0D-c5", "mapId": "02EB", "mapVariant": 2, "label": "EB-2", "x": 428, "y": 418 },
+        { "id": "r0D-c6", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 352, "y": 190 },
+        { "id": "r0D-c7", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 352, "y": 114 },
+        { "id": "r0D-c8", "mapId": "02EA", "mapVariant": 1, "label": "EA-1", "x": 352, "y": 38 },
+        { "id": "r0D-c9", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 276, "y": 266 },
+        { "id": "r0D-c10", "mapId": "02EC", "mapVariant": 5, "label": "EC-5", "x": 276, "y": 342 },
+        { "id": "r0D-c11", "mapId": "02EB", "mapVariant": 1, "label": "EB-1", "x": 276, "y": 418 },
+        { "id": "r0D-c12", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 200, "y": 190 },
+        { "id": "r0D-c13", "mapId": "02EA", "mapVariant": 2, "label": "EA-2", "x": 200, "y": 114 },
+        { "id": "r0D-c14", "mapId": "02EC", "mapVariant": 3, "label": "EC-3", "x": 124, "y": 266 },
+        { "id": "r0D-c15", "mapId": "02EC", "mapVariant": 4, "label": "EC-4", "x": 124, "y": 342 },
+        { "id": "r0D-c16", "mapId": "02E9", "mapVariant": 1, "label": "E9-1", "x": 124, "y": 418 }
+      ],
+      "entries": [
+        {
+          "id": "r0D-boot",
+          "surfaceMapId": "02C9",
+          "routeCellId": "r0D-c1",
+          "pin": { "x": 50, "y": 50 },
+          "x": 504,
+          "y": 38
+        },
+        {
+          "id": "r0D-freeze",
+          "surfaceMapId": "02CC",
+          "routeCellId": "r0D-c16",
+          "pin": { "x": 50, "y": 50 },
+          "x": 124,
+          "y": 494
+        }
+      ],
+      "edges": [
+        { "from": "r0D-boot", "to": "r0D-c1" },
+        { "from": "r0D-c1", "to": "r0D-c2" },
+        { "from": "r0D-c2", "to": "r0D-c3" },
+        { "from": "r0D-c3", "to": "r0D-c4" },
+        { "from": "r0D-c4", "to": "r0D-c5" },
+        { "from": "r0D-c3", "to": "r0D-c6" },
+        { "from": "r0D-c6", "to": "r0D-c7" },
+        { "from": "r0D-c7", "to": "r0D-c8" },
+        { "from": "r0D-c6", "to": "r0D-c9" },
+        { "from": "r0D-c9", "to": "r0D-c10" },
+        { "from": "r0D-c10", "to": "r0D-c11" },
+        { "from": "r0D-c9", "to": "r0D-c12" },
+        { "from": "r0D-c12", "to": "r0D-c13" },
+        { "from": "r0D-c12", "to": "r0D-c14" },
+        { "from": "r0D-c14", "to": "r0D-c15" },
+        { "from": "r0D-c15", "to": "r0D-c16" },
+        { "from": "r0D-freeze", "to": "r0D-c16" }
+      ]
+    },
+    {
       "id": "01",
       "routeValue": 1,
       "labelKey": "circuitBoard.route.01",
