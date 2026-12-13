@@ -15,6 +15,7 @@
       "02": "Route 2",
       "03": "Route 3",
       "04": "Route 4",
+      "06": "Route 6",
       "07": "Route 7",
       "08": "Route 8",
       "0A": "Route 10",
@@ -33,7 +34,8 @@
       "1A": "Route 26",
       "1B": "Route 27",
       "1C": "Route 28",
-      "1D": "Route 29"
+      "1D": "Route 29",
+      "1E": "Route 30"
     },
     "searchKind": {
       "map": "Map",

@@ -15,6 +15,7 @@
       "02": "Ruta 2",
       "03": "Ruta 3",
       "04": "Ruta 4",
+      "06": "Ruta 6",
       "07": "Ruta 7",
       "08": "Ruta 8",
       "0A": "Ruta 10",
@@ -33,7 +34,8 @@
       "1A": "Ruta 26",
       "1B": "Ruta 27",
       "1C": "Ruta 28",
-      "1D": "Ruta 29"
+      "1D": "Ruta 29",
+      "1E": "Ruta 30"
     },
     "searchKind": {
       "map": "Mapa",

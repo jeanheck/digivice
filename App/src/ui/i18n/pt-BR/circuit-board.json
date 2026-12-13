@@ -15,6 +15,7 @@
       "02": "Rota 2",
       "03": "Rota 3",
       "04": "Rota 4",
+      "06": "Rota 6",
       "07": "Rota 7",
       "08": "Rota 8",
       "0A": "Rota 10",
@@ -33,7 +34,8 @@
       "1A": "Rota 26",
       "1B": "Rota 27",
       "1C": "Rota 28",
-      "1D": "Rota 29"
+      "1D": "Rota 29",
+      "1E": "Rota 30"
     },
     "searchKind": {
       "map": "Mapa",
