@@ -201,6 +201,72 @@
       ]
     },
     {
+      "id": "04",
+      "routeValue": 4,
+      "labelKey": "circuitBoard.route.04",
+      "cells": [
+        { "id": "r04-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 200, "y": 114 },
+        { "id": "r04-c2", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 276, "y": 190 },
+        { "id": "r04-c3", "mapId": "02EA", "mapVariant": 1, "label": "EA-1", "x": 352, "y": 114 },
+        { "id": "r04-c4", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 276, "y": 266 },
+        { "id": "r04-c5", "mapId": "02E9", "mapVariant": 1, "label": "E9-1", "x": 352, "y": 342 },
+        { "id": "r04-c6", "mapId": "02EE", "mapVariant": 2, "label": "EE-2", "x": 200, "y": 342 },
+        { "id": "r04-c7", "mapId": "02E8", "mapVariant": 2, "label": "E8-2", "x": 124, "y": 266 },
+        { "id": "r04-c8", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 200, "y": 418 },
+        { "id": "r04-c9", "mapId": "02EB", "mapVariant": 1, "label": "EB-1", "x": 124, "y": 494 },
+        { "id": "r04-c10", "mapId": "02E9", "mapVariant": 2, "label": "E9-2", "x": 276, "y": 494 }
+      ],
+      "entries": [
+        {
+          "id": "r04-ether-asuka",
+          "surfaceMapId": "023C",
+          "routeCellId": "r04-c1",
+          "pin": { "x": 50, "y": 50 },
+          "x": 200,
+          "y": 38
+        },
+        {
+          "id": "r04-north-badland-w-asuka",
+          "surfaceMapId": "024A",
+          "routeCellId": "r04-c5",
+          "pin": { "x": 50, "y": 50 },
+          "x": 352,
+          "y": 418
+        },
+        {
+          "id": "r04-ether-amaterasu",
+          "surfaceMapId": "02A9",
+          "routeCellId": "r04-c7",
+          "pin": { "x": 50, "y": 50 },
+          "x": 124,
+          "y": 190
+        },
+        {
+          "id": "r04-north-badland-w-amaterasu",
+          "surfaceMapId": "02B4",
+          "routeCellId": "r04-c10",
+          "pin": { "x": 50, "y": 50 },
+          "x": 276,
+          "y": 570
+        }
+      ],
+      "edges": [
+        { "from": "r04-ether-asuka", "to": "r04-c1" },
+        { "from": "r04-c1", "to": "r04-c2" },
+        { "from": "r04-c2", "to": "r04-c3" },
+        { "from": "r04-c2", "to": "r04-c4" },
+        { "from": "r04-c4", "to": "r04-c5" },
+        { "from": "r04-north-badland-w-asuka", "to": "r04-c5" },
+        { "from": "r04-c4", "to": "r04-c6" },
+        { "from": "r04-c6", "to": "r04-c7" },
+        { "from": "r04-ether-amaterasu", "to": "r04-c7" },
+        { "from": "r04-c6", "to": "r04-c8" },
+        { "from": "r04-c8", "to": "r04-c9" },
+        { "from": "r04-c8", "to": "r04-c10" },
+        { "from": "r04-north-badland-w-amaterasu", "to": "r04-c10" }
+      ]
+    },
+    {
       "id": "0F",
       "routeValue": 15,
       "labelKey": "circuitBoard.route.0F",
