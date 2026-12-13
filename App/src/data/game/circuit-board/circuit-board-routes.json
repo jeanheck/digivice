@@ -69,6 +69,138 @@
       ]
     },
     {
+      "id": "03",
+      "routeValue": 3,
+      "labelKey": "circuitBoard.route.03",
+      "cells": [
+        { "id": "r03-c1", "mapId": "02E8", "mapVariant": 5, "label": "E8-5", "x": 580, "y": 124 },
+        { "id": "r03-c2", "mapId": "02EE", "mapVariant": 5, "label": "EE-5", "x": 504, "y": 200 },
+        { "id": "r03-c3", "mapId": "02E9", "mapVariant": 4, "label": "E9-4", "x": 504, "y": 276 },
+        { "id": "r03-c4", "mapId": "02ED", "mapVariant": 4, "label": "ED-4", "x": 428, "y": 124 },
+        { "id": "r03-c5", "mapId": "02E8", "mapVariant": 4, "label": "E8-4", "x": 428, "y": 48 },
+        { "id": "r03-c6", "mapId": "02EE", "mapVariant": 4, "label": "EE-4", "x": 352, "y": 200 },
+        { "id": "r03-c7", "mapId": "02E9", "mapVariant": 3, "label": "E9-3", "x": 352, "y": 276 },
+        { "id": "r03-c8", "mapId": "02ED", "mapVariant": 3, "label": "ED-3", "x": 276, "y": 124 },
+        { "id": "r03-c9", "mapId": "02EE", "mapVariant": 2, "label": "EE-2", "x": 276, "y": 48 },
+        { "id": "r03-c10", "mapId": "02E8", "mapVariant": 3, "label": "E8-3", "x": 352, "y": -28 },
+        { "id": "r03-c11", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 200, "y": -28 },
+        { "id": "r03-c12", "mapId": "02E8", "mapVariant": 2, "label": "E8-2", "x": 200, "y": -104 },
+        { "id": "r03-c13", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 124, "y": 48 },
+        { "id": "r03-c14", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 48, "y": -28 },
+        { "id": "r03-c15", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 48, "y": -104 },
+        { "id": "r03-c16", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 124, "y": 124 },
+        { "id": "r03-c17", "mapId": "02EC", "mapVariant": 2, "label": "EC-2", "x": 48, "y": 200 },
+        { "id": "r03-c18", "mapId": "02E9", "mapVariant": 1, "label": "E9-1", "x": 48, "y": 276 },
+        { "id": "r03-c19", "mapId": "02EE", "mapVariant": 3, "label": "EE-3", "x": 200, "y": 200 },
+        { "id": "r03-c20", "mapId": "02E9", "mapVariant": 2, "label": "E9-2", "x": 200, "y": 276 }
+      ],
+      "entries": [
+        {
+          "id": "r03-south-badland-amaterasu",
+          "surfaceMapId": "02B1",
+          "routeCellId": "r03-c1",
+          "pin": { "x": 50, "y": 50 },
+          "x": 580,
+          "y": 48
+        },
+        {
+          "id": "r03-kicking-asuka",
+          "surfaceMapId": "022A",
+          "routeCellId": "r03-c3",
+          "pin": { "x": 50, "y": 50 },
+          "x": 504,
+          "y": 352
+        },
+        {
+          "id": "r03-central-amaterasu",
+          "surfaceMapId": "028C",
+          "routeCellId": "r03-c5",
+          "pin": { "x": 50, "y": 50 },
+          "x": 428,
+          "y": -28
+        },
+        {
+          "id": "r03-kicking-amaterasu",
+          "surfaceMapId": "0299",
+          "routeCellId": "r03-c7",
+          "pin": { "x": 50, "y": 50 },
+          "x": 352,
+          "y": 352
+        },
+        {
+          "id": "r03-central-asuka",
+          "surfaceMapId": "021D",
+          "routeCellId": "r03-c10",
+          "pin": { "x": 50, "y": 50 },
+          "x": 352,
+          "y": -104
+        },
+        {
+          "id": "r03-jungle-grave-amaterasu",
+          "surfaceMapId": "02A7",
+          "routeCellId": "r03-c12",
+          "pin": { "x": 50, "y": 50 },
+          "x": 200,
+          "y": -180
+        },
+        {
+          "id": "r03-kulon-amaterasu",
+          "surfaceMapId": "02CD",
+          "routeCellId": "r03-c15",
+          "pin": { "x": 50, "y": 50 },
+          "x": 48,
+          "y": -180
+        },
+        {
+          "id": "r03-south-badland-asuka",
+          "surfaceMapId": "0247",
+          "routeCellId": "r03-c18",
+          "pin": { "x": 50, "y": 50 },
+          "x": 48,
+          "y": 352
+        },
+        {
+          "id": "r03-jungle-grave-asuka",
+          "surfaceMapId": "023A",
+          "routeCellId": "r03-c20",
+          "pin": { "x": 50, "y": 50 },
+          "x": 200,
+          "y": 352
+        }
+      ],
+      "edges": [
+        { "from": "r03-south-badland-amaterasu", "to": "r03-c1" },
+        { "from": "r03-c1", "to": "r03-c2" },
+        { "from": "r03-c2", "to": "r03-c3" },
+        { "from": "r03-kicking-asuka", "to": "r03-c3" },
+        { "from": "r03-c2", "to": "r03-c4" },
+        { "from": "r03-c4", "to": "r03-c5" },
+        { "from": "r03-central-amaterasu", "to": "r03-c5" },
+        { "from": "r03-c4", "to": "r03-c6" },
+        { "from": "r03-c6", "to": "r03-c7" },
+        { "from": "r03-kicking-amaterasu", "to": "r03-c7" },
+        { "from": "r03-c6", "to": "r03-c8" },
+        { "from": "r03-c8", "to": "r03-c9" },
+        { "from": "r03-c8", "to": "r03-c19" },
+        { "from": "r03-c9", "to": "r03-c10" },
+        { "from": "r03-central-asuka", "to": "r03-c10" },
+        { "from": "r03-c9", "to": "r03-c11" },
+        { "from": "r03-c11", "to": "r03-c12" },
+        { "from": "r03-jungle-grave-amaterasu", "to": "r03-c12" },
+        { "from": "r03-c11", "to": "r03-c13" },
+        { "from": "r03-c13", "to": "r03-c14" },
+        { "from": "r03-c14", "to": "r03-c15" },
+        { "from": "r03-kulon-amaterasu", "to": "r03-c15" },
+        { "from": "r03-c13", "to": "r03-c16" },
+        { "from": "r03-c16", "to": "r03-c17" },
+        { "from": "r03-c17", "to": "r03-c18" },
+        { "from": "r03-south-badland-asuka", "to": "r03-c18" },
+        { "from": "r03-c16", "to": "r03-c19" },
+        { "from": "r03-c19", "to": "r03-c20" },
+        { "from": "r03-jungle-grave-asuka", "to": "r03-c20" }
+      ]
+    },
+    {
       "id": "0F",
       "routeValue": 15,
       "labelKey": "circuitBoard.route.0F",
@@ -277,6 +409,79 @@
         { "from": "r01-c7", "to": "r01-c8" },
         { "from": "r01-noise", "to": "r01-c8" },
         { "from": "r01-c7", "to": "r01-c9" }
+      ]
+    },
+    {
+      "id": "08",
+      "routeValue": 8,
+      "labelKey": "circuitBoard.route.08",
+      "cells": [
+        { "id": "r08-c1", "mapId": "02E9", "mapVariant": 3, "label": "E9-3", "x": 342, "y": 342 },
+        { "id": "r08-c2", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 266, "y": 266 },
+        { "id": "r08-c3", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 266, "y": 190 },
+        { "id": "r08-c4", "mapId": "02E8", "mapVariant": 2, "label": "E8-2", "x": 266, "y": 114 },
+        { "id": "r08-c5", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 190, "y": 342 },
+        { "id": "r08-c6", "mapId": "02E9", "mapVariant": 2, "label": "E9-2", "x": 190, "y": 418 },
+        { "id": "r08-c7", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 114, "y": 266 },
+        { "id": "r08-c8", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 114, "y": 190 },
+        { "id": "r08-c9", "mapId": "02E9", "mapVariant": 1, "label": "E9-1", "x": 38, "y": 342 }
+      ],
+      "entries": [
+        {
+          "id": "r08-wind",
+          "surfaceMapId": "0298",
+          "routeCellId": "r08-c1",
+          "pin": { "x": 50, "y": 50 },
+          "x": 342,
+          "y": 418
+        },
+        {
+          "id": "r08-central",
+          "surfaceMapId": "028C",
+          "routeCellId": "r08-c4",
+          "pin": { "x": 50, "y": 50 },
+          "x": 266,
+          "y": 38
+        },
+        {
+          "id": "r08-ether",
+          "surfaceMapId": "02A9",
+          "routeCellId": "r08-c6",
+          "pin": { "x": 50, "y": 50 },
+          "x": 190,
+          "y": 494
+        },
+        {
+          "id": "r08-noise",
+          "surfaceMapId": "02B2",
+          "routeCellId": "r08-c8",
+          "pin": { "x": 50, "y": 50 },
+          "x": 114,
+          "y": 114
+        },
+        {
+          "id": "r08-north-badland-w",
+          "surfaceMapId": "024A",
+          "routeCellId": "r08-c9",
+          "pin": { "x": 50, "y": 50 },
+          "x": 38,
+          "y": 418
+        }
+      ],
+      "edges": [
+        { "from": "r08-wind", "to": "r08-c1" },
+        { "from": "r08-c1", "to": "r08-c2" },
+        { "from": "r08-c2", "to": "r08-c3" },
+        { "from": "r08-c3", "to": "r08-c4" },
+        { "from": "r08-central", "to": "r08-c4" },
+        { "from": "r08-c2", "to": "r08-c5" },
+        { "from": "r08-c5", "to": "r08-c6" },
+        { "from": "r08-ether", "to": "r08-c6" },
+        { "from": "r08-c5", "to": "r08-c7" },
+        { "from": "r08-c7", "to": "r08-c8" },
+        { "from": "r08-noise", "to": "r08-c8" },
+        { "from": "r08-c7", "to": "r08-c9" },
+        { "from": "r08-north-badland-w", "to": "r08-c9" }
       ]
     },
     {

@@ -13,6 +13,8 @@
     "route": {
       "01": "Route 1",
       "02": "Route 2",
+      "03": "Route 3",
+      "08": "Route 8",
       "0A": "Route 10",
       "0B": "Route 11",
       "0E": "Route 14",
