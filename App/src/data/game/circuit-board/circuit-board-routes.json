@@ -1227,6 +1227,59 @@
         { "from": "r1E-c9", "to": "r1E-c10" },
         { "from": "r1E-c9", "to": "r1E-c11" }
       ]
+    },
+    {
+      "id": "13",
+      "routeValue": 19,
+      "labelKey": "circuitBoard.route.13",
+      "cells": [
+        { "id": "r13-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 276, "y": 114 },
+        { "id": "r13-c2", "mapId": "02EC", "mapVariant": 2, "label": "EC-2", "x": 276, "y": 190 },
+        { "id": "r13-c3", "mapId": "02EE", "mapVariant": 2, "label": "EE-2", "x": 352, "y": 266 },
+        { "id": "r13-c4", "mapId": "02EC", "mapVariant": 3, "label": "EC-3", "x": 428, "y": 190 },
+        { "id": "r13-c5", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 428, "y": 114 },
+        { "id": "r13-c6", "mapId": "02EA", "mapVariant": 2, "label": "EA-2", "x": 352, "y": 38 },
+        { "id": "r13-c7", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 504, "y": 38 },
+        { "id": "r13-c8", "mapId": "02EA", "mapVariant": 1, "label": "EA-1", "x": 504, "y": -38 },
+        { "id": "r13-c9", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 352, "y": 342 },
+        { "id": "r13-c10", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 428, "y": 418 },
+        { "id": "r13-c11", "mapId": "02EB", "mapVariant": 2, "label": "EB-2", "x": 504, "y": 494 },
+        { "id": "r13-c12", "mapId": "02EB", "mapVariant": 1, "label": "EB-1", "x": 352, "y": 494 },
+        { "id": "r13-c13", "mapId": "02EC", "mapVariant": 4, "label": "EC-4", "x": 276, "y": 418 },
+        { "id": "r13-c14", "mapId": "02ED", "mapVariant": 3, "label": "ED-3", "x": 276, "y": 494 },
+        { "id": "r13-c15", "mapId": "02EB", "mapVariant": 3, "label": "EB-3", "x": 200, "y": 570 },
+        { "id": "r13-c16", "mapId": "02EC", "mapVariant": 5, "label": "EC-5", "x": 352, "y": 570 },
+        { "id": "r13-c17", "mapId": "02EB", "mapVariant": 4, "label": "EB-4", "x": 352, "y": 646 }
+      ],
+      "entries": [
+        {
+          "id": "r13-snow-asuka",
+          "surfaceMapId": "0262",
+          "routeCellId": "r13-c1",
+          "pin": { "x": 50, "y": 50 },
+          "x": 276,
+          "y": 38
+        }
+      ],
+      "edges": [
+        { "from": "r13-snow-asuka", "to": "r13-c1" },
+        { "from": "r13-c1", "to": "r13-c2" },
+        { "from": "r13-c2", "to": "r13-c3" },
+        { "from": "r13-c3", "to": "r13-c4" },
+        { "from": "r13-c4", "to": "r13-c5" },
+        { "from": "r13-c5", "to": "r13-c6" },
+        { "from": "r13-c5", "to": "r13-c7" },
+        { "from": "r13-c7", "to": "r13-c8" },
+        { "from": "r13-c3", "to": "r13-c9" },
+        { "from": "r13-c9", "to": "r13-c10" },
+        { "from": "r13-c10", "to": "r13-c11" },
+        { "from": "r13-c10", "to": "r13-c12" },
+        { "from": "r13-c9", "to": "r13-c13" },
+        { "from": "r13-c13", "to": "r13-c14" },
+        { "from": "r13-c14", "to": "r13-c15" },
+        { "from": "r13-c14", "to": "r13-c16" },
+        { "from": "r13-c16", "to": "r13-c17" }
+      ]
     }
   ]
 }
