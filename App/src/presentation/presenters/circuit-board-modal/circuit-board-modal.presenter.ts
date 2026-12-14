@@ -104,7 +104,7 @@ export class CircuitBoardModalPresenter {
     translateMap: (mapId: string) => string,
     translate: Translate,
   ): CircuitBoardModalViewModel {
-    const holes = this.getHolesForSurfaceMap(surfaceOrCircuitMapId, translateMap);
+    const holes = this.getHolesForSurfaceMap(surfaceOrCircuitMapId, translate);
     const leftMapSlide = this.buildMapSlide(surfaceOrCircuitMapId, holes);
 
     if (holes.length === 0) {
@@ -207,7 +207,7 @@ export class CircuitBoardModalPresenter {
     translateMap: (mapId: string) => string,
     translate: Translate,
   ): CircuitBoardModalViewModel {
-    const holes = this.getHolesForSurfaceMap(mapId, translateMap);
+    const holes = this.getHolesForSurfaceMap(mapId, translate);
     const leftMapSlide = this.buildMapSlide(mapId, holes);
 
     if (holes.length === 0) {
@@ -290,7 +290,7 @@ export class CircuitBoardModalPresenter {
 
   private static getHolesForSurfaceMap(
     surfaceMapId: string,
-    translateMap: (mapId: string) => string,
+    translate: Translate,
   ): CircuitBoardHoleViewModel[] {
     return CircuitBoardRoutesRepository.getEntriesForSurfaceMap(surfaceMapId).map(
       ({ route, entry }) => {
@@ -299,7 +299,7 @@ export class CircuitBoardModalPresenter {
           routeId: route.id,
           routeValue: route.routeValue,
           surfaceMapId: entry.surfaceMapId,
-          label: translateMap(entry.surfaceMapId),
+          label: translate(route.labelKey),
           pin: { x: entry.pin.x, y: entry.pin.y },
         };
       },

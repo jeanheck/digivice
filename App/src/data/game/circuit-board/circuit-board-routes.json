@@ -5,27 +5,111 @@
       "routeValue": 2,
       "labelKey": "circuitBoard.route.02",
       "enemies": {
-        "walking": ["147", "207", "211"]
+        "walking": [
+          "147",
+          "207",
+          "211"
+        ]
       },
       "cells": [
-        { "id": "r02-c1", "mapId": "02E9", "mapVariant": 3, "label": "E9-3", "x": 324, "y": 494 },
-        { "id": "r02-c2", "mapId": "02EE", "mapVariant": 2, "label": "EE-2", "x": 324, "y": 418 },
-        { "id": "r02-c3", "mapId": "02EA", "mapVariant": 2, "label": "EA-2", "x": 248, "y": 342 },
-        { "id": "r02-c4", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 400, "y": 342 },
-        { "id": "r02-c5", "mapId": "02E9", "mapVariant": 2, "label": "E9-2", "x": 476, "y": 418 },
-        { "id": "r02-c6", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 400, "y": 266 },
-        { "id": "r02-c7", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 324, "y": 190 },
-        { "id": "r02-c8", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 324, "y": 114 },
-        { "id": "r02-c9", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 476, "y": 190 },
-        { "id": "r02-c10", "mapId": "02EA", "mapVariant": 1, "label": "EA-1", "x": 476, "y": 114 },
-        { "id": "r02-c11", "mapId": "02E9", "mapVariant": 1, "label": "E9-1", "x": 552, "y": 266 }
+        {
+          "id": "r02-c1",
+          "mapId": "02E9",
+          "mapVariant": 3,
+          "label": "E9-3",
+          "x": 324,
+          "y": 494
+        },
+        {
+          "id": "r02-c2",
+          "mapId": "02EE",
+          "mapVariant": 2,
+          "label": "EE-2",
+          "x": 324,
+          "y": 418
+        },
+        {
+          "id": "r02-c3",
+          "mapId": "02EA",
+          "mapVariant": 2,
+          "label": "EA-2",
+          "x": 248,
+          "y": 342
+        },
+        {
+          "id": "r02-c4",
+          "mapId": "02ED",
+          "mapVariant": 2,
+          "label": "ED-2",
+          "x": 400,
+          "y": 342
+        },
+        {
+          "id": "r02-c5",
+          "mapId": "02E9",
+          "mapVariant": 2,
+          "label": "E9-2",
+          "x": 476,
+          "y": 418
+        },
+        {
+          "id": "r02-c6",
+          "mapId": "02EE",
+          "mapVariant": 1,
+          "label": "EE-1",
+          "x": 400,
+          "y": 266
+        },
+        {
+          "id": "r02-c7",
+          "mapId": "02EC",
+          "mapVariant": 1,
+          "label": "EC-1",
+          "x": 324,
+          "y": 190
+        },
+        {
+          "id": "r02-c8",
+          "mapId": "02E8",
+          "mapVariant": 1,
+          "label": "E8-1",
+          "x": 324,
+          "y": 114
+        },
+        {
+          "id": "r02-c9",
+          "mapId": "02ED",
+          "mapVariant": 1,
+          "label": "ED-1",
+          "x": 476,
+          "y": 190
+        },
+        {
+          "id": "r02-c10",
+          "mapId": "02EA",
+          "mapVariant": 1,
+          "label": "EA-1",
+          "x": 476,
+          "y": 114
+        },
+        {
+          "id": "r02-c11",
+          "mapId": "02E9",
+          "mapVariant": 1,
+          "label": "E9-1",
+          "x": 552,
+          "y": 266
+        }
       ],
       "entries": [
         {
           "id": "r02-badland",
           "surfaceMapId": "024A",
           "routeCellId": "r02-c1",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 41.5,
+            "y": 22
+          },
           "x": 324,
           "y": 570
         },
@@ -33,7 +117,10 @@
           "id": "r02-plug",
           "surfaceMapId": "0220",
           "routeCellId": "r02-c5",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 86.5,
+            "y": 53.5
+          },
           "x": 476,
           "y": 494
         },
@@ -41,7 +128,10 @@
           "id": "r02-boot",
           "surfaceMapId": "0261",
           "routeCellId": "r02-c8",
-          "pin": { "x": 50, "y": 80 },
+          "pin": {
+            "x": 13,
+            "y": 83
+          },
           "x": 324,
           "y": 38
         },
@@ -49,26 +139,71 @@
           "id": "r02-kicking",
           "surfaceMapId": "022A",
           "routeCellId": "r02-c11",
-          "pin": { "x": 45, "y": 50 },
+          "pin": {
+            "x": 61,
+            "y": 49
+          },
           "x": 552,
           "y": 342
         }
       ],
       "edges": [
-        { "from": "r02-badland", "to": "r02-c1" },
-        { "from": "r02-c1", "to": "r02-c2" },
-        { "from": "r02-c2", "to": "r02-c3" },
-        { "from": "r02-c2", "to": "r02-c4" },
-        { "from": "r02-c4", "to": "r02-c5" },
-        { "from": "r02-plug", "to": "r02-c5" },
-        { "from": "r02-c4", "to": "r02-c6" },
-        { "from": "r02-c6", "to": "r02-c7" },
-        { "from": "r02-c7", "to": "r02-c8" },
-        { "from": "r02-boot", "to": "r02-c8" },
-        { "from": "r02-c6", "to": "r02-c9" },
-        { "from": "r02-c9", "to": "r02-c10" },
-        { "from": "r02-c9", "to": "r02-c11" },
-        { "from": "r02-kicking", "to": "r02-c11" }
+        {
+          "from": "r02-badland",
+          "to": "r02-c1"
+        },
+        {
+          "from": "r02-c1",
+          "to": "r02-c2"
+        },
+        {
+          "from": "r02-c2",
+          "to": "r02-c3"
+        },
+        {
+          "from": "r02-c2",
+          "to": "r02-c4"
+        },
+        {
+          "from": "r02-c4",
+          "to": "r02-c5"
+        },
+        {
+          "from": "r02-plug",
+          "to": "r02-c5"
+        },
+        {
+          "from": "r02-c4",
+          "to": "r02-c6"
+        },
+        {
+          "from": "r02-c6",
+          "to": "r02-c7"
+        },
+        {
+          "from": "r02-c7",
+          "to": "r02-c8"
+        },
+        {
+          "from": "r02-boot",
+          "to": "r02-c8"
+        },
+        {
+          "from": "r02-c6",
+          "to": "r02-c9"
+        },
+        {
+          "from": "r02-c9",
+          "to": "r02-c10"
+        },
+        {
+          "from": "r02-c9",
+          "to": "r02-c11"
+        },
+        {
+          "from": "r02-kicking",
+          "to": "r02-c11"
+        }
       ]
     },
     {
@@ -76,36 +211,184 @@
       "routeValue": 3,
       "labelKey": "circuitBoard.route.03",
       "enemies": {
-        "walking": ["108", "207", "211", "219"]
+        "walking": [
+          "108",
+          "207",
+          "211",
+          "219"
+        ]
       },
       "cells": [
-        { "id": "r03-c1", "mapId": "02E8", "mapVariant": 5, "label": "E8-5", "x": 580, "y": 124 },
-        { "id": "r03-c2", "mapId": "02EE", "mapVariant": 5, "label": "EE-5", "x": 504, "y": 200 },
-        { "id": "r03-c3", "mapId": "02E9", "mapVariant": 4, "label": "E9-4", "x": 504, "y": 276 },
-        { "id": "r03-c4", "mapId": "02ED", "mapVariant": 4, "label": "ED-4", "x": 428, "y": 124 },
-        { "id": "r03-c5", "mapId": "02E8", "mapVariant": 4, "label": "E8-4", "x": 428, "y": 48 },
-        { "id": "r03-c6", "mapId": "02EE", "mapVariant": 4, "label": "EE-4", "x": 352, "y": 200 },
-        { "id": "r03-c7", "mapId": "02E9", "mapVariant": 3, "label": "E9-3", "x": 352, "y": 276 },
-        { "id": "r03-c8", "mapId": "02ED", "mapVariant": 3, "label": "ED-3", "x": 276, "y": 124 },
-        { "id": "r03-c9", "mapId": "02EE", "mapVariant": 2, "label": "EE-2", "x": 276, "y": 48 },
-        { "id": "r03-c10", "mapId": "02E8", "mapVariant": 3, "label": "E8-3", "x": 352, "y": -28 },
-        { "id": "r03-c11", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 200, "y": -28 },
-        { "id": "r03-c12", "mapId": "02E8", "mapVariant": 2, "label": "E8-2", "x": 200, "y": -104 },
-        { "id": "r03-c13", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 124, "y": 48 },
-        { "id": "r03-c14", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 48, "y": -28 },
-        { "id": "r03-c15", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 48, "y": -104 },
-        { "id": "r03-c16", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 124, "y": 124 },
-        { "id": "r03-c17", "mapId": "02EC", "mapVariant": 2, "label": "EC-2", "x": 48, "y": 200 },
-        { "id": "r03-c18", "mapId": "02E9", "mapVariant": 1, "label": "E9-1", "x": 48, "y": 276 },
-        { "id": "r03-c19", "mapId": "02EE", "mapVariant": 3, "label": "EE-3", "x": 200, "y": 200 },
-        { "id": "r03-c20", "mapId": "02E9", "mapVariant": 2, "label": "E9-2", "x": 200, "y": 276 }
+        {
+          "id": "r03-c1",
+          "mapId": "02E8",
+          "mapVariant": 5,
+          "label": "E8-5",
+          "x": 580,
+          "y": 124
+        },
+        {
+          "id": "r03-c2",
+          "mapId": "02EE",
+          "mapVariant": 5,
+          "label": "EE-5",
+          "x": 504,
+          "y": 200
+        },
+        {
+          "id": "r03-c3",
+          "mapId": "02E9",
+          "mapVariant": 4,
+          "label": "E9-4",
+          "x": 504,
+          "y": 276
+        },
+        {
+          "id": "r03-c4",
+          "mapId": "02ED",
+          "mapVariant": 4,
+          "label": "ED-4",
+          "x": 428,
+          "y": 124
+        },
+        {
+          "id": "r03-c5",
+          "mapId": "02E8",
+          "mapVariant": 4,
+          "label": "E8-4",
+          "x": 428,
+          "y": 48
+        },
+        {
+          "id": "r03-c6",
+          "mapId": "02EE",
+          "mapVariant": 4,
+          "label": "EE-4",
+          "x": 352,
+          "y": 200
+        },
+        {
+          "id": "r03-c7",
+          "mapId": "02E9",
+          "mapVariant": 3,
+          "label": "E9-3",
+          "x": 352,
+          "y": 276
+        },
+        {
+          "id": "r03-c8",
+          "mapId": "02ED",
+          "mapVariant": 3,
+          "label": "ED-3",
+          "x": 276,
+          "y": 124
+        },
+        {
+          "id": "r03-c9",
+          "mapId": "02EE",
+          "mapVariant": 2,
+          "label": "EE-2",
+          "x": 276,
+          "y": 48
+        },
+        {
+          "id": "r03-c10",
+          "mapId": "02E8",
+          "mapVariant": 3,
+          "label": "E8-3",
+          "x": 352,
+          "y": -28
+        },
+        {
+          "id": "r03-c11",
+          "mapId": "02ED",
+          "mapVariant": 1,
+          "label": "ED-1",
+          "x": 200,
+          "y": -28
+        },
+        {
+          "id": "r03-c12",
+          "mapId": "02E8",
+          "mapVariant": 2,
+          "label": "E8-2",
+          "x": 200,
+          "y": -104
+        },
+        {
+          "id": "r03-c13",
+          "mapId": "02EE",
+          "mapVariant": 1,
+          "label": "EE-1",
+          "x": 124,
+          "y": 48
+        },
+        {
+          "id": "r03-c14",
+          "mapId": "02EC",
+          "mapVariant": 1,
+          "label": "EC-1",
+          "x": 48,
+          "y": -28
+        },
+        {
+          "id": "r03-c15",
+          "mapId": "02E8",
+          "mapVariant": 1,
+          "label": "E8-1",
+          "x": 48,
+          "y": -104
+        },
+        {
+          "id": "r03-c16",
+          "mapId": "02ED",
+          "mapVariant": 2,
+          "label": "ED-2",
+          "x": 124,
+          "y": 124
+        },
+        {
+          "id": "r03-c17",
+          "mapId": "02EC",
+          "mapVariant": 2,
+          "label": "EC-2",
+          "x": 48,
+          "y": 200
+        },
+        {
+          "id": "r03-c18",
+          "mapId": "02E9",
+          "mapVariant": 1,
+          "label": "E9-1",
+          "x": 48,
+          "y": 276
+        },
+        {
+          "id": "r03-c19",
+          "mapId": "02EE",
+          "mapVariant": 3,
+          "label": "EE-3",
+          "x": 200,
+          "y": 200
+        },
+        {
+          "id": "r03-c20",
+          "mapId": "02E9",
+          "mapVariant": 2,
+          "label": "E9-2",
+          "x": 200,
+          "y": 276
+        }
       ],
       "entries": [
         {
           "id": "r03-south-badland-amaterasu",
           "surfaceMapId": "02B1",
           "routeCellId": "r03-c1",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 76.5,
+            "y": 22
+          },
           "x": 580,
           "y": 48
         },
@@ -113,7 +396,10 @@
           "id": "r03-kicking-asuka",
           "surfaceMapId": "022A",
           "routeCellId": "r03-c3",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 40,
+            "y": 92
+          },
           "x": 504,
           "y": 352
         },
@@ -121,7 +407,10 @@
           "id": "r03-central-amaterasu",
           "surfaceMapId": "028C",
           "routeCellId": "r03-c5",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 16.5,
+            "y": 51
+          },
           "x": 428,
           "y": -28
         },
@@ -129,7 +418,10 @@
           "id": "r03-kicking-amaterasu",
           "surfaceMapId": "0299",
           "routeCellId": "r03-c7",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 40,
+            "y": 92
+          },
           "x": 352,
           "y": 352
         },
@@ -137,7 +429,10 @@
           "id": "r03-central-asuka",
           "surfaceMapId": "021D",
           "routeCellId": "r03-c10",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 16.5,
+            "y": 51
+          },
           "x": 352,
           "y": -104
         },
@@ -145,7 +440,10 @@
           "id": "r03-jungle-grave-amaterasu",
           "surfaceMapId": "02A7",
           "routeCellId": "r03-c12",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 90,
+            "y": 28
+          },
           "x": 200,
           "y": -180
         },
@@ -153,7 +451,10 @@
           "id": "r03-kulon-amaterasu",
           "surfaceMapId": "02CD",
           "routeCellId": "r03-c15",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 50,
+            "y": 50
+          },
           "x": 48,
           "y": -180
         },
@@ -161,7 +462,10 @@
           "id": "r03-south-badland-asuka",
           "surfaceMapId": "0247",
           "routeCellId": "r03-c18",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 76.5,
+            "y": 22
+          },
           "x": 48,
           "y": 352
         },
@@ -169,41 +473,131 @@
           "id": "r03-jungle-grave-asuka",
           "surfaceMapId": "023A",
           "routeCellId": "r03-c20",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 90,
+            "y": 28
+          },
           "x": 200,
           "y": 352
         }
       ],
       "edges": [
-        { "from": "r03-south-badland-amaterasu", "to": "r03-c1" },
-        { "from": "r03-c1", "to": "r03-c2" },
-        { "from": "r03-c2", "to": "r03-c3" },
-        { "from": "r03-kicking-asuka", "to": "r03-c3" },
-        { "from": "r03-c2", "to": "r03-c4" },
-        { "from": "r03-c4", "to": "r03-c5" },
-        { "from": "r03-central-amaterasu", "to": "r03-c5" },
-        { "from": "r03-c4", "to": "r03-c6" },
-        { "from": "r03-c6", "to": "r03-c7" },
-        { "from": "r03-kicking-amaterasu", "to": "r03-c7" },
-        { "from": "r03-c6", "to": "r03-c8" },
-        { "from": "r03-c8", "to": "r03-c9" },
-        { "from": "r03-c8", "to": "r03-c19" },
-        { "from": "r03-c9", "to": "r03-c10" },
-        { "from": "r03-central-asuka", "to": "r03-c10" },
-        { "from": "r03-c9", "to": "r03-c11" },
-        { "from": "r03-c11", "to": "r03-c12" },
-        { "from": "r03-jungle-grave-amaterasu", "to": "r03-c12" },
-        { "from": "r03-c11", "to": "r03-c13" },
-        { "from": "r03-c13", "to": "r03-c14" },
-        { "from": "r03-c14", "to": "r03-c15" },
-        { "from": "r03-kulon-amaterasu", "to": "r03-c15" },
-        { "from": "r03-c13", "to": "r03-c16" },
-        { "from": "r03-c16", "to": "r03-c17" },
-        { "from": "r03-c17", "to": "r03-c18" },
-        { "from": "r03-south-badland-asuka", "to": "r03-c18" },
-        { "from": "r03-c16", "to": "r03-c19" },
-        { "from": "r03-c19", "to": "r03-c20" },
-        { "from": "r03-jungle-grave-asuka", "to": "r03-c20" }
+        {
+          "from": "r03-south-badland-amaterasu",
+          "to": "r03-c1"
+        },
+        {
+          "from": "r03-c1",
+          "to": "r03-c2"
+        },
+        {
+          "from": "r03-c2",
+          "to": "r03-c3"
+        },
+        {
+          "from": "r03-kicking-asuka",
+          "to": "r03-c3"
+        },
+        {
+          "from": "r03-c2",
+          "to": "r03-c4"
+        },
+        {
+          "from": "r03-c4",
+          "to": "r03-c5"
+        },
+        {
+          "from": "r03-central-amaterasu",
+          "to": "r03-c5"
+        },
+        {
+          "from": "r03-c4",
+          "to": "r03-c6"
+        },
+        {
+          "from": "r03-c6",
+          "to": "r03-c7"
+        },
+        {
+          "from": "r03-kicking-amaterasu",
+          "to": "r03-c7"
+        },
+        {
+          "from": "r03-c6",
+          "to": "r03-c8"
+        },
+        {
+          "from": "r03-c8",
+          "to": "r03-c9"
+        },
+        {
+          "from": "r03-c8",
+          "to": "r03-c19"
+        },
+        {
+          "from": "r03-c9",
+          "to": "r03-c10"
+        },
+        {
+          "from": "r03-central-asuka",
+          "to": "r03-c10"
+        },
+        {
+          "from": "r03-c9",
+          "to": "r03-c11"
+        },
+        {
+          "from": "r03-c11",
+          "to": "r03-c12"
+        },
+        {
+          "from": "r03-jungle-grave-amaterasu",
+          "to": "r03-c12"
+        },
+        {
+          "from": "r03-c11",
+          "to": "r03-c13"
+        },
+        {
+          "from": "r03-c13",
+          "to": "r03-c14"
+        },
+        {
+          "from": "r03-c14",
+          "to": "r03-c15"
+        },
+        {
+          "from": "r03-kulon-amaterasu",
+          "to": "r03-c15"
+        },
+        {
+          "from": "r03-c13",
+          "to": "r03-c16"
+        },
+        {
+          "from": "r03-c16",
+          "to": "r03-c17"
+        },
+        {
+          "from": "r03-c17",
+          "to": "r03-c18"
+        },
+        {
+          "from": "r03-south-badland-asuka",
+          "to": "r03-c18"
+        },
+        {
+          "from": "r03-c16",
+          "to": "r03-c19"
+        },
+        {
+          "from": "r03-c19",
+          "to": "r03-c20"
+        },
+        {
+          "from": "r03-jungle-grave-asuka",
+          "to": "r03-c20"
+        }
       ]
     },
     {
@@ -211,26 +605,104 @@
       "routeValue": 4,
       "labelKey": "circuitBoard.route.04",
       "enemies": {
-        "walking": ["108", "207", "211", "219"]
+        "walking": [
+          "108",
+          "207",
+          "211",
+          "219"
+        ]
       },
       "cells": [
-        { "id": "r04-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 200, "y": 114 },
-        { "id": "r04-c2", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 276, "y": 190 },
-        { "id": "r04-c3", "mapId": "02EA", "mapVariant": 1, "label": "EA-1", "x": 352, "y": 114 },
-        { "id": "r04-c4", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 276, "y": 266 },
-        { "id": "r04-c5", "mapId": "02E9", "mapVariant": 1, "label": "E9-1", "x": 352, "y": 342 },
-        { "id": "r04-c6", "mapId": "02EE", "mapVariant": 2, "label": "EE-2", "x": 200, "y": 342 },
-        { "id": "r04-c7", "mapId": "02E8", "mapVariant": 2, "label": "E8-2", "x": 124, "y": 266 },
-        { "id": "r04-c8", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 200, "y": 418 },
-        { "id": "r04-c9", "mapId": "02EB", "mapVariant": 1, "label": "EB-1", "x": 124, "y": 494 },
-        { "id": "r04-c10", "mapId": "02E9", "mapVariant": 2, "label": "E9-2", "x": 276, "y": 494 }
+        {
+          "id": "r04-c1",
+          "mapId": "02E8",
+          "mapVariant": 1,
+          "label": "E8-1",
+          "x": 200,
+          "y": 114
+        },
+        {
+          "id": "r04-c2",
+          "mapId": "02EE",
+          "mapVariant": 1,
+          "label": "EE-1",
+          "x": 276,
+          "y": 190
+        },
+        {
+          "id": "r04-c3",
+          "mapId": "02EA",
+          "mapVariant": 1,
+          "label": "EA-1",
+          "x": 352,
+          "y": 114
+        },
+        {
+          "id": "r04-c4",
+          "mapId": "02ED",
+          "mapVariant": 1,
+          "label": "ED-1",
+          "x": 276,
+          "y": 266
+        },
+        {
+          "id": "r04-c5",
+          "mapId": "02E9",
+          "mapVariant": 1,
+          "label": "E9-1",
+          "x": 352,
+          "y": 342
+        },
+        {
+          "id": "r04-c6",
+          "mapId": "02EE",
+          "mapVariant": 2,
+          "label": "EE-2",
+          "x": 200,
+          "y": 342
+        },
+        {
+          "id": "r04-c7",
+          "mapId": "02E8",
+          "mapVariant": 2,
+          "label": "E8-2",
+          "x": 124,
+          "y": 266
+        },
+        {
+          "id": "r04-c8",
+          "mapId": "02ED",
+          "mapVariant": 2,
+          "label": "ED-2",
+          "x": 200,
+          "y": 418
+        },
+        {
+          "id": "r04-c9",
+          "mapId": "02EB",
+          "mapVariant": 1,
+          "label": "EB-1",
+          "x": 124,
+          "y": 494
+        },
+        {
+          "id": "r04-c10",
+          "mapId": "02E9",
+          "mapVariant": 2,
+          "label": "E9-2",
+          "x": 276,
+          "y": 494
+        }
       ],
       "entries": [
         {
           "id": "r04-ether-asuka",
           "surfaceMapId": "023C",
           "routeCellId": "r04-c1",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 15,
+            "y": 19
+          },
           "x": 200,
           "y": 38
         },
@@ -238,7 +710,10 @@
           "id": "r04-north-badland-w-asuka",
           "surfaceMapId": "024A",
           "routeCellId": "r04-c5",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 92,
+            "y": 34
+          },
           "x": 352,
           "y": 418
         },
@@ -246,7 +721,10 @@
           "id": "r04-ether-amaterasu",
           "surfaceMapId": "02A9",
           "routeCellId": "r04-c7",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 15,
+            "y": 19
+          },
           "x": 124,
           "y": 190
         },
@@ -254,25 +732,67 @@
           "id": "r04-north-badland-w-amaterasu",
           "surfaceMapId": "02B4",
           "routeCellId": "r04-c10",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 92,
+            "y": 34
+          },
           "x": 276,
           "y": 570
         }
       ],
       "edges": [
-        { "from": "r04-ether-asuka", "to": "r04-c1" },
-        { "from": "r04-c1", "to": "r04-c2" },
-        { "from": "r04-c2", "to": "r04-c3" },
-        { "from": "r04-c2", "to": "r04-c4" },
-        { "from": "r04-c4", "to": "r04-c5" },
-        { "from": "r04-north-badland-w-asuka", "to": "r04-c5" },
-        { "from": "r04-c4", "to": "r04-c6" },
-        { "from": "r04-c6", "to": "r04-c7" },
-        { "from": "r04-ether-amaterasu", "to": "r04-c7" },
-        { "from": "r04-c6", "to": "r04-c8" },
-        { "from": "r04-c8", "to": "r04-c9" },
-        { "from": "r04-c8", "to": "r04-c10" },
-        { "from": "r04-north-badland-w-amaterasu", "to": "r04-c10" }
+        {
+          "from": "r04-ether-asuka",
+          "to": "r04-c1"
+        },
+        {
+          "from": "r04-c1",
+          "to": "r04-c2"
+        },
+        {
+          "from": "r04-c2",
+          "to": "r04-c3"
+        },
+        {
+          "from": "r04-c2",
+          "to": "r04-c4"
+        },
+        {
+          "from": "r04-c4",
+          "to": "r04-c5"
+        },
+        {
+          "from": "r04-north-badland-w-asuka",
+          "to": "r04-c5"
+        },
+        {
+          "from": "r04-c4",
+          "to": "r04-c6"
+        },
+        {
+          "from": "r04-c6",
+          "to": "r04-c7"
+        },
+        {
+          "from": "r04-ether-amaterasu",
+          "to": "r04-c7"
+        },
+        {
+          "from": "r04-c6",
+          "to": "r04-c8"
+        },
+        {
+          "from": "r04-c8",
+          "to": "r04-c9"
+        },
+        {
+          "from": "r04-c8",
+          "to": "r04-c10"
+        },
+        {
+          "from": "r04-north-badland-w-amaterasu",
+          "to": "r04-c10"
+        }
       ]
     },
     {
@@ -280,33 +800,161 @@
       "routeValue": 5,
       "labelKey": "circuitBoard.route.05",
       "enemies": {
-        "walking": ["108", "147", "207", "211", "219"]
+        "walking": [
+          "108",
+          "147",
+          "207",
+          "211",
+          "219"
+        ]
       },
       "cells": [
-        { "id": "r05-c1", "mapId": "02E9", "mapVariant": 1, "label": "E9-1", "x": 124, "y": 352 },
-        { "id": "r05-c2", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 200, "y": 276 },
-        { "id": "r05-c3", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 200, "y": 200 },
-        { "id": "r05-c4", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 124, "y": 124 },
-        { "id": "r05-c5", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 276, "y": 124 },
-        { "id": "r05-c6", "mapId": "02EA", "mapVariant": 1, "label": "EA-1", "x": 276, "y": 48 },
-        { "id": "r05-c7", "mapId": "02EE", "mapVariant": 2, "label": "EE-2", "x": 352, "y": 200 },
-        { "id": "r05-c8", "mapId": "02E8", "mapVariant": 2, "label": "E8-2", "x": 428, "y": 124 },
-        { "id": "r05-c9", "mapId": "02ED", "mapVariant": 3, "label": "ED-3", "x": 352, "y": 276 },
-        { "id": "r05-c10", "mapId": "02EE", "mapVariant": 3, "label": "EE-3", "x": 276, "y": 352 },
-        { "id": "r05-c11", "mapId": "02E9", "mapVariant": 2, "label": "E9-2", "x": 276, "y": 428 },
-        { "id": "r05-c12", "mapId": "02EE", "mapVariant": 4, "label": "EE-4", "x": 428, "y": 352 },
-        { "id": "r05-c13", "mapId": "02E9", "mapVariant": 3, "label": "E9-3", "x": 428, "y": 428 },
-        { "id": "r05-c14", "mapId": "02ED", "mapVariant": 4, "label": "ED-4", "x": 504, "y": 276 },
-        { "id": "r05-c15", "mapId": "02E8", "mapVariant": 3, "label": "E8-3", "x": 504, "y": 200 },
-        { "id": "r05-c16", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 580, "y": 352 },
-        { "id": "r05-c17", "mapId": "02E9", "mapVariant": 4, "label": "E9-4", "x": 580, "y": 428 }
+        {
+          "id": "r05-c1",
+          "mapId": "02E9",
+          "mapVariant": 1,
+          "label": "E9-1",
+          "x": 124,
+          "y": 352
+        },
+        {
+          "id": "r05-c2",
+          "mapId": "02ED",
+          "mapVariant": 2,
+          "label": "ED-2",
+          "x": 200,
+          "y": 276
+        },
+        {
+          "id": "r05-c3",
+          "mapId": "02EE",
+          "mapVariant": 1,
+          "label": "EE-1",
+          "x": 200,
+          "y": 200
+        },
+        {
+          "id": "r05-c4",
+          "mapId": "02E8",
+          "mapVariant": 1,
+          "label": "E8-1",
+          "x": 124,
+          "y": 124
+        },
+        {
+          "id": "r05-c5",
+          "mapId": "02ED",
+          "mapVariant": 1,
+          "label": "ED-1",
+          "x": 276,
+          "y": 124
+        },
+        {
+          "id": "r05-c6",
+          "mapId": "02EA",
+          "mapVariant": 1,
+          "label": "EA-1",
+          "x": 276,
+          "y": 48
+        },
+        {
+          "id": "r05-c7",
+          "mapId": "02EE",
+          "mapVariant": 2,
+          "label": "EE-2",
+          "x": 352,
+          "y": 200
+        },
+        {
+          "id": "r05-c8",
+          "mapId": "02E8",
+          "mapVariant": 2,
+          "label": "E8-2",
+          "x": 428,
+          "y": 124
+        },
+        {
+          "id": "r05-c9",
+          "mapId": "02ED",
+          "mapVariant": 3,
+          "label": "ED-3",
+          "x": 352,
+          "y": 276
+        },
+        {
+          "id": "r05-c10",
+          "mapId": "02EE",
+          "mapVariant": 3,
+          "label": "EE-3",
+          "x": 276,
+          "y": 352
+        },
+        {
+          "id": "r05-c11",
+          "mapId": "02E9",
+          "mapVariant": 2,
+          "label": "E9-2",
+          "x": 276,
+          "y": 428
+        },
+        {
+          "id": "r05-c12",
+          "mapId": "02EE",
+          "mapVariant": 4,
+          "label": "EE-4",
+          "x": 428,
+          "y": 352
+        },
+        {
+          "id": "r05-c13",
+          "mapId": "02E9",
+          "mapVariant": 3,
+          "label": "E9-3",
+          "x": 428,
+          "y": 428
+        },
+        {
+          "id": "r05-c14",
+          "mapId": "02ED",
+          "mapVariant": 4,
+          "label": "ED-4",
+          "x": 504,
+          "y": 276
+        },
+        {
+          "id": "r05-c15",
+          "mapId": "02E8",
+          "mapVariant": 3,
+          "label": "E8-3",
+          "x": 504,
+          "y": 200
+        },
+        {
+          "id": "r05-c16",
+          "mapId": "02EC",
+          "mapVariant": 1,
+          "label": "EC-1",
+          "x": 580,
+          "y": 352
+        },
+        {
+          "id": "r05-c17",
+          "mapId": "02E9",
+          "mapVariant": 4,
+          "label": "E9-4",
+          "x": 580,
+          "y": 428
+        }
       ],
       "entries": [
         {
           "id": "r05-kulon-asuka",
           "surfaceMapId": "0265",
           "routeCellId": "r05-c1",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 50,
+            "y": 50
+          },
           "x": 124,
           "y": 428
         },
@@ -314,7 +962,10 @@
           "id": "r05-kulon-amaterasu",
           "surfaceMapId": "02CD",
           "routeCellId": "r05-c4",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 50,
+            "y": 50
+          },
           "x": 124,
           "y": 48
         },
@@ -322,7 +973,10 @@
           "id": "r05-boot-amaterasu",
           "surfaceMapId": "02C9",
           "routeCellId": "r05-c8",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 85,
+            "y": 35
+          },
           "x": 428,
           "y": 48
         },
@@ -330,7 +984,10 @@
           "id": "r05-boot-asuka",
           "surfaceMapId": "0261",
           "routeCellId": "r05-c11",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 85,
+            "y": 35
+          },
           "x": 276,
           "y": 504
         },
@@ -338,7 +995,10 @@
           "id": "r05-freeze-asuka",
           "surfaceMapId": "0264",
           "routeCellId": "r05-c13",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 14,
+            "y": 46
+          },
           "x": 428,
           "y": 504
         },
@@ -346,7 +1006,10 @@
           "id": "r05-freeze-amaterasu",
           "surfaceMapId": "02CC",
           "routeCellId": "r05-c15",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 14,
+            "y": 46
+          },
           "x": 504,
           "y": 124
         },
@@ -354,36 +1017,111 @@
           "id": "r05-wind-asuka",
           "surfaceMapId": "0229",
           "routeCellId": "r05-c17",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 77,
+            "y": 49
+          },
           "x": 580,
           "y": 504
         }
       ],
       "edges": [
-        { "from": "r05-kulon-asuka", "to": "r05-c1" },
-        { "from": "r05-c1", "to": "r05-c2" },
-        { "from": "r05-c2", "to": "r05-c3" },
-        { "from": "r05-c3", "to": "r05-c4" },
-        { "from": "r05-kulon-amaterasu", "to": "r05-c4" },
-        { "from": "r05-c3", "to": "r05-c5" },
-        { "from": "r05-c5", "to": "r05-c6" },
-        { "from": "r05-c5", "to": "r05-c7" },
-        { "from": "r05-c7", "to": "r05-c8" },
-        { "from": "r05-boot-amaterasu", "to": "r05-c8" },
-        { "from": "r05-c7", "to": "r05-c9" },
-        { "from": "r05-c2", "to": "r05-c10" },
-        { "from": "r05-c9", "to": "r05-c10" },
-        { "from": "r05-c10", "to": "r05-c11" },
-        { "from": "r05-boot-asuka", "to": "r05-c11" },
-        { "from": "r05-c9", "to": "r05-c12" },
-        { "from": "r05-c12", "to": "r05-c13" },
-        { "from": "r05-freeze-asuka", "to": "r05-c13" },
-        { "from": "r05-c12", "to": "r05-c14" },
-        { "from": "r05-c14", "to": "r05-c15" },
-        { "from": "r05-freeze-amaterasu", "to": "r05-c15" },
-        { "from": "r05-c14", "to": "r05-c16" },
-        { "from": "r05-c16", "to": "r05-c17" },
-        { "from": "r05-wind-asuka", "to": "r05-c17" }
+        {
+          "from": "r05-kulon-asuka",
+          "to": "r05-c1"
+        },
+        {
+          "from": "r05-c1",
+          "to": "r05-c2"
+        },
+        {
+          "from": "r05-c2",
+          "to": "r05-c3"
+        },
+        {
+          "from": "r05-c3",
+          "to": "r05-c4"
+        },
+        {
+          "from": "r05-kulon-amaterasu",
+          "to": "r05-c4"
+        },
+        {
+          "from": "r05-c3",
+          "to": "r05-c5"
+        },
+        {
+          "from": "r05-c5",
+          "to": "r05-c6"
+        },
+        {
+          "from": "r05-c5",
+          "to": "r05-c7"
+        },
+        {
+          "from": "r05-c7",
+          "to": "r05-c8"
+        },
+        {
+          "from": "r05-boot-amaterasu",
+          "to": "r05-c8"
+        },
+        {
+          "from": "r05-c7",
+          "to": "r05-c9"
+        },
+        {
+          "from": "r05-c2",
+          "to": "r05-c10"
+        },
+        {
+          "from": "r05-c9",
+          "to": "r05-c10"
+        },
+        {
+          "from": "r05-c10",
+          "to": "r05-c11"
+        },
+        {
+          "from": "r05-boot-asuka",
+          "to": "r05-c11"
+        },
+        {
+          "from": "r05-c9",
+          "to": "r05-c12"
+        },
+        {
+          "from": "r05-c12",
+          "to": "r05-c13"
+        },
+        {
+          "from": "r05-freeze-asuka",
+          "to": "r05-c13"
+        },
+        {
+          "from": "r05-c12",
+          "to": "r05-c14"
+        },
+        {
+          "from": "r05-c14",
+          "to": "r05-c15"
+        },
+        {
+          "from": "r05-freeze-amaterasu",
+          "to": "r05-c15"
+        },
+        {
+          "from": "r05-c14",
+          "to": "r05-c16"
+        },
+        {
+          "from": "r05-c16",
+          "to": "r05-c17"
+        },
+        {
+          "from": "r05-wind-asuka",
+          "to": "r05-c17"
+        }
       ]
     },
     {
@@ -391,28 +1129,121 @@
       "routeValue": 6,
       "labelKey": "circuitBoard.route.06",
       "enemies": {
-        "walking": ["108", "147", "207", "211", "219"]
+        "walking": [
+          "108",
+          "147",
+          "207",
+          "211",
+          "219"
+        ]
       },
       "cells": [
-        { "id": "r06-c1", "mapId": "02E9", "mapVariant": 1, "label": "E9-1", "x": 124, "y": 266 },
-        { "id": "r06-c2", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 124, "y": 190 },
-        { "id": "r06-c3", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 48, "y": 114 },
-        { "id": "r06-c4", "mapId": "02EA", "mapVariant": 1, "label": "EA-1", "x": 48, "y": 38 },
-        { "id": "r06-c5", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 200, "y": 114 },
-        { "id": "r06-c6", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 200, "y": 38 },
-        { "id": "r06-c7", "mapId": "02EE", "mapVariant": 2, "label": "EE-2", "x": 276, "y": 190 },
-        { "id": "r06-c8", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 352, "y": 114 },
-        { "id": "r06-c9", "mapId": "02EA", "mapVariant": 2, "label": "EA-2", "x": 352, "y": 38 },
-        { "id": "r06-c10", "mapId": "02EC", "mapVariant": 2, "label": "EC-2", "x": 428, "y": 190 },
-        { "id": "r06-c11", "mapId": "02EE", "mapVariant": 3, "label": "EE-3", "x": 352, "y": 266 },
-        { "id": "r06-c12", "mapId": "02E9", "mapVariant": 2, "label": "E9-2", "x": 352, "y": 342 }
+        {
+          "id": "r06-c1",
+          "mapId": "02E9",
+          "mapVariant": 1,
+          "label": "E9-1",
+          "x": 124,
+          "y": 266
+        },
+        {
+          "id": "r06-c2",
+          "mapId": "02EE",
+          "mapVariant": 1,
+          "label": "EE-1",
+          "x": 124,
+          "y": 190
+        },
+        {
+          "id": "r06-c3",
+          "mapId": "02EC",
+          "mapVariant": 1,
+          "label": "EC-1",
+          "x": 48,
+          "y": 114
+        },
+        {
+          "id": "r06-c4",
+          "mapId": "02EA",
+          "mapVariant": 1,
+          "label": "EA-1",
+          "x": 48,
+          "y": 38
+        },
+        {
+          "id": "r06-c5",
+          "mapId": "02ED",
+          "mapVariant": 1,
+          "label": "ED-1",
+          "x": 200,
+          "y": 114
+        },
+        {
+          "id": "r06-c6",
+          "mapId": "02E8",
+          "mapVariant": 1,
+          "label": "E8-1",
+          "x": 200,
+          "y": 38
+        },
+        {
+          "id": "r06-c7",
+          "mapId": "02EE",
+          "mapVariant": 2,
+          "label": "EE-2",
+          "x": 276,
+          "y": 190
+        },
+        {
+          "id": "r06-c8",
+          "mapId": "02ED",
+          "mapVariant": 2,
+          "label": "ED-2",
+          "x": 352,
+          "y": 114
+        },
+        {
+          "id": "r06-c9",
+          "mapId": "02EA",
+          "mapVariant": 2,
+          "label": "EA-2",
+          "x": 352,
+          "y": 38
+        },
+        {
+          "id": "r06-c10",
+          "mapId": "02EC",
+          "mapVariant": 2,
+          "label": "EC-2",
+          "x": 428,
+          "y": 190
+        },
+        {
+          "id": "r06-c11",
+          "mapId": "02EE",
+          "mapVariant": 3,
+          "label": "EE-3",
+          "x": 352,
+          "y": 266
+        },
+        {
+          "id": "r06-c12",
+          "mapId": "02E9",
+          "mapVariant": 2,
+          "label": "E9-2",
+          "x": 352,
+          "y": 342
+        }
       ],
       "entries": [
         {
           "id": "r06-south-badland-amaterasu",
           "surfaceMapId": "02B1",
           "routeCellId": "r06-c1",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 31.5,
+            "y": 39
+          },
           "x": 124,
           "y": 342
         },
@@ -420,7 +1251,10 @@
           "id": "r06-south-badland-asuka",
           "surfaceMapId": "0247",
           "routeCellId": "r06-c6",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 31.5,
+            "y": 39
+          },
           "x": 200,
           "y": -38
         },
@@ -428,27 +1262,75 @@
           "id": "r06-kulon-asuka",
           "surfaceMapId": "0265",
           "routeCellId": "r06-c12",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 50,
+            "y": 50
+          },
           "x": 352,
           "y": 418
         }
       ],
       "edges": [
-        { "from": "r06-south-badland-amaterasu", "to": "r06-c1" },
-        { "from": "r06-c1", "to": "r06-c2" },
-        { "from": "r06-c2", "to": "r06-c3" },
-        { "from": "r06-c3", "to": "r06-c4" },
-        { "from": "r06-c2", "to": "r06-c5" },
-        { "from": "r06-c5", "to": "r06-c6" },
-        { "from": "r06-south-badland-asuka", "to": "r06-c6" },
-        { "from": "r06-c5", "to": "r06-c7" },
-        { "from": "r06-c7", "to": "r06-c8" },
-        { "from": "r06-c8", "to": "r06-c9" },
-        { "from": "r06-c8", "to": "r06-c10" },
-        { "from": "r06-c7", "to": "r06-c11" },
-        { "from": "r06-c10", "to": "r06-c11" },
-        { "from": "r06-c11", "to": "r06-c12" },
-        { "from": "r06-kulon-asuka", "to": "r06-c12" }
+        {
+          "from": "r06-south-badland-amaterasu",
+          "to": "r06-c1"
+        },
+        {
+          "from": "r06-c1",
+          "to": "r06-c2"
+        },
+        {
+          "from": "r06-c2",
+          "to": "r06-c3"
+        },
+        {
+          "from": "r06-c3",
+          "to": "r06-c4"
+        },
+        {
+          "from": "r06-c2",
+          "to": "r06-c5"
+        },
+        {
+          "from": "r06-c5",
+          "to": "r06-c6"
+        },
+        {
+          "from": "r06-south-badland-asuka",
+          "to": "r06-c6"
+        },
+        {
+          "from": "r06-c5",
+          "to": "r06-c7"
+        },
+        {
+          "from": "r06-c7",
+          "to": "r06-c8"
+        },
+        {
+          "from": "r06-c8",
+          "to": "r06-c9"
+        },
+        {
+          "from": "r06-c8",
+          "to": "r06-c10"
+        },
+        {
+          "from": "r06-c7",
+          "to": "r06-c11"
+        },
+        {
+          "from": "r06-c10",
+          "to": "r06-c11"
+        },
+        {
+          "from": "r06-c11",
+          "to": "r06-c12"
+        },
+        {
+          "from": "r06-kulon-asuka",
+          "to": "r06-c12"
+        }
       ]
     },
     {
@@ -456,25 +1338,94 @@
       "routeValue": 7,
       "labelKey": "circuitBoard.route.07",
       "enemies": {
-        "walking": ["147", "219"]
+        "walking": [
+          "147",
+          "219"
+        ]
       },
       "cells": [
-        { "id": "r07-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 200, "y": 114 },
-        { "id": "r07-c2", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 200, "y": 190 },
-        { "id": "r07-c3", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 276, "y": 266 },
-        { "id": "r07-c4", "mapId": "02EC", "mapVariant": 2, "label": "EC-2", "x": 352, "y": 190 },
-        { "id": "r07-c5", "mapId": "02E8", "mapVariant": 2, "label": "E8-2", "x": 352, "y": 114 },
-        { "id": "r07-c6", "mapId": "02EC", "mapVariant": 3, "label": "EC-3", "x": 276, "y": 342 },
-        { "id": "r07-c7", "mapId": "02EE", "mapVariant": 2, "label": "EE-2", "x": 352, "y": 418 },
-        { "id": "r07-c8", "mapId": "02EB", "mapVariant": 1, "label": "EB-1", "x": 352, "y": 494 },
-        { "id": "r07-c9", "mapId": "02E8", "mapVariant": 3, "label": "E8-3", "x": 428, "y": 342 }
+        {
+          "id": "r07-c1",
+          "mapId": "02E8",
+          "mapVariant": 1,
+          "label": "E8-1",
+          "x": 200,
+          "y": 114
+        },
+        {
+          "id": "r07-c2",
+          "mapId": "02EC",
+          "mapVariant": 1,
+          "label": "EC-1",
+          "x": 200,
+          "y": 190
+        },
+        {
+          "id": "r07-c3",
+          "mapId": "02EE",
+          "mapVariant": 1,
+          "label": "EE-1",
+          "x": 276,
+          "y": 266
+        },
+        {
+          "id": "r07-c4",
+          "mapId": "02EC",
+          "mapVariant": 2,
+          "label": "EC-2",
+          "x": 352,
+          "y": 190
+        },
+        {
+          "id": "r07-c5",
+          "mapId": "02E8",
+          "mapVariant": 2,
+          "label": "E8-2",
+          "x": 352,
+          "y": 114
+        },
+        {
+          "id": "r07-c6",
+          "mapId": "02EC",
+          "mapVariant": 3,
+          "label": "EC-3",
+          "x": 276,
+          "y": 342
+        },
+        {
+          "id": "r07-c7",
+          "mapId": "02EE",
+          "mapVariant": 2,
+          "label": "EE-2",
+          "x": 352,
+          "y": 418
+        },
+        {
+          "id": "r07-c8",
+          "mapId": "02EB",
+          "mapVariant": 1,
+          "label": "EB-1",
+          "x": 352,
+          "y": 494
+        },
+        {
+          "id": "r07-c9",
+          "mapId": "02E8",
+          "mapVariant": 3,
+          "label": "E8-3",
+          "x": 428,
+          "y": 342
+        }
       ],
       "entries": [
         {
           "id": "r07-snow-amaterasu",
           "surfaceMapId": "02CA",
           "routeCellId": "r07-c1",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 83,
+            "y": 83
+          },
           "x": 200,
           "y": 38
         },
@@ -482,7 +1433,10 @@
           "id": "r07-snow-asuka",
           "surfaceMapId": "0262",
           "routeCellId": "r07-c5",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 83,
+            "y": 83
+          },
           "x": 352,
           "y": 38
         },
@@ -490,23 +1444,59 @@
           "id": "r07-wind-amaterasu",
           "surfaceMapId": "0298",
           "routeCellId": "r07-c9",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 77,
+            "y": 49
+          },
           "x": 428,
           "y": 266
         }
       ],
       "edges": [
-        { "from": "r07-snow-amaterasu", "to": "r07-c1" },
-        { "from": "r07-c1", "to": "r07-c2" },
-        { "from": "r07-c2", "to": "r07-c3" },
-        { "from": "r07-c3", "to": "r07-c4" },
-        { "from": "r07-c4", "to": "r07-c5" },
-        { "from": "r07-snow-asuka", "to": "r07-c5" },
-        { "from": "r07-c3", "to": "r07-c6" },
-        { "from": "r07-c6", "to": "r07-c7" },
-        { "from": "r07-c7", "to": "r07-c8" },
-        { "from": "r07-c7", "to": "r07-c9" },
-        { "from": "r07-wind-amaterasu", "to": "r07-c9" }
+        {
+          "from": "r07-snow-amaterasu",
+          "to": "r07-c1"
+        },
+        {
+          "from": "r07-c1",
+          "to": "r07-c2"
+        },
+        {
+          "from": "r07-c2",
+          "to": "r07-c3"
+        },
+        {
+          "from": "r07-c3",
+          "to": "r07-c4"
+        },
+        {
+          "from": "r07-c4",
+          "to": "r07-c5"
+        },
+        {
+          "from": "r07-snow-asuka",
+          "to": "r07-c5"
+        },
+        {
+          "from": "r07-c3",
+          "to": "r07-c6"
+        },
+        {
+          "from": "r07-c6",
+          "to": "r07-c7"
+        },
+        {
+          "from": "r07-c7",
+          "to": "r07-c8"
+        },
+        {
+          "from": "r07-c7",
+          "to": "r07-c9"
+        },
+        {
+          "from": "r07-wind-amaterasu",
+          "to": "r07-c9"
+        }
       ]
     },
     {
@@ -514,25 +1504,51 @@
       "routeValue": 15,
       "labelKey": "circuitBoard.route.0F",
       "enemies": {
-        "walking": ["207", "211"]
+        "walking": [
+          "207",
+          "211"
+        ]
       },
       "cells": [
-        { "id": "r0F-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 114, "y": 114 },
-        { "id": "r0F-c2", "mapId": "02EB", "mapVariant": 1, "label": "EB-1", "x": 114, "y": 190 }
+        {
+          "id": "r0F-c1",
+          "mapId": "02E8",
+          "mapVariant": 1,
+          "label": "E8-1",
+          "x": 114,
+          "y": 114
+        },
+        {
+          "id": "r0F-c2",
+          "mapId": "02EB",
+          "mapVariant": 1,
+          "label": "EB-1",
+          "x": 114,
+          "y": 190
+        }
       ],
       "entries": [
         {
           "id": "r0F-plug",
           "surfaceMapId": "0220",
           "routeCellId": "r0F-c1",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 71.5,
+            "y": 61
+          },
           "x": 114,
           "y": 38
         }
       ],
       "edges": [
-        { "from": "r0F-plug", "to": "r0F-c1" },
-        { "from": "r0F-c1", "to": "r0F-c2" }
+        {
+          "from": "r0F-plug",
+          "to": "r0F-c1"
+        },
+        {
+          "from": "r0F-c1",
+          "to": "r0F-c2"
+        }
       ]
     },
     {
@@ -540,24 +1556,87 @@
       "routeValue": 10,
       "labelKey": "circuitBoard.route.0A",
       "enemies": {
-        "walking": ["147", "207", "211"]
+        "walking": [
+          "147",
+          "207",
+          "211"
+        ]
       },
       "cells": [
-        { "id": "r0A-c1", "mapId": "02E9", "mapVariant": 2, "label": "E9-2", "x": 248, "y": 266 },
-        { "id": "r0A-c2", "mapId": "02EC", "mapVariant": 2, "label": "EC-2", "x": 248, "y": 190 },
-        { "id": "r0A-c3", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 172, "y": 114 },
-        { "id": "r0A-c4", "mapId": "02E8", "mapVariant": 2, "label": "E8-2", "x": 172, "y": 38 },
-        { "id": "r0A-c5", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 96, "y": 190 },
-        { "id": "r0A-c6", "mapId": "02E9", "mapVariant": 1, "label": "E9-1", "x": 96, "y": 266 },
-        { "id": "r0A-c7", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 20, "y": 114 },
-        { "id": "r0A-c8", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 20, "y": 38 }
+        {
+          "id": "r0A-c1",
+          "mapId": "02E9",
+          "mapVariant": 2,
+          "label": "E9-2",
+          "x": 248,
+          "y": 266
+        },
+        {
+          "id": "r0A-c2",
+          "mapId": "02EC",
+          "mapVariant": 2,
+          "label": "EC-2",
+          "x": 248,
+          "y": 190
+        },
+        {
+          "id": "r0A-c3",
+          "mapId": "02ED",
+          "mapVariant": 1,
+          "label": "ED-1",
+          "x": 172,
+          "y": 114
+        },
+        {
+          "id": "r0A-c4",
+          "mapId": "02E8",
+          "mapVariant": 2,
+          "label": "E8-2",
+          "x": 172,
+          "y": 38
+        },
+        {
+          "id": "r0A-c5",
+          "mapId": "02EE",
+          "mapVariant": 1,
+          "label": "EE-1",
+          "x": 96,
+          "y": 190
+        },
+        {
+          "id": "r0A-c6",
+          "mapId": "02E9",
+          "mapVariant": 1,
+          "label": "E9-1",
+          "x": 96,
+          "y": 266
+        },
+        {
+          "id": "r0A-c7",
+          "mapId": "02EC",
+          "mapVariant": 1,
+          "label": "EC-1",
+          "x": 20,
+          "y": 114
+        },
+        {
+          "id": "r0A-c8",
+          "mapId": "02E8",
+          "mapVariant": 1,
+          "label": "E8-1",
+          "x": 20,
+          "y": 38
+        }
       ],
       "entries": [
         {
           "id": "r0A-badland-ne",
           "surfaceMapId": "024B",
           "routeCellId": "r0A-c1",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 82.5,
+            "y": 24
+          },
           "x": 248,
           "y": 342
         },
@@ -565,7 +1644,10 @@
           "id": "r0A-freeze",
           "surfaceMapId": "0264",
           "routeCellId": "r0A-c4",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 18.5,
+            "y": 58.5
+          },
           "x": 172,
           "y": -38
         },
@@ -573,7 +1655,10 @@
           "id": "r0A-south-badland",
           "surfaceMapId": "0247",
           "routeCellId": "r0A-c6",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 34,
+            "y": 65
+          },
           "x": 96,
           "y": 342
         },
@@ -581,23 +1666,59 @@
           "id": "r0A-kulon",
           "surfaceMapId": "0265",
           "routeCellId": "r0A-c8",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 50,
+            "y": 50
+          },
           "x": 20,
           "y": -38
         }
       ],
       "edges": [
-        { "from": "r0A-badland-ne", "to": "r0A-c1" },
-        { "from": "r0A-c1", "to": "r0A-c2" },
-        { "from": "r0A-c2", "to": "r0A-c3" },
-        { "from": "r0A-c3", "to": "r0A-c4" },
-        { "from": "r0A-freeze", "to": "r0A-c4" },
-        { "from": "r0A-c3", "to": "r0A-c5" },
-        { "from": "r0A-c5", "to": "r0A-c6" },
-        { "from": "r0A-south-badland", "to": "r0A-c6" },
-        { "from": "r0A-c5", "to": "r0A-c7" },
-        { "from": "r0A-c7", "to": "r0A-c8" },
-        { "from": "r0A-kulon", "to": "r0A-c8" }
+        {
+          "from": "r0A-badland-ne",
+          "to": "r0A-c1"
+        },
+        {
+          "from": "r0A-c1",
+          "to": "r0A-c2"
+        },
+        {
+          "from": "r0A-c2",
+          "to": "r0A-c3"
+        },
+        {
+          "from": "r0A-c3",
+          "to": "r0A-c4"
+        },
+        {
+          "from": "r0A-freeze",
+          "to": "r0A-c4"
+        },
+        {
+          "from": "r0A-c3",
+          "to": "r0A-c5"
+        },
+        {
+          "from": "r0A-c5",
+          "to": "r0A-c6"
+        },
+        {
+          "from": "r0A-south-badland",
+          "to": "r0A-c6"
+        },
+        {
+          "from": "r0A-c5",
+          "to": "r0A-c7"
+        },
+        {
+          "from": "r0A-c7",
+          "to": "r0A-c8"
+        },
+        {
+          "from": "r0A-kulon",
+          "to": "r0A-c8"
+        }
       ]
     },
     {
@@ -605,24 +1726,86 @@
       "routeValue": 11,
       "labelKey": "circuitBoard.route.0B",
       "enemies": {
-        "walking": ["108", "219"]
+        "walking": [
+          "108",
+          "219"
+        ]
       },
       "cells": [
-        { "id": "r0B-c1", "mapId": "02E9", "mapVariant": 2, "label": "E9-2", "x": 248, "y": 266 },
-        { "id": "r0B-c2", "mapId": "02EC", "mapVariant": 2, "label": "EC-2", "x": 248, "y": 190 },
-        { "id": "r0B-c3", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 172, "y": 114 },
-        { "id": "r0B-c4", "mapId": "02E8", "mapVariant": 2, "label": "E8-2", "x": 172, "y": 38 },
-        { "id": "r0B-c5", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 96, "y": 190 },
-        { "id": "r0B-c6", "mapId": "02E9", "mapVariant": 1, "label": "E9-1", "x": 96, "y": 266 },
-        { "id": "r0B-c7", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 20, "y": 114 },
-        { "id": "r0B-c8", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 20, "y": 38 }
+        {
+          "id": "r0B-c1",
+          "mapId": "02E9",
+          "mapVariant": 2,
+          "label": "E9-2",
+          "x": 248,
+          "y": 266
+        },
+        {
+          "id": "r0B-c2",
+          "mapId": "02EC",
+          "mapVariant": 2,
+          "label": "EC-2",
+          "x": 248,
+          "y": 190
+        },
+        {
+          "id": "r0B-c3",
+          "mapId": "02ED",
+          "mapVariant": 1,
+          "label": "ED-1",
+          "x": 172,
+          "y": 114
+        },
+        {
+          "id": "r0B-c4",
+          "mapId": "02E8",
+          "mapVariant": 2,
+          "label": "E8-2",
+          "x": 172,
+          "y": 38
+        },
+        {
+          "id": "r0B-c5",
+          "mapId": "02EE",
+          "mapVariant": 1,
+          "label": "EE-1",
+          "x": 96,
+          "y": 190
+        },
+        {
+          "id": "r0B-c6",
+          "mapId": "02E9",
+          "mapVariant": 1,
+          "label": "E9-1",
+          "x": 96,
+          "y": 266
+        },
+        {
+          "id": "r0B-c7",
+          "mapId": "02EC",
+          "mapVariant": 1,
+          "label": "EC-1",
+          "x": 20,
+          "y": 114
+        },
+        {
+          "id": "r0B-c8",
+          "mapId": "02E8",
+          "mapVariant": 1,
+          "label": "E8-1",
+          "x": 20,
+          "y": 38
+        }
       ],
       "entries": [
         {
           "id": "r0B-badland-ne",
           "surfaceMapId": "02B5",
           "routeCellId": "r0B-c1",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 82.5,
+            "y": 24
+          },
           "x": 248,
           "y": 342
         },
@@ -630,7 +1813,10 @@
           "id": "r0B-freeze",
           "surfaceMapId": "02CC",
           "routeCellId": "r0B-c4",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 18.5,
+            "y": 58.5
+          },
           "x": 172,
           "y": -38
         },
@@ -638,7 +1824,10 @@
           "id": "r0B-south-badland",
           "surfaceMapId": "02B1",
           "routeCellId": "r0B-c6",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 34,
+            "y": 65
+          },
           "x": 96,
           "y": 342
         },
@@ -646,23 +1835,59 @@
           "id": "r0B-kulon",
           "surfaceMapId": "02CD",
           "routeCellId": "r0B-c8",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 50,
+            "y": 50
+          },
           "x": 20,
           "y": -38
         }
       ],
       "edges": [
-        { "from": "r0B-badland-ne", "to": "r0B-c1" },
-        { "from": "r0B-c1", "to": "r0B-c2" },
-        { "from": "r0B-c2", "to": "r0B-c3" },
-        { "from": "r0B-c3", "to": "r0B-c4" },
-        { "from": "r0B-freeze", "to": "r0B-c4" },
-        { "from": "r0B-c3", "to": "r0B-c5" },
-        { "from": "r0B-c5", "to": "r0B-c6" },
-        { "from": "r0B-south-badland", "to": "r0B-c6" },
-        { "from": "r0B-c5", "to": "r0B-c7" },
-        { "from": "r0B-c7", "to": "r0B-c8" },
-        { "from": "r0B-kulon", "to": "r0B-c8" }
+        {
+          "from": "r0B-badland-ne",
+          "to": "r0B-c1"
+        },
+        {
+          "from": "r0B-c1",
+          "to": "r0B-c2"
+        },
+        {
+          "from": "r0B-c2",
+          "to": "r0B-c3"
+        },
+        {
+          "from": "r0B-c3",
+          "to": "r0B-c4"
+        },
+        {
+          "from": "r0B-freeze",
+          "to": "r0B-c4"
+        },
+        {
+          "from": "r0B-c3",
+          "to": "r0B-c5"
+        },
+        {
+          "from": "r0B-c5",
+          "to": "r0B-c6"
+        },
+        {
+          "from": "r0B-south-badland",
+          "to": "r0B-c6"
+        },
+        {
+          "from": "r0B-c5",
+          "to": "r0B-c7"
+        },
+        {
+          "from": "r0B-c7",
+          "to": "r0B-c8"
+        },
+        {
+          "from": "r0B-kulon",
+          "to": "r0B-c8"
+        }
       ]
     },
     {
@@ -670,31 +1895,141 @@
       "routeValue": 12,
       "labelKey": "circuitBoard.route.0C",
       "enemies": {
-        "walking": ["147"]
+        "walking": [
+          "147"
+        ]
       },
       "cells": [
-        { "id": "r0C-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 276, "y": 114 },
-        { "id": "r0C-c2", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 276, "y": 190 },
-        { "id": "r0C-c3", "mapId": "02EC", "mapVariant": 3, "label": "EC-3", "x": 200, "y": 266 },
-        { "id": "r0C-c4", "mapId": "02EB", "mapVariant": 1, "label": "EB-1", "x": 200, "y": 342 },
-        { "id": "r0C-c5", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 352, "y": 266 },
-        { "id": "r0C-c6", "mapId": "02EC", "mapVariant": 4, "label": "EC-4", "x": 352, "y": 342 },
-        { "id": "r0C-c7", "mapId": "02EB", "mapVariant": 2, "label": "EB-2", "x": 352, "y": 418 },
-        { "id": "r0C-c8", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 428, "y": 190 },
-        { "id": "r0C-c9", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 428, "y": 114 },
-        { "id": "r0C-c10", "mapId": "02EA", "mapVariant": 1, "label": "EA-1", "x": 428, "y": 38 },
-        { "id": "r0C-c11", "mapId": "02EE", "mapVariant": 2, "label": "EE-2", "x": 504, "y": 266 },
-        { "id": "r0C-c12", "mapId": "02EC", "mapVariant": 2, "label": "EC-2", "x": 580, "y": 190 },
-        { "id": "r0C-c13", "mapId": "02EA", "mapVariant": 2, "label": "EA-2", "x": 580, "y": 114 },
-        { "id": "r0C-c14", "mapId": "02EC", "mapVariant": 5, "label": "EC-5", "x": 504, "y": 342 },
-        { "id": "r0C-c15", "mapId": "02E9", "mapVariant": 1, "label": "E9-1", "x": 504, "y": 418 }
+        {
+          "id": "r0C-c1",
+          "mapId": "02E8",
+          "mapVariant": 1,
+          "label": "E8-1",
+          "x": 276,
+          "y": 114
+        },
+        {
+          "id": "r0C-c2",
+          "mapId": "02ED",
+          "mapVariant": 1,
+          "label": "ED-1",
+          "x": 276,
+          "y": 190
+        },
+        {
+          "id": "r0C-c3",
+          "mapId": "02EC",
+          "mapVariant": 3,
+          "label": "EC-3",
+          "x": 200,
+          "y": 266
+        },
+        {
+          "id": "r0C-c4",
+          "mapId": "02EB",
+          "mapVariant": 1,
+          "label": "EB-1",
+          "x": 200,
+          "y": 342
+        },
+        {
+          "id": "r0C-c5",
+          "mapId": "02EE",
+          "mapVariant": 1,
+          "label": "EE-1",
+          "x": 352,
+          "y": 266
+        },
+        {
+          "id": "r0C-c6",
+          "mapId": "02EC",
+          "mapVariant": 4,
+          "label": "EC-4",
+          "x": 352,
+          "y": 342
+        },
+        {
+          "id": "r0C-c7",
+          "mapId": "02EB",
+          "mapVariant": 2,
+          "label": "EB-2",
+          "x": 352,
+          "y": 418
+        },
+        {
+          "id": "r0C-c8",
+          "mapId": "02ED",
+          "mapVariant": 2,
+          "label": "ED-2",
+          "x": 428,
+          "y": 190
+        },
+        {
+          "id": "r0C-c9",
+          "mapId": "02EC",
+          "mapVariant": 1,
+          "label": "EC-1",
+          "x": 428,
+          "y": 114
+        },
+        {
+          "id": "r0C-c10",
+          "mapId": "02EA",
+          "mapVariant": 1,
+          "label": "EA-1",
+          "x": 428,
+          "y": 38
+        },
+        {
+          "id": "r0C-c11",
+          "mapId": "02EE",
+          "mapVariant": 2,
+          "label": "EE-2",
+          "x": 504,
+          "y": 266
+        },
+        {
+          "id": "r0C-c12",
+          "mapId": "02EC",
+          "mapVariant": 2,
+          "label": "EC-2",
+          "x": 580,
+          "y": 190
+        },
+        {
+          "id": "r0C-c13",
+          "mapId": "02EA",
+          "mapVariant": 2,
+          "label": "EA-2",
+          "x": 580,
+          "y": 114
+        },
+        {
+          "id": "r0C-c14",
+          "mapId": "02EC",
+          "mapVariant": 5,
+          "label": "EC-5",
+          "x": 504,
+          "y": 342
+        },
+        {
+          "id": "r0C-c15",
+          "mapId": "02E9",
+          "mapVariant": 1,
+          "label": "E9-1",
+          "x": 504,
+          "y": 418
+        }
       ],
       "entries": [
         {
           "id": "r0C-boot",
           "surfaceMapId": "0261",
           "routeCellId": "r0C-c1",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 53.5,
+            "y": 87
+          },
           "x": 276,
           "y": 38
         },
@@ -702,28 +2037,79 @@
           "id": "r0C-freeze",
           "surfaceMapId": "0264",
           "routeCellId": "r0C-c15",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 52,
+            "y": 17
+          },
           "x": 504,
           "y": 494
         }
       ],
       "edges": [
-        { "from": "r0C-boot", "to": "r0C-c1" },
-        { "from": "r0C-c1", "to": "r0C-c2" },
-        { "from": "r0C-c2", "to": "r0C-c3" },
-        { "from": "r0C-c3", "to": "r0C-c4" },
-        { "from": "r0C-c2", "to": "r0C-c5" },
-        { "from": "r0C-c5", "to": "r0C-c6" },
-        { "from": "r0C-c6", "to": "r0C-c7" },
-        { "from": "r0C-c5", "to": "r0C-c8" },
-        { "from": "r0C-c8", "to": "r0C-c9" },
-        { "from": "r0C-c9", "to": "r0C-c10" },
-        { "from": "r0C-c8", "to": "r0C-c11" },
-        { "from": "r0C-c11", "to": "r0C-c12" },
-        { "from": "r0C-c12", "to": "r0C-c13" },
-        { "from": "r0C-c11", "to": "r0C-c14" },
-        { "from": "r0C-c14", "to": "r0C-c15" },
-        { "from": "r0C-freeze", "to": "r0C-c15" }
+        {
+          "from": "r0C-boot",
+          "to": "r0C-c1"
+        },
+        {
+          "from": "r0C-c1",
+          "to": "r0C-c2"
+        },
+        {
+          "from": "r0C-c2",
+          "to": "r0C-c3"
+        },
+        {
+          "from": "r0C-c3",
+          "to": "r0C-c4"
+        },
+        {
+          "from": "r0C-c2",
+          "to": "r0C-c5"
+        },
+        {
+          "from": "r0C-c5",
+          "to": "r0C-c6"
+        },
+        {
+          "from": "r0C-c6",
+          "to": "r0C-c7"
+        },
+        {
+          "from": "r0C-c5",
+          "to": "r0C-c8"
+        },
+        {
+          "from": "r0C-c8",
+          "to": "r0C-c9"
+        },
+        {
+          "from": "r0C-c9",
+          "to": "r0C-c10"
+        },
+        {
+          "from": "r0C-c8",
+          "to": "r0C-c11"
+        },
+        {
+          "from": "r0C-c11",
+          "to": "r0C-c12"
+        },
+        {
+          "from": "r0C-c12",
+          "to": "r0C-c13"
+        },
+        {
+          "from": "r0C-c11",
+          "to": "r0C-c14"
+        },
+        {
+          "from": "r0C-c14",
+          "to": "r0C-c15"
+        },
+        {
+          "from": "r0C-freeze",
+          "to": "r0C-c15"
+        }
       ]
     },
     {
@@ -731,32 +2117,150 @@
       "routeValue": 13,
       "labelKey": "circuitBoard.route.0D",
       "enemies": {
-        "walking": ["108", "219"]
+        "walking": [
+          "108",
+          "219"
+        ]
       },
       "cells": [
-        { "id": "r0D-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 504, "y": 114 },
-        { "id": "r0D-c2", "mapId": "02EC", "mapVariant": 2, "label": "EC-2", "x": 504, "y": 190 },
-        { "id": "r0D-c3", "mapId": "02EE", "mapVariant": 2, "label": "EE-2", "x": 428, "y": 266 },
-        { "id": "r0D-c4", "mapId": "02EC", "mapVariant": 6, "label": "EC-6", "x": 428, "y": 342 },
-        { "id": "r0D-c5", "mapId": "02EB", "mapVariant": 2, "label": "EB-2", "x": 428, "y": 418 },
-        { "id": "r0D-c6", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 352, "y": 190 },
-        { "id": "r0D-c7", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 352, "y": 114 },
-        { "id": "r0D-c8", "mapId": "02EA", "mapVariant": 1, "label": "EA-1", "x": 352, "y": 38 },
-        { "id": "r0D-c9", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 276, "y": 266 },
-        { "id": "r0D-c10", "mapId": "02EC", "mapVariant": 5, "label": "EC-5", "x": 276, "y": 342 },
-        { "id": "r0D-c11", "mapId": "02EB", "mapVariant": 1, "label": "EB-1", "x": 276, "y": 418 },
-        { "id": "r0D-c12", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 200, "y": 190 },
-        { "id": "r0D-c13", "mapId": "02EA", "mapVariant": 2, "label": "EA-2", "x": 200, "y": 114 },
-        { "id": "r0D-c14", "mapId": "02EC", "mapVariant": 3, "label": "EC-3", "x": 124, "y": 266 },
-        { "id": "r0D-c15", "mapId": "02EC", "mapVariant": 4, "label": "EC-4", "x": 124, "y": 342 },
-        { "id": "r0D-c16", "mapId": "02E9", "mapVariant": 1, "label": "E9-1", "x": 124, "y": 418 }
+        {
+          "id": "r0D-c1",
+          "mapId": "02E8",
+          "mapVariant": 1,
+          "label": "E8-1",
+          "x": 504,
+          "y": 114
+        },
+        {
+          "id": "r0D-c2",
+          "mapId": "02EC",
+          "mapVariant": 2,
+          "label": "EC-2",
+          "x": 504,
+          "y": 190
+        },
+        {
+          "id": "r0D-c3",
+          "mapId": "02EE",
+          "mapVariant": 2,
+          "label": "EE-2",
+          "x": 428,
+          "y": 266
+        },
+        {
+          "id": "r0D-c4",
+          "mapId": "02EC",
+          "mapVariant": 6,
+          "label": "EC-6",
+          "x": 428,
+          "y": 342
+        },
+        {
+          "id": "r0D-c5",
+          "mapId": "02EB",
+          "mapVariant": 2,
+          "label": "EB-2",
+          "x": 428,
+          "y": 418
+        },
+        {
+          "id": "r0D-c6",
+          "mapId": "02ED",
+          "mapVariant": 2,
+          "label": "ED-2",
+          "x": 352,
+          "y": 190
+        },
+        {
+          "id": "r0D-c7",
+          "mapId": "02EC",
+          "mapVariant": 1,
+          "label": "EC-1",
+          "x": 352,
+          "y": 114
+        },
+        {
+          "id": "r0D-c8",
+          "mapId": "02EA",
+          "mapVariant": 1,
+          "label": "EA-1",
+          "x": 352,
+          "y": 38
+        },
+        {
+          "id": "r0D-c9",
+          "mapId": "02EE",
+          "mapVariant": 1,
+          "label": "EE-1",
+          "x": 276,
+          "y": 266
+        },
+        {
+          "id": "r0D-c10",
+          "mapId": "02EC",
+          "mapVariant": 5,
+          "label": "EC-5",
+          "x": 276,
+          "y": 342
+        },
+        {
+          "id": "r0D-c11",
+          "mapId": "02EB",
+          "mapVariant": 1,
+          "label": "EB-1",
+          "x": 276,
+          "y": 418
+        },
+        {
+          "id": "r0D-c12",
+          "mapId": "02ED",
+          "mapVariant": 1,
+          "label": "ED-1",
+          "x": 200,
+          "y": 190
+        },
+        {
+          "id": "r0D-c13",
+          "mapId": "02EA",
+          "mapVariant": 2,
+          "label": "EA-2",
+          "x": 200,
+          "y": 114
+        },
+        {
+          "id": "r0D-c14",
+          "mapId": "02EC",
+          "mapVariant": 3,
+          "label": "EC-3",
+          "x": 124,
+          "y": 266
+        },
+        {
+          "id": "r0D-c15",
+          "mapId": "02EC",
+          "mapVariant": 4,
+          "label": "EC-4",
+          "x": 124,
+          "y": 342
+        },
+        {
+          "id": "r0D-c16",
+          "mapId": "02E9",
+          "mapVariant": 1,
+          "label": "E9-1",
+          "x": 124,
+          "y": 418
+        }
       ],
       "entries": [
         {
           "id": "r0D-boot",
           "surfaceMapId": "02C9",
           "routeCellId": "r0D-c1",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 53.5,
+            "y": 87
+          },
           "x": 504,
           "y": 38
         },
@@ -764,29 +2268,83 @@
           "id": "r0D-freeze",
           "surfaceMapId": "02CC",
           "routeCellId": "r0D-c16",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 52,
+            "y": 17
+          },
           "x": 124,
           "y": 494
         }
       ],
       "edges": [
-        { "from": "r0D-boot", "to": "r0D-c1" },
-        { "from": "r0D-c1", "to": "r0D-c2" },
-        { "from": "r0D-c2", "to": "r0D-c3" },
-        { "from": "r0D-c3", "to": "r0D-c4" },
-        { "from": "r0D-c4", "to": "r0D-c5" },
-        { "from": "r0D-c3", "to": "r0D-c6" },
-        { "from": "r0D-c6", "to": "r0D-c7" },
-        { "from": "r0D-c7", "to": "r0D-c8" },
-        { "from": "r0D-c6", "to": "r0D-c9" },
-        { "from": "r0D-c9", "to": "r0D-c10" },
-        { "from": "r0D-c10", "to": "r0D-c11" },
-        { "from": "r0D-c9", "to": "r0D-c12" },
-        { "from": "r0D-c12", "to": "r0D-c13" },
-        { "from": "r0D-c12", "to": "r0D-c14" },
-        { "from": "r0D-c14", "to": "r0D-c15" },
-        { "from": "r0D-c15", "to": "r0D-c16" },
-        { "from": "r0D-freeze", "to": "r0D-c16" }
+        {
+          "from": "r0D-boot",
+          "to": "r0D-c1"
+        },
+        {
+          "from": "r0D-c1",
+          "to": "r0D-c2"
+        },
+        {
+          "from": "r0D-c2",
+          "to": "r0D-c3"
+        },
+        {
+          "from": "r0D-c3",
+          "to": "r0D-c4"
+        },
+        {
+          "from": "r0D-c4",
+          "to": "r0D-c5"
+        },
+        {
+          "from": "r0D-c3",
+          "to": "r0D-c6"
+        },
+        {
+          "from": "r0D-c6",
+          "to": "r0D-c7"
+        },
+        {
+          "from": "r0D-c7",
+          "to": "r0D-c8"
+        },
+        {
+          "from": "r0D-c6",
+          "to": "r0D-c9"
+        },
+        {
+          "from": "r0D-c9",
+          "to": "r0D-c10"
+        },
+        {
+          "from": "r0D-c10",
+          "to": "r0D-c11"
+        },
+        {
+          "from": "r0D-c9",
+          "to": "r0D-c12"
+        },
+        {
+          "from": "r0D-c12",
+          "to": "r0D-c13"
+        },
+        {
+          "from": "r0D-c12",
+          "to": "r0D-c14"
+        },
+        {
+          "from": "r0D-c14",
+          "to": "r0D-c15"
+        },
+        {
+          "from": "r0D-c15",
+          "to": "r0D-c16"
+        },
+        {
+          "from": "r0D-freeze",
+          "to": "r0D-c16"
+        }
       ]
     },
     {
@@ -794,25 +2352,94 @@
       "routeValue": 1,
       "labelKey": "circuitBoard.route.01",
       "enemies": {
-        "walking": ["207", "211"]
+        "walking": [
+          "207",
+          "211"
+        ]
       },
       "cells": [
-        { "id": "r01-c1", "mapId": "02E9", "mapVariant": 1, "label": "E9-1", "x": 342, "y": 342 },
-        { "id": "r01-c2", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 266, "y": 266 },
-        { "id": "r01-c3", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 266, "y": 190 },
-        { "id": "r01-c4", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 266, "y": 114 },
-        { "id": "r01-c5", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 190, "y": 342 },
-        { "id": "r01-c6", "mapId": "02E9", "mapVariant": 2, "label": "E9-2", "x": 190, "y": 418 },
-        { "id": "r01-c7", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 114, "y": 266 },
-        { "id": "r01-c8", "mapId": "02E8", "mapVariant": 2, "label": "E8-2", "x": 114, "y": 190 },
-        { "id": "r01-c9", "mapId": "02EB", "mapVariant": 1, "label": "EB-1", "x": 38, "y": 342 }
+        {
+          "id": "r01-c1",
+          "mapId": "02E9",
+          "mapVariant": 1,
+          "label": "E9-1",
+          "x": 342,
+          "y": 342
+        },
+        {
+          "id": "r01-c2",
+          "mapId": "02ED",
+          "mapVariant": 2,
+          "label": "ED-2",
+          "x": 266,
+          "y": 266
+        },
+        {
+          "id": "r01-c3",
+          "mapId": "02EC",
+          "mapVariant": 1,
+          "label": "EC-1",
+          "x": 266,
+          "y": 190
+        },
+        {
+          "id": "r01-c4",
+          "mapId": "02E8",
+          "mapVariant": 1,
+          "label": "E8-1",
+          "x": 266,
+          "y": 114
+        },
+        {
+          "id": "r01-c5",
+          "mapId": "02EE",
+          "mapVariant": 1,
+          "label": "EE-1",
+          "x": 190,
+          "y": 342
+        },
+        {
+          "id": "r01-c6",
+          "mapId": "02E9",
+          "mapVariant": 2,
+          "label": "E9-2",
+          "x": 190,
+          "y": 418
+        },
+        {
+          "id": "r01-c7",
+          "mapId": "02ED",
+          "mapVariant": 1,
+          "label": "ED-1",
+          "x": 114,
+          "y": 266
+        },
+        {
+          "id": "r01-c8",
+          "mapId": "02E8",
+          "mapVariant": 2,
+          "label": "E8-2",
+          "x": 114,
+          "y": 190
+        },
+        {
+          "id": "r01-c9",
+          "mapId": "02EB",
+          "mapVariant": 1,
+          "label": "EB-1",
+          "x": 38,
+          "y": 342
+        }
       ],
       "entries": [
         {
           "id": "r01-wind",
           "surfaceMapId": "0229",
           "routeCellId": "r01-c1",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 27.5,
+            "y": 74
+          },
           "x": 342,
           "y": 418
         },
@@ -820,7 +2447,10 @@
           "id": "r01-central",
           "surfaceMapId": "021D",
           "routeCellId": "r01-c4",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 62.5,
+            "y": 80
+          },
           "x": 266,
           "y": 38
         },
@@ -828,7 +2458,10 @@
           "id": "r01-ether",
           "surfaceMapId": "023C",
           "routeCellId": "r01-c6",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 81,
+            "y": 66
+          },
           "x": 190,
           "y": 494
         },
@@ -836,24 +2469,63 @@
           "id": "r01-noise",
           "surfaceMapId": "0248",
           "routeCellId": "r01-c8",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 48,
+            "y": 92.5
+          },
           "x": 114,
           "y": 114
         }
       ],
       "edges": [
-        { "from": "r01-wind", "to": "r01-c1" },
-        { "from": "r01-c1", "to": "r01-c2" },
-        { "from": "r01-c2", "to": "r01-c3" },
-        { "from": "r01-c3", "to": "r01-c4" },
-        { "from": "r01-central", "to": "r01-c4" },
-        { "from": "r01-c2", "to": "r01-c5" },
-        { "from": "r01-c5", "to": "r01-c6" },
-        { "from": "r01-ether", "to": "r01-c6" },
-        { "from": "r01-c5", "to": "r01-c7" },
-        { "from": "r01-c7", "to": "r01-c8" },
-        { "from": "r01-noise", "to": "r01-c8" },
-        { "from": "r01-c7", "to": "r01-c9" }
+        {
+          "from": "r01-wind",
+          "to": "r01-c1"
+        },
+        {
+          "from": "r01-c1",
+          "to": "r01-c2"
+        },
+        {
+          "from": "r01-c2",
+          "to": "r01-c3"
+        },
+        {
+          "from": "r01-c3",
+          "to": "r01-c4"
+        },
+        {
+          "from": "r01-central",
+          "to": "r01-c4"
+        },
+        {
+          "from": "r01-c2",
+          "to": "r01-c5"
+        },
+        {
+          "from": "r01-c5",
+          "to": "r01-c6"
+        },
+        {
+          "from": "r01-ether",
+          "to": "r01-c6"
+        },
+        {
+          "from": "r01-c5",
+          "to": "r01-c7"
+        },
+        {
+          "from": "r01-c7",
+          "to": "r01-c8"
+        },
+        {
+          "from": "r01-noise",
+          "to": "r01-c8"
+        },
+        {
+          "from": "r01-c7",
+          "to": "r01-c9"
+        }
       ]
     },
     {
@@ -861,25 +2533,94 @@
       "routeValue": 8,
       "labelKey": "circuitBoard.route.08",
       "enemies": {
-        "walking": ["108", "219"]
+        "walking": [
+          "108",
+          "219"
+        ]
       },
       "cells": [
-        { "id": "r08-c1", "mapId": "02E9", "mapVariant": 3, "label": "E9-3", "x": 342, "y": 342 },
-        { "id": "r08-c2", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 266, "y": 266 },
-        { "id": "r08-c3", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 266, "y": 190 },
-        { "id": "r08-c4", "mapId": "02E8", "mapVariant": 2, "label": "E8-2", "x": 266, "y": 114 },
-        { "id": "r08-c5", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 190, "y": 342 },
-        { "id": "r08-c6", "mapId": "02E9", "mapVariant": 2, "label": "E9-2", "x": 190, "y": 418 },
-        { "id": "r08-c7", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 114, "y": 266 },
-        { "id": "r08-c8", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 114, "y": 190 },
-        { "id": "r08-c9", "mapId": "02E9", "mapVariant": 1, "label": "E9-1", "x": 38, "y": 342 }
+        {
+          "id": "r08-c1",
+          "mapId": "02E9",
+          "mapVariant": 3,
+          "label": "E9-3",
+          "x": 342,
+          "y": 342
+        },
+        {
+          "id": "r08-c2",
+          "mapId": "02ED",
+          "mapVariant": 2,
+          "label": "ED-2",
+          "x": 266,
+          "y": 266
+        },
+        {
+          "id": "r08-c3",
+          "mapId": "02EC",
+          "mapVariant": 1,
+          "label": "EC-1",
+          "x": 266,
+          "y": 190
+        },
+        {
+          "id": "r08-c4",
+          "mapId": "02E8",
+          "mapVariant": 2,
+          "label": "E8-2",
+          "x": 266,
+          "y": 114
+        },
+        {
+          "id": "r08-c5",
+          "mapId": "02EE",
+          "mapVariant": 1,
+          "label": "EE-1",
+          "x": 190,
+          "y": 342
+        },
+        {
+          "id": "r08-c6",
+          "mapId": "02E9",
+          "mapVariant": 2,
+          "label": "E9-2",
+          "x": 190,
+          "y": 418
+        },
+        {
+          "id": "r08-c7",
+          "mapId": "02ED",
+          "mapVariant": 1,
+          "label": "ED-1",
+          "x": 114,
+          "y": 266
+        },
+        {
+          "id": "r08-c8",
+          "mapId": "02E8",
+          "mapVariant": 1,
+          "label": "E8-1",
+          "x": 114,
+          "y": 190
+        },
+        {
+          "id": "r08-c9",
+          "mapId": "02E9",
+          "mapVariant": 1,
+          "label": "E9-1",
+          "x": 38,
+          "y": 342
+        }
       ],
       "entries": [
         {
           "id": "r08-wind",
           "surfaceMapId": "0298",
           "routeCellId": "r08-c1",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 27.5,
+            "y": 74
+          },
           "x": 342,
           "y": 418
         },
@@ -887,7 +2628,10 @@
           "id": "r08-central",
           "surfaceMapId": "028C",
           "routeCellId": "r08-c4",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 62.5,
+            "y": 80
+          },
           "x": 266,
           "y": 38
         },
@@ -895,7 +2639,10 @@
           "id": "r08-ether",
           "surfaceMapId": "02A9",
           "routeCellId": "r08-c6",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 81,
+            "y": 66
+          },
           "x": 190,
           "y": 494
         },
@@ -903,7 +2650,10 @@
           "id": "r08-noise",
           "surfaceMapId": "02B2",
           "routeCellId": "r08-c8",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 48,
+            "y": 92.5
+          },
           "x": 114,
           "y": 114
         },
@@ -911,25 +2661,67 @@
           "id": "r08-north-badland-w",
           "surfaceMapId": "024A",
           "routeCellId": "r08-c9",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 61,
+            "y": 71
+          },
           "x": 38,
           "y": 418
         }
       ],
       "edges": [
-        { "from": "r08-wind", "to": "r08-c1" },
-        { "from": "r08-c1", "to": "r08-c2" },
-        { "from": "r08-c2", "to": "r08-c3" },
-        { "from": "r08-c3", "to": "r08-c4" },
-        { "from": "r08-central", "to": "r08-c4" },
-        { "from": "r08-c2", "to": "r08-c5" },
-        { "from": "r08-c5", "to": "r08-c6" },
-        { "from": "r08-ether", "to": "r08-c6" },
-        { "from": "r08-c5", "to": "r08-c7" },
-        { "from": "r08-c7", "to": "r08-c8" },
-        { "from": "r08-noise", "to": "r08-c8" },
-        { "from": "r08-c7", "to": "r08-c9" },
-        { "from": "r08-north-badland-w", "to": "r08-c9" }
+        {
+          "from": "r08-wind",
+          "to": "r08-c1"
+        },
+        {
+          "from": "r08-c1",
+          "to": "r08-c2"
+        },
+        {
+          "from": "r08-c2",
+          "to": "r08-c3"
+        },
+        {
+          "from": "r08-c3",
+          "to": "r08-c4"
+        },
+        {
+          "from": "r08-central",
+          "to": "r08-c4"
+        },
+        {
+          "from": "r08-c2",
+          "to": "r08-c5"
+        },
+        {
+          "from": "r08-c5",
+          "to": "r08-c6"
+        },
+        {
+          "from": "r08-ether",
+          "to": "r08-c6"
+        },
+        {
+          "from": "r08-c5",
+          "to": "r08-c7"
+        },
+        {
+          "from": "r08-c7",
+          "to": "r08-c8"
+        },
+        {
+          "from": "r08-noise",
+          "to": "r08-c8"
+        },
+        {
+          "from": "r08-c7",
+          "to": "r08-c9"
+        },
+        {
+          "from": "r08-north-badland-w",
+          "to": "r08-c9"
+        }
       ]
     },
     {
@@ -937,27 +2729,110 @@
       "routeValue": 9,
       "labelKey": "circuitBoard.route.09",
       "enemies": {
-        "walking": ["108", "219"]
+        "walking": [
+          "108",
+          "219"
+        ]
       },
       "cells": [
-        { "id": "r09-c1", "mapId": "02E9", "mapVariant": 3, "label": "E9-3", "x": 476, "y": 418 },
-        { "id": "r09-c2", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 400, "y": 342 },
-        { "id": "r09-c3", "mapId": "02EE", "mapVariant": 2, "label": "EE-2", "x": 324, "y": 418 },
-        { "id": "r09-c4", "mapId": "02E9", "mapVariant": 2, "label": "E9-2", "x": 324, "y": 494 },
-        { "id": "r09-c5", "mapId": "02EA", "mapVariant": 2, "label": "EA-2", "x": 248, "y": 342 },
-        { "id": "r09-c6", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 400, "y": 266 },
-        { "id": "r09-c7", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 324, "y": 190 },
-        { "id": "r09-c8", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 324, "y": 114 },
-        { "id": "r09-c9", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 476, "y": 190 },
-        { "id": "r09-c10", "mapId": "02EA", "mapVariant": 1, "label": "EA-1", "x": 476, "y": 114 },
-        { "id": "r09-c11", "mapId": "02E9", "mapVariant": 1, "label": "E9-1", "x": 552, "y": 266 }
+        {
+          "id": "r09-c1",
+          "mapId": "02E9",
+          "mapVariant": 3,
+          "label": "E9-3",
+          "x": 476,
+          "y": 418
+        },
+        {
+          "id": "r09-c2",
+          "mapId": "02ED",
+          "mapVariant": 2,
+          "label": "ED-2",
+          "x": 400,
+          "y": 342
+        },
+        {
+          "id": "r09-c3",
+          "mapId": "02EE",
+          "mapVariant": 2,
+          "label": "EE-2",
+          "x": 324,
+          "y": 418
+        },
+        {
+          "id": "r09-c4",
+          "mapId": "02E9",
+          "mapVariant": 2,
+          "label": "E9-2",
+          "x": 324,
+          "y": 494
+        },
+        {
+          "id": "r09-c5",
+          "mapId": "02EA",
+          "mapVariant": 2,
+          "label": "EA-2",
+          "x": 248,
+          "y": 342
+        },
+        {
+          "id": "r09-c6",
+          "mapId": "02EE",
+          "mapVariant": 1,
+          "label": "EE-1",
+          "x": 400,
+          "y": 266
+        },
+        {
+          "id": "r09-c7",
+          "mapId": "02EC",
+          "mapVariant": 1,
+          "label": "EC-1",
+          "x": 324,
+          "y": 190
+        },
+        {
+          "id": "r09-c8",
+          "mapId": "02E8",
+          "mapVariant": 1,
+          "label": "E8-1",
+          "x": 324,
+          "y": 114
+        },
+        {
+          "id": "r09-c9",
+          "mapId": "02ED",
+          "mapVariant": 1,
+          "label": "ED-1",
+          "x": 476,
+          "y": 190
+        },
+        {
+          "id": "r09-c10",
+          "mapId": "02EA",
+          "mapVariant": 1,
+          "label": "EA-1",
+          "x": 476,
+          "y": 114
+        },
+        {
+          "id": "r09-c11",
+          "mapId": "02E9",
+          "mapVariant": 1,
+          "label": "E9-1",
+          "x": 552,
+          "y": 266
+        }
       ],
       "entries": [
         {
           "id": "r09-plug",
           "surfaceMapId": "028F",
           "routeCellId": "r09-c1",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 86.5,
+            "y": 53.5
+          },
           "x": 476,
           "y": 494
         },
@@ -965,7 +2840,10 @@
           "id": "r09-north-badland-w",
           "surfaceMapId": "02B4",
           "routeCellId": "r09-c4",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 41.5,
+            "y": 22
+          },
           "x": 324,
           "y": 570
         },
@@ -973,7 +2851,10 @@
           "id": "r09-boot",
           "surfaceMapId": "02C9",
           "routeCellId": "r09-c8",
-          "pin": { "x": 50, "y": 80 },
+          "pin": {
+            "x": 13,
+            "y": 83
+          },
           "x": 324,
           "y": 38
         },
@@ -981,26 +2862,71 @@
           "id": "r09-kicking",
           "surfaceMapId": "0299",
           "routeCellId": "r09-c11",
-          "pin": { "x": 45, "y": 50 },
+          "pin": {
+            "x": 61,
+            "y": 49
+          },
           "x": 552,
           "y": 342
         }
       ],
       "edges": [
-        { "from": "r09-plug", "to": "r09-c1" },
-        { "from": "r09-c1", "to": "r09-c2" },
-        { "from": "r09-c2", "to": "r09-c3" },
-        { "from": "r09-c3", "to": "r09-c4" },
-        { "from": "r09-north-badland-w", "to": "r09-c4" },
-        { "from": "r09-c3", "to": "r09-c5" },
-        { "from": "r09-c2", "to": "r09-c6" },
-        { "from": "r09-c6", "to": "r09-c7" },
-        { "from": "r09-c7", "to": "r09-c8" },
-        { "from": "r09-boot", "to": "r09-c8" },
-        { "from": "r09-c6", "to": "r09-c9" },
-        { "from": "r09-c9", "to": "r09-c10" },
-        { "from": "r09-c9", "to": "r09-c11" },
-        { "from": "r09-kicking", "to": "r09-c11" }
+        {
+          "from": "r09-plug",
+          "to": "r09-c1"
+        },
+        {
+          "from": "r09-c1",
+          "to": "r09-c2"
+        },
+        {
+          "from": "r09-c2",
+          "to": "r09-c3"
+        },
+        {
+          "from": "r09-c3",
+          "to": "r09-c4"
+        },
+        {
+          "from": "r09-north-badland-w",
+          "to": "r09-c4"
+        },
+        {
+          "from": "r09-c3",
+          "to": "r09-c5"
+        },
+        {
+          "from": "r09-c2",
+          "to": "r09-c6"
+        },
+        {
+          "from": "r09-c6",
+          "to": "r09-c7"
+        },
+        {
+          "from": "r09-c7",
+          "to": "r09-c8"
+        },
+        {
+          "from": "r09-boot",
+          "to": "r09-c8"
+        },
+        {
+          "from": "r09-c6",
+          "to": "r09-c9"
+        },
+        {
+          "from": "r09-c9",
+          "to": "r09-c10"
+        },
+        {
+          "from": "r09-c9",
+          "to": "r09-c11"
+        },
+        {
+          "from": "r09-kicking",
+          "to": "r09-c11"
+        }
       ]
     },
     {
@@ -1008,25 +2934,51 @@
       "routeValue": 17,
       "labelKey": "circuitBoard.route.11",
       "enemies": {
-        "walking": ["207", "211"]
+        "walking": [
+          "207",
+          "211"
+        ]
       },
       "cells": [
-        { "id": "r11-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 114, "y": 114 },
-        { "id": "r11-c2", "mapId": "02EB", "mapVariant": 1, "label": "EB-1", "x": 114, "y": 190 }
+        {
+          "id": "r11-c1",
+          "mapId": "02E8",
+          "mapVariant": 1,
+          "label": "E8-1",
+          "x": 114,
+          "y": 114
+        },
+        {
+          "id": "r11-c2",
+          "mapId": "02EB",
+          "mapVariant": 1,
+          "label": "EB-1",
+          "x": 114,
+          "y": 190
+        }
       ],
       "entries": [
         {
           "id": "r11-central",
           "surfaceMapId": "021D",
           "routeCellId": "r11-c1",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 39.5,
+            "y": 40
+          },
           "x": 114,
           "y": 38
         }
       ],
       "edges": [
-        { "from": "r11-central", "to": "r11-c1" },
-        { "from": "r11-c1", "to": "r11-c2" }
+        {
+          "from": "r11-central",
+          "to": "r11-c1"
+        },
+        {
+          "from": "r11-c1",
+          "to": "r11-c2"
+        }
       ]
     },
     {
@@ -1034,33 +2986,98 @@
       "routeValue": 21,
       "labelKey": "circuitBoard.route.15",
       "enemies": {
-        "walking": ["147"]
+        "walking": [
+          "147"
+        ]
       },
       "cells": [
-        { "id": "r15-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 200, "y": 126 },
-        { "id": "r15-c2", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 124, "y": 202 },
-        { "id": "r15-c3", "mapId": "02EB", "mapVariant": 1, "label": "EB-1", "x": 124, "y": 278 },
-        { "id": "r15-c4", "mapId": "02EC", "mapVariant": 2, "label": "EC-2", "x": 48, "y": 126 },
-        { "id": "r15-c5", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 48, "y": 50 },
-        { "id": "r15-c6", "mapId": "02EA", "mapVariant": 1, "label": "EA-1", "x": 48, "y": -26 }
+        {
+          "id": "r15-c1",
+          "mapId": "02E8",
+          "mapVariant": 1,
+          "label": "E8-1",
+          "x": 200,
+          "y": 126
+        },
+        {
+          "id": "r15-c2",
+          "mapId": "02EE",
+          "mapVariant": 1,
+          "label": "EE-1",
+          "x": 124,
+          "y": 202
+        },
+        {
+          "id": "r15-c3",
+          "mapId": "02EB",
+          "mapVariant": 1,
+          "label": "EB-1",
+          "x": 124,
+          "y": 278
+        },
+        {
+          "id": "r15-c4",
+          "mapId": "02EC",
+          "mapVariant": 2,
+          "label": "EC-2",
+          "x": 48,
+          "y": 126
+        },
+        {
+          "id": "r15-c5",
+          "mapId": "02EC",
+          "mapVariant": 1,
+          "label": "EC-1",
+          "x": 48,
+          "y": 50
+        },
+        {
+          "id": "r15-c6",
+          "mapId": "02EA",
+          "mapVariant": 1,
+          "label": "EA-1",
+          "x": 48,
+          "y": -26
+        }
       ],
       "entries": [
         {
           "id": "r15-freeze",
           "surfaceMapId": "0264",
           "routeCellId": "r15-c1",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 66,
+            "y": 16
+          },
           "x": 200,
           "y": 50
         }
       ],
       "edges": [
-        { "from": "r15-freeze", "to": "r15-c1" },
-        { "from": "r15-c1", "to": "r15-c2" },
-        { "from": "r15-c2", "to": "r15-c3" },
-        { "from": "r15-c2", "to": "r15-c4" },
-        { "from": "r15-c4", "to": "r15-c5" },
-        { "from": "r15-c5", "to": "r15-c6" }
+        {
+          "from": "r15-freeze",
+          "to": "r15-c1"
+        },
+        {
+          "from": "r15-c1",
+          "to": "r15-c2"
+        },
+        {
+          "from": "r15-c2",
+          "to": "r15-c3"
+        },
+        {
+          "from": "r15-c2",
+          "to": "r15-c4"
+        },
+        {
+          "from": "r15-c4",
+          "to": "r15-c5"
+        },
+        {
+          "from": "r15-c5",
+          "to": "r15-c6"
+        }
       ]
     },
     {
@@ -1068,23 +3085,77 @@
       "routeValue": 22,
       "labelKey": "circuitBoard.route.16",
       "enemies": {
-        "walking": ["147"]
+        "walking": [
+          "147"
+        ]
       },
       "cells": [
-        { "id": "r16-c1", "mapId": "02E8", "mapVariant": 2, "label": "E8-2", "x": 200, "y": 114 },
-        { "id": "r16-c2", "mapId": "02EC", "mapVariant": 2, "label": "EC-2", "x": 200, "y": 190 },
-        { "id": "r16-c3", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 124, "y": 266 },
-        { "id": "r16-c4", "mapId": "02EC", "mapVariant": 3, "label": "EC-3", "x": 124, "y": 342 },
-        { "id": "r16-c5", "mapId": "02EB", "mapVariant": 1, "label": "EB-1", "x": 124, "y": 418 },
-        { "id": "r16-c6", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 48, "y": 190 },
-        { "id": "r16-c7", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 48, "y": 114 }
+        {
+          "id": "r16-c1",
+          "mapId": "02E8",
+          "mapVariant": 2,
+          "label": "E8-2",
+          "x": 200,
+          "y": 114
+        },
+        {
+          "id": "r16-c2",
+          "mapId": "02EC",
+          "mapVariant": 2,
+          "label": "EC-2",
+          "x": 200,
+          "y": 190
+        },
+        {
+          "id": "r16-c3",
+          "mapId": "02EE",
+          "mapVariant": 1,
+          "label": "EE-1",
+          "x": 124,
+          "y": 266
+        },
+        {
+          "id": "r16-c4",
+          "mapId": "02EC",
+          "mapVariant": 3,
+          "label": "EC-3",
+          "x": 124,
+          "y": 342
+        },
+        {
+          "id": "r16-c5",
+          "mapId": "02EB",
+          "mapVariant": 1,
+          "label": "EB-1",
+          "x": 124,
+          "y": 418
+        },
+        {
+          "id": "r16-c6",
+          "mapId": "02EC",
+          "mapVariant": 1,
+          "label": "EC-1",
+          "x": 48,
+          "y": 190
+        },
+        {
+          "id": "r16-c7",
+          "mapId": "02E8",
+          "mapVariant": 1,
+          "label": "E8-1",
+          "x": 48,
+          "y": 114
+        }
       ],
       "entries": [
         {
           "id": "r16-boot",
           "surfaceMapId": "0261",
           "routeCellId": "r16-c1",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 29.5,
+            "y": 40
+          },
           "x": 200,
           "y": 38
         },
@@ -1092,20 +3163,47 @@
           "id": "r16-kulon",
           "surfaceMapId": "0265",
           "routeCellId": "r16-c7",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 50,
+            "y": 50
+          },
           "x": 48,
           "y": 38
         }
       ],
       "edges": [
-        { "from": "r16-boot", "to": "r16-c1" },
-        { "from": "r16-c1", "to": "r16-c2" },
-        { "from": "r16-c2", "to": "r16-c3" },
-        { "from": "r16-c3", "to": "r16-c4" },
-        { "from": "r16-c4", "to": "r16-c5" },
-        { "from": "r16-c3", "to": "r16-c6" },
-        { "from": "r16-c6", "to": "r16-c7" },
-        { "from": "r16-kulon", "to": "r16-c7" }
+        {
+          "from": "r16-boot",
+          "to": "r16-c1"
+        },
+        {
+          "from": "r16-c1",
+          "to": "r16-c2"
+        },
+        {
+          "from": "r16-c2",
+          "to": "r16-c3"
+        },
+        {
+          "from": "r16-c3",
+          "to": "r16-c4"
+        },
+        {
+          "from": "r16-c4",
+          "to": "r16-c5"
+        },
+        {
+          "from": "r16-c3",
+          "to": "r16-c6"
+        },
+        {
+          "from": "r16-c6",
+          "to": "r16-c7"
+        },
+        {
+          "from": "r16-kulon",
+          "to": "r16-c7"
+        }
       ]
     },
     {
@@ -1113,23 +3211,78 @@
       "routeValue": 23,
       "labelKey": "circuitBoard.route.17",
       "enemies": {
-        "walking": ["108", "219"]
+        "walking": [
+          "108",
+          "219"
+        ]
       },
       "cells": [
-        { "id": "r17-c1", "mapId": "02E8", "mapVariant": 2, "label": "E8-2", "x": 200, "y": 114 },
-        { "id": "r17-c2", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 124, "y": 190 },
-        { "id": "r17-c3", "mapId": "02EB", "mapVariant": 1, "label": "EB-1", "x": 124, "y": 266 },
-        { "id": "r17-c4", "mapId": "02EC", "mapVariant": 3, "label": "EC-3", "x": 48, "y": 114 },
-        { "id": "r17-c5", "mapId": "02EC", "mapVariant": 2, "label": "EC-2", "x": 48, "y": 38 },
-        { "id": "r17-c6", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 48, "y": -38 },
-        { "id": "r17-c7", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 48, "y": -114 }
+        {
+          "id": "r17-c1",
+          "mapId": "02E8",
+          "mapVariant": 2,
+          "label": "E8-2",
+          "x": 200,
+          "y": 114
+        },
+        {
+          "id": "r17-c2",
+          "mapId": "02EE",
+          "mapVariant": 1,
+          "label": "EE-1",
+          "x": 124,
+          "y": 190
+        },
+        {
+          "id": "r17-c3",
+          "mapId": "02EB",
+          "mapVariant": 1,
+          "label": "EB-1",
+          "x": 124,
+          "y": 266
+        },
+        {
+          "id": "r17-c4",
+          "mapId": "02EC",
+          "mapVariant": 3,
+          "label": "EC-3",
+          "x": 48,
+          "y": 114
+        },
+        {
+          "id": "r17-c5",
+          "mapId": "02EC",
+          "mapVariant": 2,
+          "label": "EC-2",
+          "x": 48,
+          "y": 38
+        },
+        {
+          "id": "r17-c6",
+          "mapId": "02EC",
+          "mapVariant": 1,
+          "label": "EC-1",
+          "x": 48,
+          "y": -38
+        },
+        {
+          "id": "r17-c7",
+          "mapId": "02E8",
+          "mapVariant": 1,
+          "label": "E8-1",
+          "x": 48,
+          "y": -114
+        }
       ],
       "entries": [
         {
           "id": "r17-boot",
           "surfaceMapId": "02C9",
           "routeCellId": "r17-c1",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 29.5,
+            "y": 40
+          },
           "x": 200,
           "y": 38
         },
@@ -1137,20 +3290,47 @@
           "id": "r17-kulon",
           "surfaceMapId": "02CD",
           "routeCellId": "r17-c7",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 50,
+            "y": 50
+          },
           "x": 48,
           "y": -190
         }
       ],
       "edges": [
-        { "from": "r17-boot", "to": "r17-c1" },
-        { "from": "r17-c1", "to": "r17-c2" },
-        { "from": "r17-c2", "to": "r17-c3" },
-        { "from": "r17-c2", "to": "r17-c4" },
-        { "from": "r17-c4", "to": "r17-c5" },
-        { "from": "r17-c5", "to": "r17-c6" },
-        { "from": "r17-c6", "to": "r17-c7" },
-        { "from": "r17-kulon", "to": "r17-c7" }
+        {
+          "from": "r17-boot",
+          "to": "r17-c1"
+        },
+        {
+          "from": "r17-c1",
+          "to": "r17-c2"
+        },
+        {
+          "from": "r17-c2",
+          "to": "r17-c3"
+        },
+        {
+          "from": "r17-c2",
+          "to": "r17-c4"
+        },
+        {
+          "from": "r17-c4",
+          "to": "r17-c5"
+        },
+        {
+          "from": "r17-c5",
+          "to": "r17-c6"
+        },
+        {
+          "from": "r17-c6",
+          "to": "r17-c7"
+        },
+        {
+          "from": "r17-kulon",
+          "to": "r17-c7"
+        }
       ]
     },
     {
@@ -1158,25 +3338,51 @@
       "routeValue": 26,
       "labelKey": "circuitBoard.route.1A",
       "enemies": {
-        "walking": ["108", "219"]
+        "walking": [
+          "108",
+          "219"
+        ]
       },
       "cells": [
-        { "id": "r1A-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 114, "y": 114 },
-        { "id": "r1A-c2", "mapId": "02EB", "mapVariant": 1, "label": "EB-1", "x": 114, "y": 190 }
+        {
+          "id": "r1A-c1",
+          "mapId": "02E8",
+          "mapVariant": 1,
+          "label": "E8-1",
+          "x": 114,
+          "y": 114
+        },
+        {
+          "id": "r1A-c2",
+          "mapId": "02EB",
+          "mapVariant": 1,
+          "label": "EB-1",
+          "x": 114,
+          "y": 190
+        }
       ],
       "entries": [
         {
           "id": "r1A-jungle-grave",
           "surfaceMapId": "02A7",
           "routeCellId": "r1A-c1",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 29,
+            "y": 63
+          },
           "x": 114,
           "y": 38
         }
       ],
       "edges": [
-        { "from": "r1A-jungle-grave", "to": "r1A-c1" },
-        { "from": "r1A-c1", "to": "r1A-c2" }
+        {
+          "from": "r1A-jungle-grave",
+          "to": "r1A-c1"
+        },
+        {
+          "from": "r1A-c1",
+          "to": "r1A-c2"
+        }
       ]
     },
     {
@@ -1184,33 +3390,99 @@
       "routeValue": 14,
       "labelKey": "circuitBoard.route.0E",
       "enemies": {
-        "walking": ["207", "211"]
+        "walking": [
+          "207",
+          "211"
+        ]
       },
       "cells": [
-        { "id": "r0E-c1", "mapId": "02E9", "mapVariant": 1, "label": "E9-1", "x": 200, "y": 224 },
-        { "id": "r0E-c2", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 276, "y": 148 },
-        { "id": "r0E-c3", "mapId": "02EB", "mapVariant": 2, "label": "EB-2", "x": 352, "y": 224 },
-        { "id": "r0E-c4", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 200, "y": 72 },
-        { "id": "r0E-c5", "mapId": "02EA", "mapVariant": 1, "label": "EA-1", "x": 200, "y": -4 },
-        { "id": "r0E-c6", "mapId": "02EB", "mapVariant": 1, "label": "EB-1", "x": 124, "y": 148 }
+        {
+          "id": "r0E-c1",
+          "mapId": "02E9",
+          "mapVariant": 1,
+          "label": "E9-1",
+          "x": 200,
+          "y": 224
+        },
+        {
+          "id": "r0E-c2",
+          "mapId": "02ED",
+          "mapVariant": 2,
+          "label": "ED-2",
+          "x": 276,
+          "y": 148
+        },
+        {
+          "id": "r0E-c3",
+          "mapId": "02EB",
+          "mapVariant": 2,
+          "label": "EB-2",
+          "x": 352,
+          "y": 224
+        },
+        {
+          "id": "r0E-c4",
+          "mapId": "02ED",
+          "mapVariant": 1,
+          "label": "ED-1",
+          "x": 200,
+          "y": 72
+        },
+        {
+          "id": "r0E-c5",
+          "mapId": "02EA",
+          "mapVariant": 1,
+          "label": "EA-1",
+          "x": 200,
+          "y": -4
+        },
+        {
+          "id": "r0E-c6",
+          "mapId": "02EB",
+          "mapVariant": 1,
+          "label": "EB-1",
+          "x": 124,
+          "y": 148
+        }
       ],
       "entries": [
         {
           "id": "r0E-jungle-grave",
           "surfaceMapId": "023A",
           "routeCellId": "r0E-c1",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 29,
+            "y": 63
+          },
           "x": 200,
           "y": 300
         }
       ],
       "edges": [
-        { "from": "r0E-jungle-grave", "to": "r0E-c1" },
-        { "from": "r0E-c1", "to": "r0E-c2" },
-        { "from": "r0E-c2", "to": "r0E-c3" },
-        { "from": "r0E-c2", "to": "r0E-c4" },
-        { "from": "r0E-c4", "to": "r0E-c5" },
-        { "from": "r0E-c4", "to": "r0E-c6" }
+        {
+          "from": "r0E-jungle-grave",
+          "to": "r0E-c1"
+        },
+        {
+          "from": "r0E-c1",
+          "to": "r0E-c2"
+        },
+        {
+          "from": "r0E-c2",
+          "to": "r0E-c3"
+        },
+        {
+          "from": "r0E-c2",
+          "to": "r0E-c4"
+        },
+        {
+          "from": "r0E-c4",
+          "to": "r0E-c5"
+        },
+        {
+          "from": "r0E-c4",
+          "to": "r0E-c6"
+        }
       ]
     },
     {
@@ -1218,35 +3490,111 @@
       "routeValue": 24,
       "labelKey": "circuitBoard.route.18",
       "enemies": {
-        "walking": ["108", "219"]
+        "walking": [
+          "108",
+          "219"
+        ]
       },
       "cells": [
-        { "id": "r18-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 114, "y": 114 },
-        { "id": "r18-c2", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 114, "y": 190 },
-        { "id": "r18-c3", "mapId": "02EC", "mapVariant": 2, "label": "EC-2", "x": 114, "y": 266 },
-        { "id": "r18-c4", "mapId": "02EC", "mapVariant": 3, "label": "EC-3", "x": 114, "y": 342 },
-        { "id": "r18-c5", "mapId": "02EC", "mapVariant": 4, "label": "EC-4", "x": 114, "y": 418 },
-        { "id": "r18-c6", "mapId": "02EC", "mapVariant": 5, "label": "EC-5", "x": 114, "y": 494 },
-        { "id": "r18-c7", "mapId": "02EB", "mapVariant": 1, "label": "EB-1", "x": 114, "y": 570 }
+        {
+          "id": "r18-c1",
+          "mapId": "02E8",
+          "mapVariant": 1,
+          "label": "E8-1",
+          "x": 114,
+          "y": 114
+        },
+        {
+          "id": "r18-c2",
+          "mapId": "02EC",
+          "mapVariant": 1,
+          "label": "EC-1",
+          "x": 114,
+          "y": 190
+        },
+        {
+          "id": "r18-c3",
+          "mapId": "02EC",
+          "mapVariant": 2,
+          "label": "EC-2",
+          "x": 114,
+          "y": 266
+        },
+        {
+          "id": "r18-c4",
+          "mapId": "02EC",
+          "mapVariant": 3,
+          "label": "EC-3",
+          "x": 114,
+          "y": 342
+        },
+        {
+          "id": "r18-c5",
+          "mapId": "02EC",
+          "mapVariant": 4,
+          "label": "EC-4",
+          "x": 114,
+          "y": 418
+        },
+        {
+          "id": "r18-c6",
+          "mapId": "02EC",
+          "mapVariant": 5,
+          "label": "EC-5",
+          "x": 114,
+          "y": 494
+        },
+        {
+          "id": "r18-c7",
+          "mapId": "02EB",
+          "mapVariant": 1,
+          "label": "EB-1",
+          "x": 114,
+          "y": 570
+        }
       ],
       "entries": [
         {
           "id": "r18-freeze",
           "surfaceMapId": "02CC",
           "routeCellId": "r18-c1",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 66,
+            "y": 16
+          },
           "x": 114,
           "y": 38
         }
       ],
       "edges": [
-        { "from": "r18-freeze", "to": "r18-c1" },
-        { "from": "r18-c1", "to": "r18-c2" },
-        { "from": "r18-c2", "to": "r18-c3" },
-        { "from": "r18-c3", "to": "r18-c4" },
-        { "from": "r18-c4", "to": "r18-c5" },
-        { "from": "r18-c5", "to": "r18-c6" },
-        { "from": "r18-c6", "to": "r18-c7" }
+        {
+          "from": "r18-freeze",
+          "to": "r18-c1"
+        },
+        {
+          "from": "r18-c1",
+          "to": "r18-c2"
+        },
+        {
+          "from": "r18-c2",
+          "to": "r18-c3"
+        },
+        {
+          "from": "r18-c3",
+          "to": "r18-c4"
+        },
+        {
+          "from": "r18-c4",
+          "to": "r18-c5"
+        },
+        {
+          "from": "r18-c5",
+          "to": "r18-c6"
+        },
+        {
+          "from": "r18-c6",
+          "to": "r18-c7"
+        }
       ]
     },
     {
@@ -1254,27 +3602,63 @@
       "routeValue": 18,
       "labelKey": "circuitBoard.route.12",
       "enemies": {
-        "walking": ["108", "219"]
+        "walking": [
+          "108",
+          "219"
+        ]
       },
       "cells": [
-        { "id": "r12-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 114, "y": 114 },
-        { "id": "r12-c2", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 114, "y": 190 },
-        { "id": "r12-c3", "mapId": "02EB", "mapVariant": 1, "label": "EB-1", "x": 114, "y": 266 }
+        {
+          "id": "r12-c1",
+          "mapId": "02E8",
+          "mapVariant": 1,
+          "label": "E8-1",
+          "x": 114,
+          "y": 114
+        },
+        {
+          "id": "r12-c2",
+          "mapId": "02EC",
+          "mapVariant": 1,
+          "label": "EC-1",
+          "x": 114,
+          "y": 190
+        },
+        {
+          "id": "r12-c3",
+          "mapId": "02EB",
+          "mapVariant": 1,
+          "label": "EB-1",
+          "x": 114,
+          "y": 266
+        }
       ],
       "entries": [
         {
           "id": "r12-badland",
           "surfaceMapId": "02B4",
           "routeCellId": "r12-c1",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 61,
+            "y": 71
+          },
           "x": 114,
           "y": 38
         }
       ],
       "edges": [
-        { "from": "r12-badland", "to": "r12-c1" },
-        { "from": "r12-c1", "to": "r12-c2" },
-        { "from": "r12-c2", "to": "r12-c3" }
+        {
+          "from": "r12-badland",
+          "to": "r12-c1"
+        },
+        {
+          "from": "r12-c1",
+          "to": "r12-c2"
+        },
+        {
+          "from": "r12-c2",
+          "to": "r12-c3"
+        }
       ]
     },
     {
@@ -1282,33 +3666,99 @@
       "routeValue": 16,
       "labelKey": "circuitBoard.route.10",
       "enemies": {
-        "walking": ["207", "211"]
+        "walking": [
+          "207",
+          "211"
+        ]
       },
       "cells": [
-        { "id": "r10-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 200, "y": 126 },
-        { "id": "r10-c2", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 124, "y": 202 },
-        { "id": "r10-c3", "mapId": "02EA", "mapVariant": 1, "label": "EA-1", "x": 48, "y": 126 },
-        { "id": "r10-c4", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 124, "y": 278 },
-        { "id": "r10-c5", "mapId": "02EB", "mapVariant": 2, "label": "EB-2", "x": 200, "y": 354 },
-        { "id": "r10-c6", "mapId": "02EB", "mapVariant": 1, "label": "EB-1", "x": 48, "y": 354 }
+        {
+          "id": "r10-c1",
+          "mapId": "02E8",
+          "mapVariant": 1,
+          "label": "E8-1",
+          "x": 200,
+          "y": 126
+        },
+        {
+          "id": "r10-c2",
+          "mapId": "02EE",
+          "mapVariant": 1,
+          "label": "EE-1",
+          "x": 124,
+          "y": 202
+        },
+        {
+          "id": "r10-c3",
+          "mapId": "02EA",
+          "mapVariant": 1,
+          "label": "EA-1",
+          "x": 48,
+          "y": 126
+        },
+        {
+          "id": "r10-c4",
+          "mapId": "02ED",
+          "mapVariant": 1,
+          "label": "ED-1",
+          "x": 124,
+          "y": 278
+        },
+        {
+          "id": "r10-c5",
+          "mapId": "02EB",
+          "mapVariant": 2,
+          "label": "EB-2",
+          "x": 200,
+          "y": 354
+        },
+        {
+          "id": "r10-c6",
+          "mapId": "02EB",
+          "mapVariant": 1,
+          "label": "EB-1",
+          "x": 48,
+          "y": 354
+        }
       ],
       "entries": [
         {
           "id": "r10-bullet",
           "surfaceMapId": "024C",
           "routeCellId": "r10-c1",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 66.5,
+            "y": 32.5
+          },
           "x": 200,
           "y": 50
         }
       ],
       "edges": [
-        { "from": "r10-bullet", "to": "r10-c1" },
-        { "from": "r10-c1", "to": "r10-c2" },
-        { "from": "r10-c2", "to": "r10-c3" },
-        { "from": "r10-c2", "to": "r10-c4" },
-        { "from": "r10-c4", "to": "r10-c5" },
-        { "from": "r10-c4", "to": "r10-c6" }
+        {
+          "from": "r10-bullet",
+          "to": "r10-c1"
+        },
+        {
+          "from": "r10-c1",
+          "to": "r10-c2"
+        },
+        {
+          "from": "r10-c2",
+          "to": "r10-c3"
+        },
+        {
+          "from": "r10-c2",
+          "to": "r10-c4"
+        },
+        {
+          "from": "r10-c4",
+          "to": "r10-c5"
+        },
+        {
+          "from": "r10-c4",
+          "to": "r10-c6"
+        }
       ]
     },
     {
@@ -1316,33 +3766,99 @@
       "routeValue": 27,
       "labelKey": "circuitBoard.route.1B",
       "enemies": {
-        "walking": ["207", "211"]
+        "walking": [
+          "207",
+          "211"
+        ]
       },
       "cells": [
-        { "id": "r1B-c1", "mapId": "02E9", "mapVariant": 1, "label": "E9-1", "x": 200, "y": 224 },
-        { "id": "r1B-c2", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 276, "y": 148 },
-        { "id": "r1B-c3", "mapId": "02EB", "mapVariant": 2, "label": "EB-2", "x": 352, "y": 224 },
-        { "id": "r1B-c4", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 200, "y": 72 },
-        { "id": "r1B-c5", "mapId": "02EB", "mapVariant": 1, "label": "EB-1", "x": 124, "y": 148 },
-        { "id": "r1B-c6", "mapId": "02EA", "mapVariant": 1, "label": "EA-1", "x": 200, "y": -4 }
+        {
+          "id": "r1B-c1",
+          "mapId": "02E9",
+          "mapVariant": 1,
+          "label": "E9-1",
+          "x": 200,
+          "y": 224
+        },
+        {
+          "id": "r1B-c2",
+          "mapId": "02ED",
+          "mapVariant": 2,
+          "label": "ED-2",
+          "x": 276,
+          "y": 148
+        },
+        {
+          "id": "r1B-c3",
+          "mapId": "02EB",
+          "mapVariant": 2,
+          "label": "EB-2",
+          "x": 352,
+          "y": 224
+        },
+        {
+          "id": "r1B-c4",
+          "mapId": "02ED",
+          "mapVariant": 1,
+          "label": "ED-1",
+          "x": 200,
+          "y": 72
+        },
+        {
+          "id": "r1B-c5",
+          "mapId": "02EB",
+          "mapVariant": 1,
+          "label": "EB-1",
+          "x": 124,
+          "y": 148
+        },
+        {
+          "id": "r1B-c6",
+          "mapId": "02EA",
+          "mapVariant": 1,
+          "label": "EA-1",
+          "x": 200,
+          "y": -4
+        }
       ],
       "entries": [
         {
           "id": "r1B-noise",
           "surfaceMapId": "0248",
           "routeCellId": "r1B-c1",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 40.5,
+            "y": 22
+          },
           "x": 200,
           "y": 300
         }
       ],
       "edges": [
-        { "from": "r1B-noise", "to": "r1B-c1" },
-        { "from": "r1B-c1", "to": "r1B-c2" },
-        { "from": "r1B-c2", "to": "r1B-c3" },
-        { "from": "r1B-c2", "to": "r1B-c4" },
-        { "from": "r1B-c4", "to": "r1B-c5" },
-        { "from": "r1B-c4", "to": "r1B-c6" }
+        {
+          "from": "r1B-noise",
+          "to": "r1B-c1"
+        },
+        {
+          "from": "r1B-c1",
+          "to": "r1B-c2"
+        },
+        {
+          "from": "r1B-c2",
+          "to": "r1B-c3"
+        },
+        {
+          "from": "r1B-c2",
+          "to": "r1B-c4"
+        },
+        {
+          "from": "r1B-c4",
+          "to": "r1B-c5"
+        },
+        {
+          "from": "r1B-c4",
+          "to": "r1B-c6"
+        }
       ]
     },
     {
@@ -1350,33 +3866,99 @@
       "routeValue": 25,
       "labelKey": "circuitBoard.route.19",
       "enemies": {
-        "walking": ["108", "219"]
+        "walking": [
+          "108",
+          "219"
+        ]
       },
       "cells": [
-        { "id": "r19-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 48, "y": 126 },
-        { "id": "r19-c2", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 124, "y": 202 },
-        { "id": "r19-c3", "mapId": "02EA", "mapVariant": 1, "label": "EA-1", "x": 200, "y": 126 },
-        { "id": "r19-c4", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 124, "y": 278 },
-        { "id": "r19-c5", "mapId": "02EB", "mapVariant": 1, "label": "EB-1", "x": 48, "y": 354 },
-        { "id": "r19-c6", "mapId": "02EB", "mapVariant": 2, "label": "EB-2", "x": 200, "y": 354 }
+        {
+          "id": "r19-c1",
+          "mapId": "02E8",
+          "mapVariant": 1,
+          "label": "E8-1",
+          "x": 48,
+          "y": 126
+        },
+        {
+          "id": "r19-c2",
+          "mapId": "02EE",
+          "mapVariant": 1,
+          "label": "EE-1",
+          "x": 124,
+          "y": 202
+        },
+        {
+          "id": "r19-c3",
+          "mapId": "02EA",
+          "mapVariant": 1,
+          "label": "EA-1",
+          "x": 200,
+          "y": 126
+        },
+        {
+          "id": "r19-c4",
+          "mapId": "02ED",
+          "mapVariant": 1,
+          "label": "ED-1",
+          "x": 124,
+          "y": 278
+        },
+        {
+          "id": "r19-c5",
+          "mapId": "02EB",
+          "mapVariant": 1,
+          "label": "EB-1",
+          "x": 48,
+          "y": 354
+        },
+        {
+          "id": "r19-c6",
+          "mapId": "02EB",
+          "mapVariant": 2,
+          "label": "EB-2",
+          "x": 200,
+          "y": 354
+        }
       ],
       "entries": [
         {
           "id": "r19-bullet-amaterasu",
           "surfaceMapId": "02B6",
           "routeCellId": "r19-c1",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 66.5,
+            "y": 32.5
+          },
           "x": 48,
           "y": 50
         }
       ],
       "edges": [
-        { "from": "r19-bullet-amaterasu", "to": "r19-c1" },
-        { "from": "r19-c1", "to": "r19-c2" },
-        { "from": "r19-c2", "to": "r19-c3" },
-        { "from": "r19-c2", "to": "r19-c4" },
-        { "from": "r19-c4", "to": "r19-c5" },
-        { "from": "r19-c4", "to": "r19-c6" }
+        {
+          "from": "r19-bullet-amaterasu",
+          "to": "r19-c1"
+        },
+        {
+          "from": "r19-c1",
+          "to": "r19-c2"
+        },
+        {
+          "from": "r19-c2",
+          "to": "r19-c3"
+        },
+        {
+          "from": "r19-c2",
+          "to": "r19-c4"
+        },
+        {
+          "from": "r19-c4",
+          "to": "r19-c5"
+        },
+        {
+          "from": "r19-c4",
+          "to": "r19-c6"
+        }
       ]
     },
     {
@@ -1384,49 +3966,195 @@
       "routeValue": 28,
       "labelKey": "circuitBoard.route.1C",
       "enemies": {
-        "walking": ["108", "219"]
+        "walking": [
+          "108",
+          "219"
+        ]
       },
       "cells": [
-        { "id": "r1C-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 276, "y": 114 },
-        { "id": "r1C-c2", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 276, "y": 190 },
-        { "id": "r1C-c3", "mapId": "02EC", "mapVariant": 3, "label": "EC-3", "x": 200, "y": 266 },
-        { "id": "r1C-c4", "mapId": "02EB", "mapVariant": 1, "label": "EB-1", "x": 200, "y": 342 },
-        { "id": "r1C-c5", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 352, "y": 266 },
-        { "id": "r1C-c6", "mapId": "02EC", "mapVariant": 4, "label": "EC-4", "x": 352, "y": 342 },
-        { "id": "r1C-c7", "mapId": "02EB", "mapVariant": 2, "label": "EB-2", "x": 352, "y": 418 },
-        { "id": "r1C-c8", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 428, "y": 190 },
-        { "id": "r1C-c9", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 428, "y": 114 },
-        { "id": "r1C-c10", "mapId": "02EA", "mapVariant": 1, "label": "EA-1", "x": 428, "y": 38 },
-        { "id": "r1C-c11", "mapId": "02EE", "mapVariant": 2, "label": "EE-2", "x": 504, "y": 266 },
-        { "id": "r1C-c12", "mapId": "02EB", "mapVariant": 3, "label": "EB-3", "x": 504, "y": 342 },
-        { "id": "r1C-c13", "mapId": "02EC", "mapVariant": 2, "label": "EC-2", "x": 580, "y": 190 },
-        { "id": "r1C-c14", "mapId": "02EA", "mapVariant": 2, "label": "EA-2", "x": 580, "y": 114 }
+        {
+          "id": "r1C-c1",
+          "mapId": "02E8",
+          "mapVariant": 1,
+          "label": "E8-1",
+          "x": 276,
+          "y": 114
+        },
+        {
+          "id": "r1C-c2",
+          "mapId": "02ED",
+          "mapVariant": 1,
+          "label": "ED-1",
+          "x": 276,
+          "y": 190
+        },
+        {
+          "id": "r1C-c3",
+          "mapId": "02EC",
+          "mapVariant": 3,
+          "label": "EC-3",
+          "x": 200,
+          "y": 266
+        },
+        {
+          "id": "r1C-c4",
+          "mapId": "02EB",
+          "mapVariant": 1,
+          "label": "EB-1",
+          "x": 200,
+          "y": 342
+        },
+        {
+          "id": "r1C-c5",
+          "mapId": "02EE",
+          "mapVariant": 1,
+          "label": "EE-1",
+          "x": 352,
+          "y": 266
+        },
+        {
+          "id": "r1C-c6",
+          "mapId": "02EC",
+          "mapVariant": 4,
+          "label": "EC-4",
+          "x": 352,
+          "y": 342
+        },
+        {
+          "id": "r1C-c7",
+          "mapId": "02EB",
+          "mapVariant": 2,
+          "label": "EB-2",
+          "x": 352,
+          "y": 418
+        },
+        {
+          "id": "r1C-c8",
+          "mapId": "02ED",
+          "mapVariant": 2,
+          "label": "ED-2",
+          "x": 428,
+          "y": 190
+        },
+        {
+          "id": "r1C-c9",
+          "mapId": "02EC",
+          "mapVariant": 1,
+          "label": "EC-1",
+          "x": 428,
+          "y": 114
+        },
+        {
+          "id": "r1C-c10",
+          "mapId": "02EA",
+          "mapVariant": 1,
+          "label": "EA-1",
+          "x": 428,
+          "y": 38
+        },
+        {
+          "id": "r1C-c11",
+          "mapId": "02EE",
+          "mapVariant": 2,
+          "label": "EE-2",
+          "x": 504,
+          "y": 266
+        },
+        {
+          "id": "r1C-c12",
+          "mapId": "02EB",
+          "mapVariant": 3,
+          "label": "EB-3",
+          "x": 504,
+          "y": 342
+        },
+        {
+          "id": "r1C-c13",
+          "mapId": "02EC",
+          "mapVariant": 2,
+          "label": "EC-2",
+          "x": 580,
+          "y": 190
+        },
+        {
+          "id": "r1C-c14",
+          "mapId": "02EA",
+          "mapVariant": 2,
+          "label": "EA-2",
+          "x": 580,
+          "y": 114
+        }
       ],
       "entries": [
         {
           "id": "r1C-central",
           "surfaceMapId": "028C",
           "routeCellId": "r1C-c1",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 39.5,
+            "y": 40
+          },
           "x": 276,
           "y": 38
         }
       ],
       "edges": [
-        { "from": "r1C-central", "to": "r1C-c1" },
-        { "from": "r1C-c1", "to": "r1C-c2" },
-        { "from": "r1C-c2", "to": "r1C-c3" },
-        { "from": "r1C-c3", "to": "r1C-c4" },
-        { "from": "r1C-c2", "to": "r1C-c5" },
-        { "from": "r1C-c5", "to": "r1C-c6" },
-        { "from": "r1C-c6", "to": "r1C-c7" },
-        { "from": "r1C-c5", "to": "r1C-c8" },
-        { "from": "r1C-c8", "to": "r1C-c9" },
-        { "from": "r1C-c9", "to": "r1C-c10" },
-        { "from": "r1C-c8", "to": "r1C-c11" },
-        { "from": "r1C-c11", "to": "r1C-c12" },
-        { "from": "r1C-c11", "to": "r1C-c13" },
-        { "from": "r1C-c13", "to": "r1C-c14" }
+        {
+          "from": "r1C-central",
+          "to": "r1C-c1"
+        },
+        {
+          "from": "r1C-c1",
+          "to": "r1C-c2"
+        },
+        {
+          "from": "r1C-c2",
+          "to": "r1C-c3"
+        },
+        {
+          "from": "r1C-c3",
+          "to": "r1C-c4"
+        },
+        {
+          "from": "r1C-c2",
+          "to": "r1C-c5"
+        },
+        {
+          "from": "r1C-c5",
+          "to": "r1C-c6"
+        },
+        {
+          "from": "r1C-c6",
+          "to": "r1C-c7"
+        },
+        {
+          "from": "r1C-c5",
+          "to": "r1C-c8"
+        },
+        {
+          "from": "r1C-c8",
+          "to": "r1C-c9"
+        },
+        {
+          "from": "r1C-c9",
+          "to": "r1C-c10"
+        },
+        {
+          "from": "r1C-c8",
+          "to": "r1C-c11"
+        },
+        {
+          "from": "r1C-c11",
+          "to": "r1C-c12"
+        },
+        {
+          "from": "r1C-c11",
+          "to": "r1C-c13"
+        },
+        {
+          "from": "r1C-c13",
+          "to": "r1C-c14"
+        }
       ]
     },
     {
@@ -1434,41 +4162,147 @@
       "routeValue": 29,
       "labelKey": "circuitBoard.route.1D",
       "enemies": {
-        "walking": ["108", "219"]
+        "walking": [
+          "108",
+          "219"
+        ]
       },
       "cells": [
-        { "id": "r1D-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 200, "y": 114 },
-        { "id": "r1D-c2", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 200, "y": 190 },
-        { "id": "r1D-c3", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 276, "y": 266 },
-        { "id": "r1D-c4", "mapId": "02EC", "mapVariant": 2, "label": "EC-2", "x": 352, "y": 190 },
-        { "id": "r1D-c5", "mapId": "02EA", "mapVariant": 1, "label": "EA-1", "x": 352, "y": 114 },
-        { "id": "r1D-c6", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 276, "y": 342 },
-        { "id": "r1D-c7", "mapId": "02EB", "mapVariant": 1, "label": "EB-1", "x": 200, "y": 418 },
-        { "id": "r1D-c8", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 352, "y": 418 },
-        { "id": "r1D-c9", "mapId": "02EB", "mapVariant": 2, "label": "EB-2", "x": 276, "y": 494 },
-        { "id": "r1D-c10", "mapId": "02EB", "mapVariant": 3, "label": "EB-3", "x": 428, "y": 494 }
+        {
+          "id": "r1D-c1",
+          "mapId": "02E8",
+          "mapVariant": 1,
+          "label": "E8-1",
+          "x": 200,
+          "y": 114
+        },
+        {
+          "id": "r1D-c2",
+          "mapId": "02EC",
+          "mapVariant": 1,
+          "label": "EC-1",
+          "x": 200,
+          "y": 190
+        },
+        {
+          "id": "r1D-c3",
+          "mapId": "02EE",
+          "mapVariant": 1,
+          "label": "EE-1",
+          "x": 276,
+          "y": 266
+        },
+        {
+          "id": "r1D-c4",
+          "mapId": "02EC",
+          "mapVariant": 2,
+          "label": "EC-2",
+          "x": 352,
+          "y": 190
+        },
+        {
+          "id": "r1D-c5",
+          "mapId": "02EA",
+          "mapVariant": 1,
+          "label": "EA-1",
+          "x": 352,
+          "y": 114
+        },
+        {
+          "id": "r1D-c6",
+          "mapId": "02ED",
+          "mapVariant": 1,
+          "label": "ED-1",
+          "x": 276,
+          "y": 342
+        },
+        {
+          "id": "r1D-c7",
+          "mapId": "02EB",
+          "mapVariant": 1,
+          "label": "EB-1",
+          "x": 200,
+          "y": 418
+        },
+        {
+          "id": "r1D-c8",
+          "mapId": "02ED",
+          "mapVariant": 2,
+          "label": "ED-2",
+          "x": 352,
+          "y": 418
+        },
+        {
+          "id": "r1D-c9",
+          "mapId": "02EB",
+          "mapVariant": 2,
+          "label": "EB-2",
+          "x": 276,
+          "y": 494
+        },
+        {
+          "id": "r1D-c10",
+          "mapId": "02EB",
+          "mapVariant": 3,
+          "label": "EB-3",
+          "x": 428,
+          "y": 494
+        }
       ],
       "entries": [
         {
           "id": "r1D-plug",
           "surfaceMapId": "028F",
           "routeCellId": "r1D-c1",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 71.5,
+            "y": 61
+          },
           "x": 200,
           "y": 38
         }
       ],
       "edges": [
-        { "from": "r1D-plug", "to": "r1D-c1" },
-        { "from": "r1D-c1", "to": "r1D-c2" },
-        { "from": "r1D-c2", "to": "r1D-c3" },
-        { "from": "r1D-c3", "to": "r1D-c4" },
-        { "from": "r1D-c4", "to": "r1D-c5" },
-        { "from": "r1D-c3", "to": "r1D-c6" },
-        { "from": "r1D-c6", "to": "r1D-c7" },
-        { "from": "r1D-c6", "to": "r1D-c8" },
-        { "from": "r1D-c8", "to": "r1D-c9" },
-        { "from": "r1D-c8", "to": "r1D-c10" }
+        {
+          "from": "r1D-plug",
+          "to": "r1D-c1"
+        },
+        {
+          "from": "r1D-c1",
+          "to": "r1D-c2"
+        },
+        {
+          "from": "r1D-c2",
+          "to": "r1D-c3"
+        },
+        {
+          "from": "r1D-c3",
+          "to": "r1D-c4"
+        },
+        {
+          "from": "r1D-c4",
+          "to": "r1D-c5"
+        },
+        {
+          "from": "r1D-c3",
+          "to": "r1D-c6"
+        },
+        {
+          "from": "r1D-c6",
+          "to": "r1D-c7"
+        },
+        {
+          "from": "r1D-c6",
+          "to": "r1D-c8"
+        },
+        {
+          "from": "r1D-c8",
+          "to": "r1D-c9"
+        },
+        {
+          "from": "r1D-c8",
+          "to": "r1D-c10"
+        }
       ]
     },
     {
@@ -1476,75 +4310,351 @@
       "routeValue": 20,
       "labelKey": "circuitBoard.route.14",
       "enemies": {
-        "walking": ["108", "219"]
+        "walking": [
+          "108",
+          "219"
+        ]
       },
       "cells": [
-        { "id": "r14-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 276, "y": 114 },
-        { "id": "r14-c2", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 200, "y": 190 },
-        { "id": "r14-c3", "mapId": "02EA", "mapVariant": 1, "label": "EA-1", "x": 124, "y": 114 },
-        { "id": "r14-c4", "mapId": "02EC", "mapVariant": 2, "label": "EC-2", "x": 200, "y": 266 },
-        { "id": "r14-c5", "mapId": "02EE", "mapVariant": 2, "label": "EE-2", "x": 124, "y": 342 },
-        { "id": "r14-c6", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 48, "y": 266 },
-        { "id": "r14-c7", "mapId": "02EA", "mapVariant": 2, "label": "EA-2", "x": 48, "y": 190 },
-        { "id": "r14-c8", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 124, "y": 418 },
-        { "id": "r14-c9", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 200, "y": 494 },
-        { "id": "r14-c10", "mapId": "02EB", "mapVariant": 1, "label": "EB-1", "x": 124, "y": 570 },
-        { "id": "r14-c11", "mapId": "02EC", "mapVariant": 4, "label": "EC-4", "x": 276, "y": 570 },
-        { "id": "r14-c12", "mapId": "02ED", "mapVariant": 4, "label": "ED-4", "x": 276, "y": 646 },
-        { "id": "r14-c13", "mapId": "02EB", "mapVariant": 3, "label": "EB-3", "x": 200, "y": 722 },
-        { "id": "r14-c14", "mapId": "02EC", "mapVariant": 6, "label": "EC-6", "x": 352, "y": 722 },
-        { "id": "r14-c15", "mapId": "02EB", "mapVariant": 4, "label": "EB-4", "x": 352, "y": 798 },
-        { "id": "r14-c16", "mapId": "02EC", "mapVariant": 3, "label": "EC-3", "x": 48, "y": 494 },
-        { "id": "r14-c17", "mapId": "02ED", "mapVariant": 3, "label": "ED-3", "x": 48, "y": 570 },
-        { "id": "r14-c18", "mapId": "02EB", "mapVariant": 2, "label": "EB-2", "x": -28, "y": 646 },
-        { "id": "r14-c19", "mapId": "02EC", "mapVariant": 5, "label": "EC-5", "x": 124, "y": 646 },
-        { "id": "r14-c20", "mapId": "02ED", "mapVariant": 5, "label": "ED-5", "x": 124, "y": 722 },
-        { "id": "r14-c21", "mapId": "02EC", "mapVariant": 8, "label": "EC-8", "x": 200, "y": 798 },
-        { "id": "r14-c22", "mapId": "02EB", "mapVariant": 5, "label": "EB-5", "x": 200, "y": 874 },
-        { "id": "r14-c23", "mapId": "02EC", "mapVariant": 7, "label": "EC-7", "x": 48, "y": 798 },
-        { "id": "r14-c24", "mapId": "02ED", "mapVariant": 6, "label": "ED-6", "x": 48, "y": 874 },
-        { "id": "r14-c25", "mapId": "02EB", "mapVariant": 7, "label": "EB-7", "x": 124, "y": 950 },
-        { "id": "r14-c26", "mapId": "02EC", "mapVariant": 9, "label": "EC-9", "x": -28, "y": 950 },
-        { "id": "r14-c27", "mapId": "02EB", "mapVariant": 6, "label": "EB-6", "x": -28, "y": 1026 }
+        {
+          "id": "r14-c1",
+          "mapId": "02E8",
+          "mapVariant": 1,
+          "label": "E8-1",
+          "x": 276,
+          "y": 114
+        },
+        {
+          "id": "r14-c2",
+          "mapId": "02EE",
+          "mapVariant": 1,
+          "label": "EE-1",
+          "x": 200,
+          "y": 190
+        },
+        {
+          "id": "r14-c3",
+          "mapId": "02EA",
+          "mapVariant": 1,
+          "label": "EA-1",
+          "x": 124,
+          "y": 114
+        },
+        {
+          "id": "r14-c4",
+          "mapId": "02EC",
+          "mapVariant": 2,
+          "label": "EC-2",
+          "x": 200,
+          "y": 266
+        },
+        {
+          "id": "r14-c5",
+          "mapId": "02EE",
+          "mapVariant": 2,
+          "label": "EE-2",
+          "x": 124,
+          "y": 342
+        },
+        {
+          "id": "r14-c6",
+          "mapId": "02EC",
+          "mapVariant": 1,
+          "label": "EC-1",
+          "x": 48,
+          "y": 266
+        },
+        {
+          "id": "r14-c7",
+          "mapId": "02EA",
+          "mapVariant": 2,
+          "label": "EA-2",
+          "x": 48,
+          "y": 190
+        },
+        {
+          "id": "r14-c8",
+          "mapId": "02ED",
+          "mapVariant": 1,
+          "label": "ED-1",
+          "x": 124,
+          "y": 418
+        },
+        {
+          "id": "r14-c9",
+          "mapId": "02ED",
+          "mapVariant": 2,
+          "label": "ED-2",
+          "x": 200,
+          "y": 494
+        },
+        {
+          "id": "r14-c10",
+          "mapId": "02EB",
+          "mapVariant": 1,
+          "label": "EB-1",
+          "x": 124,
+          "y": 570
+        },
+        {
+          "id": "r14-c11",
+          "mapId": "02EC",
+          "mapVariant": 4,
+          "label": "EC-4",
+          "x": 276,
+          "y": 570
+        },
+        {
+          "id": "r14-c12",
+          "mapId": "02ED",
+          "mapVariant": 4,
+          "label": "ED-4",
+          "x": 276,
+          "y": 646
+        },
+        {
+          "id": "r14-c13",
+          "mapId": "02EB",
+          "mapVariant": 3,
+          "label": "EB-3",
+          "x": 200,
+          "y": 722
+        },
+        {
+          "id": "r14-c14",
+          "mapId": "02EC",
+          "mapVariant": 6,
+          "label": "EC-6",
+          "x": 352,
+          "y": 722
+        },
+        {
+          "id": "r14-c15",
+          "mapId": "02EB",
+          "mapVariant": 4,
+          "label": "EB-4",
+          "x": 352,
+          "y": 798
+        },
+        {
+          "id": "r14-c16",
+          "mapId": "02EC",
+          "mapVariant": 3,
+          "label": "EC-3",
+          "x": 48,
+          "y": 494
+        },
+        {
+          "id": "r14-c17",
+          "mapId": "02ED",
+          "mapVariant": 3,
+          "label": "ED-3",
+          "x": 48,
+          "y": 570
+        },
+        {
+          "id": "r14-c18",
+          "mapId": "02EB",
+          "mapVariant": 2,
+          "label": "EB-2",
+          "x": -28,
+          "y": 646
+        },
+        {
+          "id": "r14-c19",
+          "mapId": "02EC",
+          "mapVariant": 5,
+          "label": "EC-5",
+          "x": 124,
+          "y": 646
+        },
+        {
+          "id": "r14-c20",
+          "mapId": "02ED",
+          "mapVariant": 5,
+          "label": "ED-5",
+          "x": 124,
+          "y": 722
+        },
+        {
+          "id": "r14-c21",
+          "mapId": "02EC",
+          "mapVariant": 8,
+          "label": "EC-8",
+          "x": 200,
+          "y": 798
+        },
+        {
+          "id": "r14-c22",
+          "mapId": "02EB",
+          "mapVariant": 5,
+          "label": "EB-5",
+          "x": 200,
+          "y": 874
+        },
+        {
+          "id": "r14-c23",
+          "mapId": "02EC",
+          "mapVariant": 7,
+          "label": "EC-7",
+          "x": 48,
+          "y": 798
+        },
+        {
+          "id": "r14-c24",
+          "mapId": "02ED",
+          "mapVariant": 6,
+          "label": "ED-6",
+          "x": 48,
+          "y": 874
+        },
+        {
+          "id": "r14-c25",
+          "mapId": "02EB",
+          "mapVariant": 7,
+          "label": "EB-7",
+          "x": 124,
+          "y": 950
+        },
+        {
+          "id": "r14-c26",
+          "mapId": "02EC",
+          "mapVariant": 9,
+          "label": "EC-9",
+          "x": -28,
+          "y": 950
+        },
+        {
+          "id": "r14-c27",
+          "mapId": "02EB",
+          "mapVariant": 6,
+          "label": "EB-6",
+          "x": -28,
+          "y": 1026
+        }
       ],
       "entries": [
         {
           "id": "r14-snow",
           "surfaceMapId": "02CA",
           "routeCellId": "r14-c1",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 17,
+            "y": 19
+          },
           "x": 276,
           "y": 38
         }
       ],
       "edges": [
-        { "from": "r14-snow", "to": "r14-c1" },
-        { "from": "r14-c1", "to": "r14-c2" },
-        { "from": "r14-c2", "to": "r14-c3" },
-        { "from": "r14-c2", "to": "r14-c4" },
-        { "from": "r14-c4", "to": "r14-c5" },
-        { "from": "r14-c5", "to": "r14-c6" },
-        { "from": "r14-c6", "to": "r14-c7" },
-        { "from": "r14-c5", "to": "r14-c8" },
-        { "from": "r14-c8", "to": "r14-c9" },
-        { "from": "r14-c9", "to": "r14-c10" },
-        { "from": "r14-c9", "to": "r14-c11" },
-        { "from": "r14-c11", "to": "r14-c12" },
-        { "from": "r14-c12", "to": "r14-c13" },
-        { "from": "r14-c12", "to": "r14-c14" },
-        { "from": "r14-c14", "to": "r14-c15" },
-        { "from": "r14-c8", "to": "r14-c16" },
-        { "from": "r14-c16", "to": "r14-c17" },
-        { "from": "r14-c17", "to": "r14-c18" },
-        { "from": "r14-c17", "to": "r14-c19" },
-        { "from": "r14-c19", "to": "r14-c20" },
-        { "from": "r14-c20", "to": "r14-c21" },
-        { "from": "r14-c21", "to": "r14-c22" },
-        { "from": "r14-c20", "to": "r14-c23" },
-        { "from": "r14-c23", "to": "r14-c24" },
-        { "from": "r14-c24", "to": "r14-c25" },
-        { "from": "r14-c24", "to": "r14-c26" },
-        { "from": "r14-c26", "to": "r14-c27" }
+        {
+          "from": "r14-snow",
+          "to": "r14-c1"
+        },
+        {
+          "from": "r14-c1",
+          "to": "r14-c2"
+        },
+        {
+          "from": "r14-c2",
+          "to": "r14-c3"
+        },
+        {
+          "from": "r14-c2",
+          "to": "r14-c4"
+        },
+        {
+          "from": "r14-c4",
+          "to": "r14-c5"
+        },
+        {
+          "from": "r14-c5",
+          "to": "r14-c6"
+        },
+        {
+          "from": "r14-c6",
+          "to": "r14-c7"
+        },
+        {
+          "from": "r14-c5",
+          "to": "r14-c8"
+        },
+        {
+          "from": "r14-c8",
+          "to": "r14-c9"
+        },
+        {
+          "from": "r14-c9",
+          "to": "r14-c10"
+        },
+        {
+          "from": "r14-c9",
+          "to": "r14-c11"
+        },
+        {
+          "from": "r14-c11",
+          "to": "r14-c12"
+        },
+        {
+          "from": "r14-c12",
+          "to": "r14-c13"
+        },
+        {
+          "from": "r14-c12",
+          "to": "r14-c14"
+        },
+        {
+          "from": "r14-c14",
+          "to": "r14-c15"
+        },
+        {
+          "from": "r14-c8",
+          "to": "r14-c16"
+        },
+        {
+          "from": "r14-c16",
+          "to": "r14-c17"
+        },
+        {
+          "from": "r14-c17",
+          "to": "r14-c18"
+        },
+        {
+          "from": "r14-c17",
+          "to": "r14-c19"
+        },
+        {
+          "from": "r14-c19",
+          "to": "r14-c20"
+        },
+        {
+          "from": "r14-c20",
+          "to": "r14-c21"
+        },
+        {
+          "from": "r14-c21",
+          "to": "r14-c22"
+        },
+        {
+          "from": "r14-c20",
+          "to": "r14-c23"
+        },
+        {
+          "from": "r14-c23",
+          "to": "r14-c24"
+        },
+        {
+          "from": "r14-c24",
+          "to": "r14-c25"
+        },
+        {
+          "from": "r14-c24",
+          "to": "r14-c26"
+        },
+        {
+          "from": "r14-c26",
+          "to": "r14-c27"
+        }
       ]
     },
     {
@@ -1552,27 +4662,112 @@
       "routeValue": 30,
       "labelKey": "circuitBoard.route.1E",
       "enemies": {
-        "walking": ["108", "207", "211", "219"]
+        "walking": [
+          "108",
+          "207",
+          "211",
+          "219"
+        ]
       },
       "cells": [
-        { "id": "r1E-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 200, "y": 114 },
-        { "id": "r1E-c2", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 200, "y": 190 },
-        { "id": "r1E-c3", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 124, "y": 266 },
-        { "id": "r1E-c4", "mapId": "02EB", "mapVariant": 1, "label": "EB-1", "x": 124, "y": 342 },
-        { "id": "r1E-c5", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 276, "y": 266 },
-        { "id": "r1E-c6", "mapId": "02E9", "mapVariant": 1, "label": "E9-1", "x": 276, "y": 342 },
-        { "id": "r1E-c7", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 352, "y": 190 },
-        { "id": "r1E-c8", "mapId": "02E8", "mapVariant": 2, "label": "E8-2", "x": 352, "y": 114 },
-        { "id": "r1E-c9", "mapId": "02EE", "mapVariant": 2, "label": "EE-2", "x": 428, "y": 266 },
-        { "id": "r1E-c10", "mapId": "02EA", "mapVariant": 1, "label": "EA-1", "x": 504, "y": 190 },
-        { "id": "r1E-c11", "mapId": "02EB", "mapVariant": 2, "label": "EB-2", "x": 428, "y": 342 }
+        {
+          "id": "r1E-c1",
+          "mapId": "02E8",
+          "mapVariant": 1,
+          "label": "E8-1",
+          "x": 200,
+          "y": 114
+        },
+        {
+          "id": "r1E-c2",
+          "mapId": "02ED",
+          "mapVariant": 1,
+          "label": "ED-1",
+          "x": 200,
+          "y": 190
+        },
+        {
+          "id": "r1E-c3",
+          "mapId": "02EC",
+          "mapVariant": 1,
+          "label": "EC-1",
+          "x": 124,
+          "y": 266
+        },
+        {
+          "id": "r1E-c4",
+          "mapId": "02EB",
+          "mapVariant": 1,
+          "label": "EB-1",
+          "x": 124,
+          "y": 342
+        },
+        {
+          "id": "r1E-c5",
+          "mapId": "02EE",
+          "mapVariant": 1,
+          "label": "EE-1",
+          "x": 276,
+          "y": 266
+        },
+        {
+          "id": "r1E-c6",
+          "mapId": "02E9",
+          "mapVariant": 1,
+          "label": "E9-1",
+          "x": 276,
+          "y": 342
+        },
+        {
+          "id": "r1E-c7",
+          "mapId": "02ED",
+          "mapVariant": 2,
+          "label": "ED-2",
+          "x": 352,
+          "y": 190
+        },
+        {
+          "id": "r1E-c8",
+          "mapId": "02E8",
+          "mapVariant": 2,
+          "label": "E8-2",
+          "x": 352,
+          "y": 114
+        },
+        {
+          "id": "r1E-c9",
+          "mapId": "02EE",
+          "mapVariant": 2,
+          "label": "EE-2",
+          "x": 428,
+          "y": 266
+        },
+        {
+          "id": "r1E-c10",
+          "mapId": "02EA",
+          "mapVariant": 1,
+          "label": "EA-1",
+          "x": 504,
+          "y": 190
+        },
+        {
+          "id": "r1E-c11",
+          "mapId": "02EB",
+          "mapVariant": 2,
+          "label": "EB-2",
+          "x": 428,
+          "y": 342
+        }
       ],
       "entries": [
         {
           "id": "r1E-north-badland-w-amaterasu",
           "surfaceMapId": "02B4",
           "routeCellId": "r1E-c1",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 42.5,
+            "y": 59
+          },
           "x": 200,
           "y": 38
         },
@@ -1580,7 +4775,10 @@
           "id": "r1E-north-badland-w-asuka",
           "surfaceMapId": "024A",
           "routeCellId": "r1E-c6",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 42.5,
+            "y": 59
+          },
           "x": 276,
           "y": 418
         },
@@ -1588,25 +4786,67 @@
           "id": "r1E-noise-amaterasu",
           "surfaceMapId": "02B2",
           "routeCellId": "r1E-c8",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 40.5,
+            "y": 22
+          },
           "x": 352,
           "y": 38
         }
       ],
       "edges": [
-        { "from": "r1E-north-badland-w-amaterasu", "to": "r1E-c1" },
-        { "from": "r1E-c1", "to": "r1E-c2" },
-        { "from": "r1E-c2", "to": "r1E-c3" },
-        { "from": "r1E-c3", "to": "r1E-c4" },
-        { "from": "r1E-c2", "to": "r1E-c5" },
-        { "from": "r1E-c5", "to": "r1E-c6" },
-        { "from": "r1E-north-badland-w-asuka", "to": "r1E-c6" },
-        { "from": "r1E-c5", "to": "r1E-c7" },
-        { "from": "r1E-c7", "to": "r1E-c8" },
-        { "from": "r1E-noise-amaterasu", "to": "r1E-c8" },
-        { "from": "r1E-c7", "to": "r1E-c9" },
-        { "from": "r1E-c9", "to": "r1E-c10" },
-        { "from": "r1E-c9", "to": "r1E-c11" }
+        {
+          "from": "r1E-north-badland-w-amaterasu",
+          "to": "r1E-c1"
+        },
+        {
+          "from": "r1E-c1",
+          "to": "r1E-c2"
+        },
+        {
+          "from": "r1E-c2",
+          "to": "r1E-c3"
+        },
+        {
+          "from": "r1E-c3",
+          "to": "r1E-c4"
+        },
+        {
+          "from": "r1E-c2",
+          "to": "r1E-c5"
+        },
+        {
+          "from": "r1E-c5",
+          "to": "r1E-c6"
+        },
+        {
+          "from": "r1E-north-badland-w-asuka",
+          "to": "r1E-c6"
+        },
+        {
+          "from": "r1E-c5",
+          "to": "r1E-c7"
+        },
+        {
+          "from": "r1E-c7",
+          "to": "r1E-c8"
+        },
+        {
+          "from": "r1E-noise-amaterasu",
+          "to": "r1E-c8"
+        },
+        {
+          "from": "r1E-c7",
+          "to": "r1E-c9"
+        },
+        {
+          "from": "r1E-c9",
+          "to": "r1E-c10"
+        },
+        {
+          "from": "r1E-c9",
+          "to": "r1E-c11"
+        }
       ]
     },
     {
@@ -1614,55 +4854,230 @@
       "routeValue": 19,
       "labelKey": "circuitBoard.route.13",
       "enemies": {
-        "walking": ["147"]
+        "walking": [
+          "147"
+        ]
       },
       "cells": [
-        { "id": "r13-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 276, "y": 114 },
-        { "id": "r13-c2", "mapId": "02EC", "mapVariant": 2, "label": "EC-2", "x": 276, "y": 190 },
-        { "id": "r13-c3", "mapId": "02EE", "mapVariant": 2, "label": "EE-2", "x": 352, "y": 266 },
-        { "id": "r13-c4", "mapId": "02EC", "mapVariant": 3, "label": "EC-3", "x": 428, "y": 190 },
-        { "id": "r13-c5", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 428, "y": 114 },
-        { "id": "r13-c6", "mapId": "02EA", "mapVariant": 2, "label": "EA-2", "x": 352, "y": 38 },
-        { "id": "r13-c7", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 504, "y": 38 },
-        { "id": "r13-c8", "mapId": "02EA", "mapVariant": 1, "label": "EA-1", "x": 504, "y": -38 },
-        { "id": "r13-c9", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 352, "y": 342 },
-        { "id": "r13-c10", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 428, "y": 418 },
-        { "id": "r13-c11", "mapId": "02EB", "mapVariant": 2, "label": "EB-2", "x": 504, "y": 494 },
-        { "id": "r13-c12", "mapId": "02EB", "mapVariant": 1, "label": "EB-1", "x": 352, "y": 494 },
-        { "id": "r13-c13", "mapId": "02EC", "mapVariant": 4, "label": "EC-4", "x": 276, "y": 418 },
-        { "id": "r13-c14", "mapId": "02ED", "mapVariant": 3, "label": "ED-3", "x": 276, "y": 494 },
-        { "id": "r13-c15", "mapId": "02EB", "mapVariant": 3, "label": "EB-3", "x": 200, "y": 570 },
-        { "id": "r13-c16", "mapId": "02EC", "mapVariant": 5, "label": "EC-5", "x": 352, "y": 570 },
-        { "id": "r13-c17", "mapId": "02EB", "mapVariant": 4, "label": "EB-4", "x": 352, "y": 646 }
+        {
+          "id": "r13-c1",
+          "mapId": "02E8",
+          "mapVariant": 1,
+          "label": "E8-1",
+          "x": 276,
+          "y": 114
+        },
+        {
+          "id": "r13-c2",
+          "mapId": "02EC",
+          "mapVariant": 2,
+          "label": "EC-2",
+          "x": 276,
+          "y": 190
+        },
+        {
+          "id": "r13-c3",
+          "mapId": "02EE",
+          "mapVariant": 2,
+          "label": "EE-2",
+          "x": 352,
+          "y": 266
+        },
+        {
+          "id": "r13-c4",
+          "mapId": "02EC",
+          "mapVariant": 3,
+          "label": "EC-3",
+          "x": 428,
+          "y": 190
+        },
+        {
+          "id": "r13-c5",
+          "mapId": "02EE",
+          "mapVariant": 1,
+          "label": "EE-1",
+          "x": 428,
+          "y": 114
+        },
+        {
+          "id": "r13-c6",
+          "mapId": "02EA",
+          "mapVariant": 2,
+          "label": "EA-2",
+          "x": 352,
+          "y": 38
+        },
+        {
+          "id": "r13-c7",
+          "mapId": "02EC",
+          "mapVariant": 1,
+          "label": "EC-1",
+          "x": 504,
+          "y": 38
+        },
+        {
+          "id": "r13-c8",
+          "mapId": "02EA",
+          "mapVariant": 1,
+          "label": "EA-1",
+          "x": 504,
+          "y": -38
+        },
+        {
+          "id": "r13-c9",
+          "mapId": "02ED",
+          "mapVariant": 1,
+          "label": "ED-1",
+          "x": 352,
+          "y": 342
+        },
+        {
+          "id": "r13-c10",
+          "mapId": "02ED",
+          "mapVariant": 2,
+          "label": "ED-2",
+          "x": 428,
+          "y": 418
+        },
+        {
+          "id": "r13-c11",
+          "mapId": "02EB",
+          "mapVariant": 2,
+          "label": "EB-2",
+          "x": 504,
+          "y": 494
+        },
+        {
+          "id": "r13-c12",
+          "mapId": "02EB",
+          "mapVariant": 1,
+          "label": "EB-1",
+          "x": 352,
+          "y": 494
+        },
+        {
+          "id": "r13-c13",
+          "mapId": "02EC",
+          "mapVariant": 4,
+          "label": "EC-4",
+          "x": 276,
+          "y": 418
+        },
+        {
+          "id": "r13-c14",
+          "mapId": "02ED",
+          "mapVariant": 3,
+          "label": "ED-3",
+          "x": 276,
+          "y": 494
+        },
+        {
+          "id": "r13-c15",
+          "mapId": "02EB",
+          "mapVariant": 3,
+          "label": "EB-3",
+          "x": 200,
+          "y": 570
+        },
+        {
+          "id": "r13-c16",
+          "mapId": "02EC",
+          "mapVariant": 5,
+          "label": "EC-5",
+          "x": 352,
+          "y": 570
+        },
+        {
+          "id": "r13-c17",
+          "mapId": "02EB",
+          "mapVariant": 4,
+          "label": "EB-4",
+          "x": 352,
+          "y": 646
+        }
       ],
       "entries": [
         {
           "id": "r13-snow-asuka",
           "surfaceMapId": "0262",
           "routeCellId": "r13-c1",
-          "pin": { "x": 50, "y": 50 },
+          "pin": {
+            "x": 16,
+            "y": 19
+          },
           "x": 276,
           "y": 38
         }
       ],
       "edges": [
-        { "from": "r13-snow-asuka", "to": "r13-c1" },
-        { "from": "r13-c1", "to": "r13-c2" },
-        { "from": "r13-c2", "to": "r13-c3" },
-        { "from": "r13-c3", "to": "r13-c4" },
-        { "from": "r13-c4", "to": "r13-c5" },
-        { "from": "r13-c5", "to": "r13-c6" },
-        { "from": "r13-c5", "to": "r13-c7" },
-        { "from": "r13-c7", "to": "r13-c8" },
-        { "from": "r13-c3", "to": "r13-c9" },
-        { "from": "r13-c9", "to": "r13-c10" },
-        { "from": "r13-c10", "to": "r13-c11" },
-        { "from": "r13-c10", "to": "r13-c12" },
-        { "from": "r13-c9", "to": "r13-c13" },
-        { "from": "r13-c13", "to": "r13-c14" },
-        { "from": "r13-c14", "to": "r13-c15" },
-        { "from": "r13-c14", "to": "r13-c16" },
-        { "from": "r13-c16", "to": "r13-c17" }
+        {
+          "from": "r13-snow-asuka",
+          "to": "r13-c1"
+        },
+        {
+          "from": "r13-c1",
+          "to": "r13-c2"
+        },
+        {
+          "from": "r13-c2",
+          "to": "r13-c3"
+        },
+        {
+          "from": "r13-c3",
+          "to": "r13-c4"
+        },
+        {
+          "from": "r13-c4",
+          "to": "r13-c5"
+        },
+        {
+          "from": "r13-c5",
+          "to": "r13-c6"
+        },
+        {
+          "from": "r13-c5",
+          "to": "r13-c7"
+        },
+        {
+          "from": "r13-c7",
+          "to": "r13-c8"
+        },
+        {
+          "from": "r13-c3",
+          "to": "r13-c9"
+        },
+        {
+          "from": "r13-c9",
+          "to": "r13-c10"
+        },
+        {
+          "from": "r13-c10",
+          "to": "r13-c11"
+        },
+        {
+          "from": "r13-c10",
+          "to": "r13-c12"
+        },
+        {
+          "from": "r13-c9",
+          "to": "r13-c13"
+        },
+        {
+          "from": "r13-c13",
+          "to": "r13-c14"
+        },
+        {
+          "from": "r13-c14",
+          "to": "r13-c15"
+        },
+        {
+          "from": "r13-c14",
+          "to": "r13-c16"
+        },
+        {
+          "from": "r13-c16",
+          "to": "r13-c17"
+        }
       ]
     }
   ]
