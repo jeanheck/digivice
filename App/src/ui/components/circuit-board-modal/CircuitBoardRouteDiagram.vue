@@ -5,6 +5,7 @@ import type {
   CircuitBoardDiagramNodeViewModel,
   CircuitBoardDiagramViewModel,
 } from "@/presentation/viewmodels/circuit-board/circuit-board-diagram.viewmodel";
+import type { MobiusDesertSpecialAreaTheme } from "@/shared/types/mobius-desert-special-area-theme.type";
 
 const props = defineProps<{
   diagram: CircuitBoardDiagramViewModel;
@@ -13,6 +14,13 @@ const props = defineProps<{
 const cellSizePx = 64;
 const cellHalfPx = cellSizePx / 2;
 const connectionThicknessPx = 3;
+const connectionColorClass = "bg-gray-500";
+
+const entryBackgroundClassByTheme: Record<MobiusDesertSpecialAreaTheme, string> = {
+  asuka: "bg-cyan-300",
+  amaterasu: "bg-rose-200",
+  other: "bg-[#e0db8e]",
+};
 
 interface ConnectionBarViewModel {
   id: string;
@@ -24,26 +32,26 @@ interface ConnectionBarViewModel {
 
 function nodeBackgroundClass(node: CircuitBoardDiagramNodeViewModel): string {
   if (node.isCurrent) {
-    return "bg-rose-200";
+    return "bg-green-300";
   }
 
-  if (node.kind === "entry") {
-    return "bg-cyan-300";
+  if (node.kind === "entry" && node.areaTheme !== null) {
+    return entryBackgroundClassByTheme[node.areaTheme];
   }
 
-  return "bg-[#e0db8e]";
+  return "bg-gray-400";
 }
 
 function nodeTextClass(node: CircuitBoardDiagramNodeViewModel): string {
   if (node.isCurrent) {
-    return "text-[20px] text-rose-400";
+    return "text-[20px] text-green-800";
   }
 
   if (node.kind === "entry") {
-    return "text-[11px] text-blue-800";
+    return "text-[11px] text-gray-800";
   }
 
-  return "text-[20px] text-blue-800";
+  return "text-[20px] text-gray-800";
 }
 
 function buildConnectionBar(edge: CircuitBoardDiagramEdgeViewModel): ConnectionBarViewModel | null {
@@ -107,7 +115,8 @@ const connectionBars = computed(() => {
         <div
           v-for="bar in connectionBars"
           :key="bar.id"
-          class="absolute bg-cyan-500"
+          class="absolute"
+          :class="connectionColorClass"
           :style="{
             left: `${bar.left}px`,
             top: `${bar.top}px`,

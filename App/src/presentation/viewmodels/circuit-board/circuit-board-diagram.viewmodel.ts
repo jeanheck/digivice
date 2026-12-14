@@ -1,3 +1,5 @@
+import type { MobiusDesertSpecialAreaTheme } from "@/shared/types/mobius-desert-special-area-theme.type";
+
 export type CircuitBoardDiagramNodeKind = "cell" | "entry";
 
 export interface CircuitBoardDiagramNodeViewModel {
@@ -7,6 +9,7 @@ export interface CircuitBoardDiagramNodeViewModel {
   x: number;
   y: number;
   isCurrent: boolean;
+  areaTheme: MobiusDesertSpecialAreaTheme | null;
 }
 
 export interface CircuitBoardDiagramEdgeViewModel {

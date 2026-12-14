@@ -10,12 +10,27 @@ import type {
   CircuitBoardModalMode,
   CircuitBoardModalViewModel,
 } from "@/presentation/viewmodels/circuit-board/circuit-board-modal.viewmodel";
+import type { MobiusDesertSpecialAreaTheme } from "@/shared/types/mobius-desert-special-area-theme.type";
 
 type Translate = (key: string) => string;
 
 export class CircuitBoardModalPresenter {
   public static isInsideCircuitBoard(mapId: string): boolean {
     return MapService.getThemeByMapId(mapId) === "circuitBoard";
+  }
+
+  public static getEntryAreaTheme(surfaceMapId: string): MobiusDesertSpecialAreaTheme {
+    const theme = MapService.getThemeByMapId(surfaceMapId);
+
+    if (theme === "asuka") {
+      return "asuka";
+    }
+
+    if (theme === "amaterasu") {
+      return "amaterasu";
+    }
+
+    return "other";
   }
 
   public static getSearchItems(
@@ -351,6 +366,7 @@ export class CircuitBoardModalPresenter {
         x: cell.x,
         y: cell.y,
         isCurrent: currentCellId === cell.id,
+        areaTheme: null,
       };
     });
 
@@ -362,6 +378,7 @@ export class CircuitBoardModalPresenter {
         x: entry.x,
         y: entry.y,
         isCurrent: false,
+        areaTheme: this.getEntryAreaTheme(entry.surfaceMapId),
       };
     });
 
