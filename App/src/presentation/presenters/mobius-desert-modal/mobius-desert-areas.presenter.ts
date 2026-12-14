@@ -1,9 +1,28 @@
 import { MobiusDesertAreasRepository } from "@/presentation/repositories/mobius-desert-areas.repository";
+import { MapService } from "@/presentation/services/map.service";
 import { MobiusDesertService } from "@/presentation/services/mobius-desert.service";
 import type { DesertAreaViewModel } from "@/presentation/viewmodels/desert/desert-area.viewmodel";
 import type { DesertAreasViewModel } from "@/presentation/viewmodels/desert/desert-areas.viewmodel";
+import type { MobiusDesertSpecialAreaTheme } from "@/shared/types/mobius-desert-special-area-theme.type";
 
 export class MobiusDesertAreasPresenter {
+  public static getSpecialAreaTheme(
+    locationId: string,
+    previousMapId: string,
+  ): MobiusDesertSpecialAreaTheme {
+    const theme = MapService.resolveEffectiveTheme(locationId, previousMapId);
+
+    if (theme === "asuka") {
+      return "asuka";
+    }
+
+    if (theme === "amaterasu") {
+      return "amaterasu";
+    }
+
+    return "other";
+  }
+
   public static getAreas(locationId: string): DesertAreasViewModel {
     const desertAreas = MobiusDesertAreasRepository.getAll();
 

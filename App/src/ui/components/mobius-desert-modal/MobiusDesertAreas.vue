@@ -9,6 +9,7 @@ import type { LocationViewModel } from "@/presentation/viewmodels/location/locat
 const props = defineProps<{
   location: LocationViewModel;
   mapVariant: number | null;
+  previousMapId: string;
 }>();
 
 const emit = defineEmits<{
@@ -29,6 +30,13 @@ const desertGridSize = computed(() => {
 
 const currentAreaLabel = computed(() => {
   return MobiusDesertAreasPresenter.getCurrentAreaLabel(props.location.id, props.mapVariant);
+});
+
+const specialAreaTheme = computed(() => {
+  return MobiusDesertAreasPresenter.getSpecialAreaTheme(
+    props.location.id,
+    props.previousMapId,
+  );
 });
 
 function isClickable(areaType: MobiusDesertAreaType): boolean {
@@ -103,6 +111,7 @@ function hasBottomConnection(areaIndex: number): boolean {
         :note="desertArea.note ?? ''"
         :clickable="isClickable(desertArea.type)"
         :is-player-location="isPlayerLocation(desertArea)"
+        :special-area-theme="specialAreaTheme"
         @click="onAreaClick(desertArea)"
       />
     </div>

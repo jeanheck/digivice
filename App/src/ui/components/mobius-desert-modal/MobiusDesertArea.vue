@@ -3,6 +3,7 @@ import { computed } from "vue";
 import { useI18n } from "vue-i18n";
 import { DesertNeighborHelper } from "@/presentation/presenters/helper/desert-neighbor.helper";
 import type { MobiusDesertAreaType } from "@/shared/types/mobius-desert-area-type.type";
+import type { MobiusDesertSpecialAreaTheme } from "@/shared/types/mobius-desert-special-area-theme.type";
 
 const props = defineProps<{
   hasRightConnection: boolean;
@@ -12,6 +13,7 @@ const props = defineProps<{
   note?: string;
   clickable: boolean;
   isPlayerLocation: boolean;
+  specialAreaTheme: MobiusDesertSpecialAreaTheme;
 }>();
 
 const emit = defineEmits<{
@@ -28,16 +30,20 @@ function onClick(): void {
   emit("click");
 }
 
-const backgroundClassByType: Record<MobiusDesertAreaType, string> = {
-  noiseDesertS: "bg-green-300",
-  mirageTower: "bg-cyan-300",
+const specialAreaBackgroundClassByTheme: Record<MobiusDesertSpecialAreaTheme, string> = {
+  asuka: "bg-cyan-300",
+  amaterasu: "bg-rose-200",
+  other: "bg-[#e0db8e]",
+};
+
+const backgroundClassByType: Record<"normal" | "border", string> = {
   normal: "bg-gray-400",
   border: "bg-gray-700",
 };
 
 const textClassByType: Record<MobiusDesertAreaType, string> = {
-  noiseDesertS: "text-[11px] text-blue-800",
-  mirageTower: "text-[11px] text-blue-800",
+  noiseDesertS: "text-[11px] text-gray-800",
+  mirageTower: "text-[11px] text-gray-800",
   normal: "text-[20px] text-gray-800",
   border: "text-[20px] text-gray-500",
 };
@@ -46,9 +52,19 @@ const translatedLabelKeys = new Set(["noiseDesertS", "mirageTower"]);
 
 const connectionColorClass = "bg-gray-500";
 
+function isSpecialAreaType(
+  areaType: MobiusDesertAreaType,
+): areaType is "noiseDesertS" | "mirageTower" {
+  return areaType === "noiseDesertS" || areaType === "mirageTower";
+}
+
 const backgroundClass = computed(() => {
   if (props.isPlayerLocation) {
-    return "bg-rose-200";
+    return "bg-green-300";
+  }
+
+  if (isSpecialAreaType(props.type)) {
+    return specialAreaBackgroundClassByTheme[props.specialAreaTheme];
   }
 
   return backgroundClassByType[props.type];
@@ -56,7 +72,7 @@ const backgroundClass = computed(() => {
 
 const textClass = computed(() => {
   if (props.isPlayerLocation) {
-    return "text-[20px] text-rose-400";
+    return "text-[20px] text-green-800";
   }
 
   if (props.type === "border" && translatedLabelKeys.has(props.label)) {
@@ -68,7 +84,7 @@ const textClass = computed(() => {
 
 const noteClass = computed(() => {
   if (props.isPlayerLocation) {
-    return "text-rose-400";
+    return "text-green-800";
   }
 
   return "text-gray-800";

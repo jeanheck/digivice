@@ -10,6 +10,7 @@ const props = defineProps<{
   isOpen: boolean;
   location: LocationViewModel;
   mapVariant: number | null;
+  previousMapId: string;
 }>();
 
 const emit = defineEmits<{
@@ -59,6 +60,7 @@ function closeModal(): void {
         <MobiusDesertAreas
           :location="location"
           :map-variant="mapVariant"
+          :previous-map-id="previousMapId"
           @select-area="onSelectArea"
         />
       </div>
