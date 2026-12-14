@@ -88,13 +88,6 @@ function hasBottomConnection(areaIndex: number): boolean {
   );
 }
 
-function getRightNeighborType(areaIndex: number): MobiusDesertAreaType | null {
-  return getRightNeighbor(areaIndex)?.type ?? null;
-}
-
-function getBottomNeighborType(areaIndex: number): MobiusDesertAreaType | null {
-  return getBottomNeighbor(areaIndex)?.type ?? null;
-}
 </script>
 
 <template>
@@ -108,8 +101,6 @@ function getBottomNeighborType(areaIndex: number): MobiusDesertAreaType | null {
         :label="desertArea.label"
         :type="desertArea.type"
         :note="desertArea.note ?? ''"
-        :right-neighbor-type="getRightNeighborType(areaIndex)"
-        :bottom-neighbor-type="getBottomNeighborType(areaIndex)"
         :clickable="isClickable(desertArea.type)"
         :is-player-location="isPlayerLocation(desertArea)"
         @click="onAreaClick(desertArea)"
