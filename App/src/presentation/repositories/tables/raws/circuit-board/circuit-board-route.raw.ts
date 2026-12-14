@@ -26,10 +26,15 @@ export interface CircuitBoardEdgeRaw {
   to: string;
 }
 
+export interface CircuitBoardRouteEnemiesRaw {
+  walking?: string[];
+}
+
 export interface CircuitBoardRouteRaw {
   id: string;
   routeValue: number;
   labelKey: string;
+  enemies: CircuitBoardRouteEnemiesRaw;
   cells: CircuitBoardCellRaw[];
   entries: CircuitBoardEntryRaw[];
   edges: CircuitBoardEdgeRaw[];

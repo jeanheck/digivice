@@ -7,6 +7,7 @@ import { MapDuelIslandRepository } from "@/presentation/repositories/map-duel-is
 import { MapNpcRepository } from "@/presentation/repositories/map-npc.repository";
 import { MapRepository } from "@/presentation/repositories/map.repository";
 import { MapTamerRepository } from "@/presentation/repositories/map-tamer.repository";
+import { CircuitBoardRoutesRepository } from "@/presentation/repositories/circuit-board-routes.repository";
 import { SeabedRoutesRepository } from "@/presentation/repositories/seabed-routes.repository";
 import type { InnerLocationRaw } from "@/presentation/repositories/tables/raws/map/inner-location.raw";
 import {
@@ -20,6 +21,12 @@ export class MapService {
     return seabedRoute === null
       ? []
       : SeabedRoutesRepository.getEnemiesByRoute(String(seabedRoute));
+  }
+
+  public static getCircuitBoardEnemies(seabedRoute: number | null): string[] {
+    return seabedRoute === null
+      ? []
+      : CircuitBoardRoutesRepository.getEnemiesByRouteValue(seabedRoute);
   }
 
   public static getWalkingEnemies(mapId: string, lastCompletedMainQuestStep: number): string[] {

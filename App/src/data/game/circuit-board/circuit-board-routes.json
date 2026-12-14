@@ -4,6 +4,9 @@
       "id": "02",
       "routeValue": 2,
       "labelKey": "circuitBoard.route.02",
+      "enemies": {
+        "walking": ["147", "207", "211"]
+      },
       "cells": [
         { "id": "r02-c1", "mapId": "02E9", "mapVariant": 3, "label": "E9-3", "x": 324, "y": 494 },
         { "id": "r02-c2", "mapId": "02EE", "mapVariant": 2, "label": "EE-2", "x": 324, "y": 418 },
@@ -72,6 +75,9 @@
       "id": "03",
       "routeValue": 3,
       "labelKey": "circuitBoard.route.03",
+      "enemies": {
+        "walking": ["108", "207", "211", "219"]
+      },
       "cells": [
         { "id": "r03-c1", "mapId": "02E8", "mapVariant": 5, "label": "E8-5", "x": 580, "y": 124 },
         { "id": "r03-c2", "mapId": "02EE", "mapVariant": 5, "label": "EE-5", "x": 504, "y": 200 },
@@ -204,6 +210,9 @@
       "id": "04",
       "routeValue": 4,
       "labelKey": "circuitBoard.route.04",
+      "enemies": {
+        "walking": ["108", "207", "211", "219"]
+      },
       "cells": [
         { "id": "r04-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 200, "y": 114 },
         { "id": "r04-c2", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 276, "y": 190 },
@@ -270,6 +279,9 @@
       "id": "05",
       "routeValue": 5,
       "labelKey": "circuitBoard.route.05",
+      "enemies": {
+        "walking": ["108", "147", "207", "211", "219"]
+      },
       "cells": [
         { "id": "r05-c1", "mapId": "02E9", "mapVariant": 1, "label": "E9-1", "x": 124, "y": 352 },
         { "id": "r05-c2", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 200, "y": 276 },
@@ -378,6 +390,9 @@
       "id": "06",
       "routeValue": 6,
       "labelKey": "circuitBoard.route.06",
+      "enemies": {
+        "walking": ["108", "147", "207", "211", "219"]
+      },
       "cells": [
         { "id": "r06-c1", "mapId": "02E9", "mapVariant": 1, "label": "E9-1", "x": 124, "y": 266 },
         { "id": "r06-c2", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 124, "y": 190 },
@@ -440,6 +455,9 @@
       "id": "07",
       "routeValue": 7,
       "labelKey": "circuitBoard.route.07",
+      "enemies": {
+        "walking": ["147", "219"]
+      },
       "cells": [
         { "id": "r07-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 200, "y": 114 },
         { "id": "r07-c2", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 200, "y": 190 },
@@ -495,6 +513,9 @@
       "id": "0F",
       "routeValue": 15,
       "labelKey": "circuitBoard.route.0F",
+      "enemies": {
+        "walking": ["207", "211"]
+      },
       "cells": [
         { "id": "r0F-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 114, "y": 114 },
         { "id": "r0F-c2", "mapId": "02EB", "mapVariant": 1, "label": "EB-1", "x": 114, "y": 190 }
@@ -518,6 +539,9 @@
       "id": "0A",
       "routeValue": 10,
       "labelKey": "circuitBoard.route.0A",
+      "enemies": {
+        "walking": ["147", "207", "211"]
+      },
       "cells": [
         { "id": "r0A-c1", "mapId": "02E9", "mapVariant": 2, "label": "E9-2", "x": 248, "y": 266 },
         { "id": "r0A-c2", "mapId": "02EC", "mapVariant": 2, "label": "EC-2", "x": 248, "y": 190 },
@@ -580,6 +604,9 @@
       "id": "0B",
       "routeValue": 11,
       "labelKey": "circuitBoard.route.0B",
+      "enemies": {
+        "walking": ["108", "219"]
+      },
       "cells": [
         { "id": "r0B-c1", "mapId": "02E9", "mapVariant": 2, "label": "E9-2", "x": 248, "y": 266 },
         { "id": "r0B-c2", "mapId": "02EC", "mapVariant": 2, "label": "EC-2", "x": 248, "y": 190 },
@@ -642,6 +669,9 @@
       "id": "0C",
       "routeValue": 12,
       "labelKey": "circuitBoard.route.0C",
+      "enemies": {
+        "walking": ["147"]
+      },
       "cells": [
         { "id": "r0C-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 276, "y": 114 },
         { "id": "r0C-c2", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 276, "y": 190 },
@@ -700,6 +730,9 @@
       "id": "0D",
       "routeValue": 13,
       "labelKey": "circuitBoard.route.0D",
+      "enemies": {
+        "walking": ["108", "219"]
+      },
       "cells": [
         { "id": "r0D-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 504, "y": 114 },
         { "id": "r0D-c2", "mapId": "02EC", "mapVariant": 2, "label": "EC-2", "x": 504, "y": 190 },
@@ -760,6 +793,9 @@
       "id": "01",
       "routeValue": 1,
       "labelKey": "circuitBoard.route.01",
+      "enemies": {
+        "walking": ["207", "211"]
+      },
       "cells": [
         { "id": "r01-c1", "mapId": "02E9", "mapVariant": 1, "label": "E9-1", "x": 342, "y": 342 },
         { "id": "r01-c2", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 266, "y": 266 },
@@ -824,6 +860,9 @@
       "id": "08",
       "routeValue": 8,
       "labelKey": "circuitBoard.route.08",
+      "enemies": {
+        "walking": ["108", "219"]
+      },
       "cells": [
         { "id": "r08-c1", "mapId": "02E9", "mapVariant": 3, "label": "E9-3", "x": 342, "y": 342 },
         { "id": "r08-c2", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 266, "y": 266 },
@@ -897,6 +936,9 @@
       "id": "09",
       "routeValue": 9,
       "labelKey": "circuitBoard.route.09",
+      "enemies": {
+        "walking": ["108", "219"]
+      },
       "cells": [
         { "id": "r09-c1", "mapId": "02E9", "mapVariant": 3, "label": "E9-3", "x": 476, "y": 418 },
         { "id": "r09-c2", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 400, "y": 342 },
@@ -965,6 +1007,9 @@
       "id": "11",
       "routeValue": 17,
       "labelKey": "circuitBoard.route.11",
+      "enemies": {
+        "walking": ["207", "211"]
+      },
       "cells": [
         { "id": "r11-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 114, "y": 114 },
         { "id": "r11-c2", "mapId": "02EB", "mapVariant": 1, "label": "EB-1", "x": 114, "y": 190 }
@@ -988,6 +1033,9 @@
       "id": "15",
       "routeValue": 21,
       "labelKey": "circuitBoard.route.15",
+      "enemies": {
+        "walking": ["147"]
+      },
       "cells": [
         { "id": "r15-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 200, "y": 126 },
         { "id": "r15-c2", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 124, "y": 202 },
@@ -1019,6 +1067,9 @@
       "id": "16",
       "routeValue": 22,
       "labelKey": "circuitBoard.route.16",
+      "enemies": {
+        "walking": ["147"]
+      },
       "cells": [
         { "id": "r16-c1", "mapId": "02E8", "mapVariant": 2, "label": "E8-2", "x": 200, "y": 114 },
         { "id": "r16-c2", "mapId": "02EC", "mapVariant": 2, "label": "EC-2", "x": 200, "y": 190 },
@@ -1061,6 +1112,9 @@
       "id": "17",
       "routeValue": 23,
       "labelKey": "circuitBoard.route.17",
+      "enemies": {
+        "walking": ["108", "219"]
+      },
       "cells": [
         { "id": "r17-c1", "mapId": "02E8", "mapVariant": 2, "label": "E8-2", "x": 200, "y": 114 },
         { "id": "r17-c2", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 124, "y": 190 },
@@ -1103,6 +1157,9 @@
       "id": "1A",
       "routeValue": 26,
       "labelKey": "circuitBoard.route.1A",
+      "enemies": {
+        "walking": ["108", "219"]
+      },
       "cells": [
         { "id": "r1A-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 114, "y": 114 },
         { "id": "r1A-c2", "mapId": "02EB", "mapVariant": 1, "label": "EB-1", "x": 114, "y": 190 }
@@ -1126,6 +1183,9 @@
       "id": "0E",
       "routeValue": 14,
       "labelKey": "circuitBoard.route.0E",
+      "enemies": {
+        "walking": ["207", "211"]
+      },
       "cells": [
         { "id": "r0E-c1", "mapId": "02E9", "mapVariant": 1, "label": "E9-1", "x": 200, "y": 224 },
         { "id": "r0E-c2", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 276, "y": 148 },
@@ -1157,6 +1217,9 @@
       "id": "18",
       "routeValue": 24,
       "labelKey": "circuitBoard.route.18",
+      "enemies": {
+        "walking": ["108", "219"]
+      },
       "cells": [
         { "id": "r18-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 114, "y": 114 },
         { "id": "r18-c2", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 114, "y": 190 },
@@ -1190,6 +1253,9 @@
       "id": "12",
       "routeValue": 18,
       "labelKey": "circuitBoard.route.12",
+      "enemies": {
+        "walking": ["108", "219"]
+      },
       "cells": [
         { "id": "r12-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 114, "y": 114 },
         { "id": "r12-c2", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 114, "y": 190 },
@@ -1215,6 +1281,9 @@
       "id": "10",
       "routeValue": 16,
       "labelKey": "circuitBoard.route.10",
+      "enemies": {
+        "walking": ["207", "211"]
+      },
       "cells": [
         { "id": "r10-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 200, "y": 126 },
         { "id": "r10-c2", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 124, "y": 202 },
@@ -1246,6 +1315,9 @@
       "id": "1B",
       "routeValue": 27,
       "labelKey": "circuitBoard.route.1B",
+      "enemies": {
+        "walking": ["207", "211"]
+      },
       "cells": [
         { "id": "r1B-c1", "mapId": "02E9", "mapVariant": 1, "label": "E9-1", "x": 200, "y": 224 },
         { "id": "r1B-c2", "mapId": "02ED", "mapVariant": 2, "label": "ED-2", "x": 276, "y": 148 },
@@ -1277,6 +1349,9 @@
       "id": "19",
       "routeValue": 25,
       "labelKey": "circuitBoard.route.19",
+      "enemies": {
+        "walking": ["108", "219"]
+      },
       "cells": [
         { "id": "r19-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 48, "y": 126 },
         { "id": "r19-c2", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 124, "y": 202 },
@@ -1308,6 +1383,9 @@
       "id": "1C",
       "routeValue": 28,
       "labelKey": "circuitBoard.route.1C",
+      "enemies": {
+        "walking": ["108", "219"]
+      },
       "cells": [
         { "id": "r1C-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 276, "y": 114 },
         { "id": "r1C-c2", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 276, "y": 190 },
@@ -1355,6 +1433,9 @@
       "id": "1D",
       "routeValue": 29,
       "labelKey": "circuitBoard.route.1D",
+      "enemies": {
+        "walking": ["108", "219"]
+      },
       "cells": [
         { "id": "r1D-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 200, "y": 114 },
         { "id": "r1D-c2", "mapId": "02EC", "mapVariant": 1, "label": "EC-1", "x": 200, "y": 190 },
@@ -1394,6 +1475,9 @@
       "id": "14",
       "routeValue": 20,
       "labelKey": "circuitBoard.route.14",
+      "enemies": {
+        "walking": ["108", "219"]
+      },
       "cells": [
         { "id": "r14-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 276, "y": 114 },
         { "id": "r14-c2", "mapId": "02EE", "mapVariant": 1, "label": "EE-1", "x": 200, "y": 190 },
@@ -1467,6 +1551,9 @@
       "id": "1E",
       "routeValue": 30,
       "labelKey": "circuitBoard.route.1E",
+      "enemies": {
+        "walking": ["108", "207", "211", "219"]
+      },
       "cells": [
         { "id": "r1E-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 200, "y": 114 },
         { "id": "r1E-c2", "mapId": "02ED", "mapVariant": 1, "label": "ED-1", "x": 200, "y": 190 },
@@ -1526,6 +1613,9 @@
       "id": "13",
       "routeValue": 19,
       "labelKey": "circuitBoard.route.13",
+      "enemies": {
+        "walking": ["147"]
+      },
       "cells": [
         { "id": "r13-c1", "mapId": "02E8", "mapVariant": 1, "label": "E8-1", "x": 276, "y": 114 },
         { "id": "r13-c2", "mapId": "02EC", "mapVariant": 2, "label": "EC-2", "x": 276, "y": 190 },

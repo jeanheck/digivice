@@ -3140,7 +3140,8 @@
     "enemies": {
       "walking": [
         "188",
-        "131"
+        "131",
+        "137"
       ],
       "kickingTree": [
         "517",
@@ -3317,31 +3318,38 @@
   },
   "02E8": {
     "imageName": "Circuit Board 6",
-    "theme": "circuitBoard"
+    "theme": "circuitBoard",
+    "region": "circuitBoard"
   },
   "02E9": {
     "imageName": "Circuit Board 1",
-    "theme": "circuitBoard"
+    "theme": "circuitBoard",
+    "region": "circuitBoard"
   },
   "02EA": {
     "imageName": "Circuit Board 4",
-    "theme": "circuitBoard"
+    "theme": "circuitBoard",
+    "region": "circuitBoard"
   },
   "02EC": {
     "imageName": "Circuit Board 5",
-    "theme": "circuitBoard"
+    "theme": "circuitBoard",
+    "region": "circuitBoard"
   },
   "02ED": {
     "imageName": "Circuit Board 2",
-    "theme": "circuitBoard"
+    "theme": "circuitBoard",
+    "region": "circuitBoard"
   },
   "02EE": {
     "imageName": "Circuit Board 3",
-    "theme": "circuitBoard"
+    "theme": "circuitBoard",
+    "region": "circuitBoard"
   },
   "02EB": {
     "imageName": "Circuit Board 7",
-    "theme": "circuitBoard"
+    "theme": "circuitBoard",
+    "region": "circuitBoard"
   },
   "0261": {
     "imageName": "Boot Mountain",
@@ -3728,7 +3736,9 @@
     "enemies": {
       "walking": [
         "143",
-        "136"
+        "136",
+        "137",
+        "138"
       ],
       "kickingTree": [
         "519",

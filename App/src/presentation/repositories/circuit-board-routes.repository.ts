@@ -23,6 +23,10 @@ export class CircuitBoardRoutesRepository {
     });
   }
 
+  public static getEnemiesByRouteValue(routeValue: number): string[] {
+    return this.getByRouteValue(routeValue)?.enemies.walking ?? [];
+  }
+
   public static getEntriesForSurfaceMap(surfaceMapId: string) {
     return this.getAll().flatMap((route) => {
       return route.entries

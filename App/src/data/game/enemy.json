@@ -2913,15 +2913,7 @@
     "regularAttackId": "noElement",
     "techniqueId": "doubleGuard",
     "memoryId": 108,
-    "groupId": 71,
-    "locations": [
-      {
-        "id": "02E9",
-        "sources": [
-          "walking"
-        ]
-      }
-    ]
+    "groupId": 71
   },
   "109": {
     "name": "Quetzalmon",
@@ -4613,6 +4605,18 @@
         "sources": [
           "walking"
         ]
+      },
+      {
+        "id": "0299",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "0298",
+        "sources": [
+          "walking"
+        ]
       }
     ]
   },
@@ -4666,6 +4670,12 @@
     "locations": [
       {
         "id": "029A",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "0299",
         "sources": [
           "walking"
         ]
@@ -8691,7 +8701,7 @@
     "regularAttackId": "noElement",
     "techniqueId": "none",
     "memoryId": 418,
-    "groupId": null,
+    "groupId": 170,
     "drops": [
       {
         "dropId": 352,
