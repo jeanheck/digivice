@@ -452,8 +452,8 @@
           "surfaceMapId": "02CD",
           "routeCellId": "r03-c15",
           "pin": {
-            "x": 50,
-            "y": 50
+            "x": 32,
+            "y": 58
           },
           "x": 48,
           "y": -180
@@ -952,8 +952,8 @@
           "surfaceMapId": "0265",
           "routeCellId": "r05-c1",
           "pin": {
-            "x": 50,
-            "y": 50
+            "x": 86.5,
+            "y": 22
           },
           "x": 124,
           "y": 428
@@ -963,8 +963,8 @@
           "surfaceMapId": "02CD",
           "routeCellId": "r05-c4",
           "pin": {
-            "x": 50,
-            "y": 50
+            "x": 86.5,
+            "y": 22
           },
           "x": 124,
           "y": 48
@@ -1263,8 +1263,8 @@
           "surfaceMapId": "0265",
           "routeCellId": "r06-c12",
           "pin": {
-            "x": 50,
-            "y": 50
+            "x": 32,
+            "y": 58
           },
           "x": 352,
           "y": 418
@@ -1667,8 +1667,8 @@
           "surfaceMapId": "0265",
           "routeCellId": "r0A-c8",
           "pin": {
-            "x": 50,
-            "y": 50
+            "x": 85,
+            "y": 55
           },
           "x": 20,
           "y": -38
@@ -1836,8 +1836,8 @@
           "surfaceMapId": "02CD",
           "routeCellId": "r0B-c8",
           "pin": {
-            "x": 50,
-            "y": 50
+            "x": 85,
+            "y": 55
           },
           "x": 20,
           "y": -38
@@ -3164,8 +3164,8 @@
           "surfaceMapId": "0265",
           "routeCellId": "r16-c7",
           "pin": {
-            "x": 50,
-            "y": 50
+            "x": 41,
+            "y": 89
           },
           "x": 48,
           "y": 38
@@ -3291,8 +3291,8 @@
           "surfaceMapId": "02CD",
           "routeCellId": "r17-c7",
           "pin": {
-            "x": 50,
-            "y": 50
+            "x": 41,
+            "y": 89
           },
           "x": 48,
           "y": -190
