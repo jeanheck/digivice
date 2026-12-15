@@ -42,18 +42,6 @@ function nodeBackgroundClass(node: CircuitBoardDiagramNodeViewModel): string {
   return "bg-gray-400";
 }
 
-function nodeTextClass(node: CircuitBoardDiagramNodeViewModel): string {
-  if (node.isCurrent) {
-    return "text-[20px] text-green-800";
-  }
-
-  if (node.kind === "entry") {
-    return "text-[11px] text-gray-800";
-  }
-
-  return "text-[20px] text-gray-800";
-}
-
 function buildConnectionBar(edge: CircuitBoardDiagramEdgeViewModel): ConnectionBarViewModel | null {
   const deltaX = edge.x2 - edge.x1;
   const deltaY = edge.y2 - edge.y1;
@@ -140,8 +128,8 @@ const connectionBars = computed(() => {
           }"
         >
           <span
-            class="relative z-10 overflow-hidden px-0.5 text-center font-['Exo_2'] font-bold leading-tight"
-            :class="nodeTextClass(node)"
+            v-if="node.kind === 'entry'"
+            class="relative z-10 overflow-hidden px-0.5 text-center font-['Exo_2'] font-bold leading-tight text-[11px] text-gray-800"
           >
             {{ node.label }}
           </span>

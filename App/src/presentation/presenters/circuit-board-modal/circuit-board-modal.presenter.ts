@@ -362,7 +362,7 @@ export class CircuitBoardModalPresenter {
       return {
         id: cell.id,
         kind: "cell" as const,
-        label: cell.label ?? cell.mapId,
+        label: "",
         x: cell.x,
         y: cell.y,
         isCurrent: currentCellId === cell.id,
