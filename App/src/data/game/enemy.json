@@ -4616,7 +4616,10 @@
         "id": "0298",
         "sources": [
           "walking"
-        ]
+        ],
+        "mainQuestAvailabilityWindow": {
+          "starts": 97
+        }
       }
     ]
   },
@@ -4678,7 +4681,10 @@
         "id": "0299",
         "sources": [
           "walking"
-        ]
+        ],
+        "mainQuestAvailabilityWindow": {
+          "starts": 97
+        }
       }
     ]
   },
@@ -7676,6 +7682,15 @@
         "sources": [
           "walking"
         ]
+      },
+      {
+        "id": "0229",
+        "sources": [
+          "walking"
+        ],
+        "mainQuestAvailabilityWindow": {
+          "starts": 97
+        }
       }
     ]
   },

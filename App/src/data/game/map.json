@@ -1313,8 +1313,21 @@
     },
     "enemies": {
       "walking": [
-        "79",
-        "80"
+        {
+          "lastMainQuestStepDone": 0,
+          "ids": [
+            "79",
+            "80"
+          ]
+        },
+        {
+          "lastMainQuestStepDone": 97,
+          "ids": [
+            "79",
+            "80",
+            "190"
+          ]
+        }
       ],
       "kickingTree": [
         "86",
@@ -3803,10 +3816,23 @@
     },
     "enemies": {
       "walking": [
-        "143",
-        "136",
-        "137",
-        "138"
+        {
+          "lastMainQuestStepDone": 0,
+          "ids": [
+            "143",
+            "136",
+            "137"
+          ]
+        },
+        {
+          "lastMainQuestStepDone": 97,
+          "ids": [
+            "143",
+            "136",
+            "137",
+            "138"
+          ]
+        }
       ],
       "kickingTree": [
         "519",
