@@ -1,0 +1,3913 @@
+{
+  "1": {
+    "02E9-1": {
+      "up": [],
+      "down": [
+        "0229"
+      ],
+      "left": [
+        "circuitBoard",
+        "021D",
+        "023C",
+        "0248"
+      ],
+      "right": []
+    },
+    "02ED-2": {
+      "up": [
+        "circuitBoard",
+        "021D"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "023C",
+        "0248"
+      ],
+      "right": [
+        "circuitBoard",
+        "0229"
+      ]
+    },
+    "02EC-1": {
+      "up": [
+        "circuitBoard",
+        "021D"
+      ],
+      "down": [
+        "circuitBoard",
+        "0229",
+        "023C",
+        "0248"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02E8-1": {
+      "up": [
+        "021D"
+      ],
+      "down": [
+        "circuitBoard",
+        "0229",
+        "023C",
+        "0248"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EE-1": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "023C"
+      ],
+      "left": [
+        "circuitBoard",
+        "0248"
+      ],
+      "right": [
+        "circuitBoard",
+        "0229",
+        "021D"
+      ]
+    },
+    "02E9-2": {
+      "up": [
+        "circuitBoard",
+        "0229",
+        "0248",
+        "021D"
+      ],
+      "down": [
+        "023C"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02ED-1": {
+      "up": [
+        "circuitBoard",
+        "0248"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard"
+      ],
+      "right": [
+        "circuitBoard",
+        "023C",
+        "0229",
+        "021D"
+      ]
+    },
+    "02E8-2": {
+      "up": [
+        "0248"
+      ],
+      "down": [
+        "circuitBoard",
+        "023C",
+        "0229",
+        "021D"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EB-1": {
+      "up": [],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "0248",
+        "023C",
+        "0229",
+        "021D"
+      ]
+    }
+  },
+  "2": {
+    "02E9-3": {
+      "up": [
+        "circuitBoard",
+        "0220",
+        "0261",
+        "022A"
+      ],
+      "down": [
+        "024A"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EE-2": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "024A"
+      ],
+      "left": [
+        "circuitBoard"
+      ],
+      "right": [
+        "circuitBoard",
+        "0220",
+        "0261",
+        "022A"
+      ]
+    },
+    "02EA-2": {
+      "up": [],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "024A",
+        "0220",
+        "0261",
+        "022A"
+      ]
+    },
+    "02ED-2": {
+      "up": [
+        "circuitBoard",
+        "0261",
+        "022A"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "024A"
+      ],
+      "right": [
+        "circuitBoard",
+        "0220"
+      ]
+    },
+    "02E9-2": {
+      "up": [],
+      "down": [
+        "0220"
+      ],
+      "left": [
+        "circuitBoard",
+        "024A",
+        "0261",
+        "022A"
+      ],
+      "right": []
+    },
+    "02EE-1": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "0220",
+        "024A"
+      ],
+      "left": [
+        "circuitBoard",
+        "0261"
+      ],
+      "right": [
+        "circuitBoard",
+        "022A"
+      ]
+    },
+    "02EC-1": {
+      "up": [
+        "circuitBoard",
+        "0261"
+      ],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "0220",
+        "022A",
+        "024A"
+      ]
+    },
+    "02E8-1": {
+      "up": [
+        "0261"
+      ],
+      "down": [
+        "circuitBoard",
+        "0220",
+        "022A",
+        "024A"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02ED-1": {
+      "up": [
+        "circuitBoard"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "0220",
+        "0261",
+        "024A"
+      ],
+      "right": [
+        "circuitBoard",
+        "022A"
+      ]
+    },
+    "02EA-1": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "022A",
+        "0220",
+        "0261",
+        "024A"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02E9-1": {
+      "up": [],
+      "down": [
+        "022A"
+      ],
+      "left": [
+        "circuitBoard",
+        "0220",
+        "0261",
+        "024A"
+      ],
+      "right": []
+    }
+  },
+  "3": {
+    "02E8-5": {
+      "up": [
+        "02B1"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "022A",
+        "028C",
+        "0299",
+        "021D",
+        "023A",
+        "02A7",
+        "0247",
+        "02CD"
+      ],
+      "right": []
+    },
+    "02EE-5": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "022A"
+      ],
+      "left": [
+        "circuitBoard",
+        "028C",
+        "0299",
+        "021D",
+        "023A",
+        "02A7",
+        "0247",
+        "02CD"
+      ],
+      "right": [
+        "circuitBoard",
+        "02B1"
+      ]
+    },
+    "02E9-4": {
+      "up": [
+        "circuitBoard",
+        "02B1",
+        "028C",
+        "0299",
+        "021D",
+        "023A",
+        "02A7",
+        "0247",
+        "02CD"
+      ],
+      "down": [
+        "022A"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02ED-4": {
+      "up": [
+        "circuitBoard",
+        "028C"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "0299",
+        "021D",
+        "023A",
+        "02A7",
+        "0247",
+        "02CD"
+      ],
+      "right": [
+        "circuitBoard",
+        "02B1",
+        "022A"
+      ]
+    },
+    "02E8-4": {
+      "up": [
+        "028C"
+      ],
+      "down": [
+        "circuitBoard",
+        "02B1",
+        "022A",
+        "0299",
+        "021D",
+        "023A",
+        "02A7",
+        "0247",
+        "02CD"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EE-4": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "0299"
+      ],
+      "left": [
+        "circuitBoard",
+        "021D",
+        "023A",
+        "02A7",
+        "0247",
+        "02CD"
+      ],
+      "right": [
+        "circuitBoard",
+        "028C",
+        "02B1",
+        "022A"
+      ]
+    },
+    "02E9-3": {
+      "up": [
+        "circuitBoard",
+        "028C",
+        "02B1",
+        "022A",
+        "021D",
+        "023A",
+        "02A7",
+        "0247",
+        "02CD"
+      ],
+      "down": [
+        "0299"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02ED-3": {
+      "up": [
+        "circuitBoard",
+        "021D",
+        "02A7",
+        "02CD",
+        "0247",
+        "023A"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "023A",
+        "0247",
+        "02A7",
+        "02CD",
+        "021D"
+      ],
+      "right": [
+        "circuitBoard",
+        "0299",
+        "028C",
+        "02B1",
+        "022A"
+      ]
+    },
+    "02EE-2": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "0299",
+        "023A",
+        "028C",
+        "02B1",
+        "022A",
+        "0247",
+        "02A7",
+        "02CD"
+      ],
+      "left": [
+        "circuitBoard",
+        "02A7",
+        "02CD",
+        "0247",
+        "023A",
+        "0299",
+        "028C",
+        "02B1",
+        "022A"
+      ],
+      "right": [
+        "circuitBoard",
+        "021D"
+      ]
+    },
+    "02E8-3": {
+      "up": [
+        "021D"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "02A7",
+        "0299",
+        "023A",
+        "028C",
+        "02CD",
+        "02B1",
+        "022A",
+        "0247"
+      ],
+      "right": []
+    },
+    "02ED-1": {
+      "up": [
+        "circuitBoard",
+        "02A7"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "02CD",
+        "0247",
+        "023A",
+        "0299",
+        "021D",
+        "028C",
+        "02B1",
+        "022A"
+      ],
+      "right": [
+        "circuitBoard",
+        "021D",
+        "0299",
+        "023A",
+        "028C",
+        "02B1",
+        "022A",
+        "0247",
+        "02CD"
+      ]
+    },
+    "02E8-2": {
+      "up": [
+        "02A7"
+      ],
+      "down": [
+        "circuitBoard",
+        "021D",
+        "02CD",
+        "0299",
+        "023A",
+        "0247",
+        "028C",
+        "02B1",
+        "022A"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EE-1": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "0247",
+        "023A",
+        "0299",
+        "021D",
+        "028C",
+        "02A7",
+        "02B1",
+        "022A"
+      ],
+      "left": [
+        "circuitBoard",
+        "02CD"
+      ],
+      "right": [
+        "circuitBoard",
+        "02A7",
+        "021D",
+        "0299",
+        "023A",
+        "028C",
+        "02B1",
+        "022A",
+        "0247"
+      ]
+    },
+    "02EC-1": {
+      "up": [
+        "circuitBoard",
+        "02CD"
+      ],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "02A7",
+        "021D",
+        "0247",
+        "023A",
+        "0299",
+        "028C",
+        "02B1",
+        "022A"
+      ]
+    },
+    "02E8-1": {
+      "up": [
+        "02CD"
+      ],
+      "down": [
+        "circuitBoard",
+        "02A7",
+        "021D",
+        "0247",
+        "023A",
+        "0299",
+        "028C",
+        "02B1",
+        "022A"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02ED-2": {
+      "up": [
+        "circuitBoard",
+        "02A7",
+        "02CD",
+        "021D",
+        "0299",
+        "023A",
+        "028C",
+        "02B1",
+        "022A"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "0247"
+      ],
+      "right": [
+        "circuitBoard",
+        "023A",
+        "0299",
+        "021D",
+        "028C",
+        "02A7",
+        "02B1",
+        "022A",
+        "02CD"
+      ]
+    },
+    "02EC-2": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "0247"
+      ],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "023A",
+        "02A7",
+        "02CD",
+        "021D",
+        "0299",
+        "028C",
+        "02B1",
+        "022A"
+      ]
+    },
+    "02E9-1": {
+      "up": [
+        "circuitBoard",
+        "023A",
+        "02A7",
+        "02CD",
+        "021D",
+        "0299",
+        "028C",
+        "02B1",
+        "022A"
+      ],
+      "down": [
+        "0247"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EE-3": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "023A"
+      ],
+      "left": [
+        "circuitBoard",
+        "0247",
+        "02A7",
+        "02CD",
+        "021D",
+        "0299",
+        "028C",
+        "02B1",
+        "022A"
+      ],
+      "right": [
+        "circuitBoard",
+        "0299",
+        "021D",
+        "028C",
+        "02A7",
+        "02B1",
+        "022A",
+        "02CD",
+        "0247"
+      ]
+    },
+    "02E9-2": {
+      "up": [
+        "circuitBoard",
+        "0299",
+        "021D",
+        "0247",
+        "028C",
+        "02A7",
+        "02CD",
+        "02B1",
+        "022A"
+      ],
+      "down": [
+        "023A"
+      ],
+      "left": [],
+      "right": []
+    }
+  },
+  "4": {
+    "02E8-1": {
+      "up": [
+        "023C"
+      ],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "024A",
+        "02A9",
+        "02B4"
+      ]
+    },
+    "02EE-1": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "024A",
+        "02A9",
+        "02B4"
+      ],
+      "left": [
+        "circuitBoard",
+        "023C"
+      ],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02EA-1": {
+      "up": [],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "023C",
+        "024A",
+        "02A9",
+        "02B4"
+      ],
+      "right": []
+    },
+    "02ED-1": {
+      "up": [
+        "circuitBoard",
+        "023C"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "02A9",
+        "02B4"
+      ],
+      "right": [
+        "circuitBoard",
+        "024A"
+      ]
+    },
+    "02E9-1": {
+      "up": [],
+      "down": [
+        "024A"
+      ],
+      "left": [
+        "circuitBoard",
+        "023C",
+        "02A9",
+        "02B4"
+      ],
+      "right": []
+    },
+    "02EE-2": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "02B4"
+      ],
+      "left": [
+        "circuitBoard",
+        "02A9"
+      ],
+      "right": [
+        "circuitBoard",
+        "024A",
+        "023C"
+      ]
+    },
+    "02E8-2": {
+      "up": [
+        "02A9"
+      ],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "024A",
+        "02B4",
+        "023C"
+      ]
+    },
+    "02ED-2": {
+      "up": [
+        "circuitBoard",
+        "02A9",
+        "024A",
+        "023C"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard"
+      ],
+      "right": [
+        "circuitBoard",
+        "02B4"
+      ]
+    },
+    "02EB-1": {
+      "up": [],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "02B4",
+        "02A9",
+        "024A",
+        "023C"
+      ]
+    },
+    "02E9-2": {
+      "up": [],
+      "down": [
+        "02B4"
+      ],
+      "left": [
+        "circuitBoard",
+        "02A9",
+        "024A",
+        "023C"
+      ],
+      "right": []
+    }
+  },
+  "5": {
+    "02E9-1": {
+      "up": [],
+      "down": [
+        "0265"
+      ],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "02CD",
+        "0261",
+        "02C9",
+        "0264",
+        "02CC",
+        "0229"
+      ]
+    },
+    "02ED-2": {
+      "up": [
+        "circuitBoard",
+        "02CD",
+        "02C9",
+        "0261",
+        "0264",
+        "02CC",
+        "0229"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "0265"
+      ],
+      "right": [
+        "circuitBoard",
+        "0261",
+        "02C9",
+        "0264",
+        "02CC",
+        "02CD",
+        "0229"
+      ]
+    },
+    "02EE-1": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "0265",
+        "0261",
+        "02C9",
+        "0264",
+        "02CC",
+        "0229"
+      ],
+      "left": [
+        "circuitBoard",
+        "02CD"
+      ],
+      "right": [
+        "circuitBoard",
+        "02C9",
+        "0261",
+        "0264",
+        "0265",
+        "02CC",
+        "0229"
+      ]
+    },
+    "02E8-1": {
+      "up": [
+        "02CD"
+      ],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "0265",
+        "0261",
+        "02C9",
+        "0264",
+        "02CC",
+        "0229"
+      ]
+    },
+    "02ED-1": {
+      "up": [
+        "circuitBoard"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "02CD",
+        "0265",
+        "0261",
+        "02C9",
+        "0264",
+        "02CC",
+        "0229"
+      ],
+      "right": [
+        "circuitBoard",
+        "02C9",
+        "0261",
+        "0264",
+        "0265",
+        "02CC",
+        "02CD",
+        "0229"
+      ]
+    },
+    "02EA-1": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "02CD",
+        "02C9",
+        "0265",
+        "0261",
+        "0264",
+        "02CC",
+        "0229"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EE-2": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "0261",
+        "0264",
+        "0265",
+        "02CC",
+        "02CD",
+        "0229"
+      ],
+      "left": [
+        "circuitBoard",
+        "02CD",
+        "0265",
+        "0261",
+        "0264",
+        "02CC",
+        "0229"
+      ],
+      "right": [
+        "circuitBoard",
+        "02C9"
+      ]
+    },
+    "02E8-2": {
+      "up": [
+        "02C9"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "02CD",
+        "0261",
+        "0264",
+        "0265",
+        "02CC",
+        "0229"
+      ],
+      "right": []
+    },
+    "02ED-3": {
+      "up": [
+        "circuitBoard",
+        "02C9",
+        "02CD",
+        "0265",
+        "0261"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "0261",
+        "0265",
+        "02CD",
+        "02C9"
+      ],
+      "right": [
+        "circuitBoard",
+        "0264",
+        "02CC",
+        "0229"
+      ]
+    },
+    "02EE-3": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "0261"
+      ],
+      "left": [
+        "circuitBoard",
+        "0265",
+        "02CD",
+        "02C9",
+        "0264",
+        "02CC",
+        "0229"
+      ],
+      "right": [
+        "circuitBoard",
+        "02C9",
+        "0264",
+        "02CC",
+        "02CD",
+        "0229",
+        "0265"
+      ]
+    },
+    "02E9-2": {
+      "up": [
+        "circuitBoard",
+        "0265",
+        "02CD",
+        "02C9",
+        "0264",
+        "02CC",
+        "0229"
+      ],
+      "down": [
+        "0261"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EE-4": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "0264"
+      ],
+      "left": [
+        "circuitBoard",
+        "02C9",
+        "0261",
+        "0265",
+        "02CD"
+      ],
+      "right": [
+        "circuitBoard",
+        "02CC",
+        "0229"
+      ]
+    },
+    "02E9-3": {
+      "up": [
+        "circuitBoard",
+        "02CC",
+        "02C9",
+        "0261",
+        "0229",
+        "0265",
+        "02CD"
+      ],
+      "down": [
+        "0264"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02ED-4": {
+      "up": [
+        "circuitBoard",
+        "02CC"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "0264",
+        "02C9",
+        "0261",
+        "0265",
+        "02CD"
+      ],
+      "right": [
+        "circuitBoard",
+        "0229"
+      ]
+    },
+    "02E8-3": {
+      "up": [
+        "02CC"
+      ],
+      "down": [
+        "circuitBoard",
+        "0264",
+        "0229",
+        "02C9",
+        "0261",
+        "0265",
+        "02CD"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EC-1": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "0229"
+      ],
+      "left": [
+        "circuitBoard",
+        "02CC",
+        "0264",
+        "02C9",
+        "0261",
+        "0265",
+        "02CD"
+      ],
+      "right": []
+    },
+    "02E9-4": {
+      "up": [
+        "circuitBoard",
+        "02CC",
+        "0264",
+        "02C9",
+        "0261",
+        "0265",
+        "02CD"
+      ],
+      "down": [
+        "0229"
+      ],
+      "left": [],
+      "right": []
+    }
+  },
+  "6": {
+    "02E9-1": {
+      "up": [
+        "circuitBoard",
+        "0247",
+        "0265"
+      ],
+      "down": [
+        "02B1"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EE-1": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "02B1"
+      ],
+      "left": [
+        "circuitBoard"
+      ],
+      "right": [
+        "circuitBoard",
+        "0247",
+        "0265"
+      ]
+    },
+    "02EC-1": {
+      "up": [
+        "circuitBoard"
+      ],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "02B1",
+        "0247",
+        "0265"
+      ]
+    },
+    "02EA-1": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "02B1",
+        "0247",
+        "0265"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02ED-1": {
+      "up": [
+        "circuitBoard",
+        "0247"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "02B1"
+      ],
+      "right": [
+        "circuitBoard",
+        "0265"
+      ]
+    },
+    "02E8-1": {
+      "up": [
+        "0247"
+      ],
+      "down": [
+        "circuitBoard",
+        "02B1",
+        "0265"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EE-2": {
+      "up": [],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "0247",
+        "02B1"
+      ],
+      "right": [
+        "circuitBoard",
+        "0265"
+      ]
+    },
+    "02ED-2": {
+      "up": [
+        "circuitBoard"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "0247",
+        "0265",
+        "02B1"
+      ],
+      "right": [
+        "circuitBoard",
+        "0265",
+        "0247",
+        "02B1"
+      ]
+    },
+    "02EA-2": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "0247",
+        "0265",
+        "02B1"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EC-2": {
+      "up": [],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "0247",
+        "0265",
+        "02B1"
+      ],
+      "right": []
+    },
+    "02EE-3": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "0265"
+      ],
+      "left": [
+        "circuitBoard",
+        "0247",
+        "02B1"
+      ],
+      "right": [
+        "circuitBoard",
+        "0247",
+        "02B1"
+      ]
+    },
+    "02E9-2": {
+      "up": [
+        "circuitBoard",
+        "0247",
+        "02B1"
+      ],
+      "down": [
+        "0265"
+      ],
+      "left": [],
+      "right": []
+    }
+  },
+  "7": {
+    "02E8-1": {
+      "up": [
+        "02CA"
+      ],
+      "down": [
+        "circuitBoard",
+        "0262",
+        "0298"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EC-1": {
+      "up": [
+        "circuitBoard",
+        "02CA"
+      ],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "0262",
+        "0298"
+      ]
+    },
+    "02EE-1": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "0298"
+      ],
+      "left": [
+        "circuitBoard",
+        "02CA"
+      ],
+      "right": [
+        "circuitBoard",
+        "0262"
+      ]
+    },
+    "02EC-2": {
+      "up": [
+        "circuitBoard",
+        "0262"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "02CA",
+        "0298"
+      ],
+      "right": []
+    },
+    "02E8-2": {
+      "up": [
+        "0262"
+      ],
+      "down": [
+        "circuitBoard",
+        "02CA",
+        "0298"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EC-3": {
+      "up": [
+        "circuitBoard",
+        "02CA",
+        "0262"
+      ],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "0298"
+      ]
+    },
+    "02EE-2": {
+      "up": [],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [
+        "circuitBoard",
+        "02CA",
+        "0262"
+      ],
+      "right": [
+        "circuitBoard",
+        "0298"
+      ]
+    },
+    "02EB-1": {
+      "up": [
+        "circuitBoard",
+        "0298",
+        "02CA",
+        "0262"
+      ],
+      "down": [],
+      "left": [],
+      "right": []
+    },
+    "02E8-3": {
+      "up": [
+        "0298"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "02CA",
+        "0262"
+      ],
+      "right": []
+    }
+  },
+  "8": {
+    "02E9-3": {
+      "up": [],
+      "down": [
+        "0298"
+      ],
+      "left": [
+        "circuitBoard",
+        "028C",
+        "02A9",
+        "02B2",
+        "024A"
+      ],
+      "right": []
+    },
+    "02ED-2": {
+      "up": [
+        "circuitBoard",
+        "028C"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "02A9",
+        "02B2",
+        "024A"
+      ],
+      "right": [
+        "circuitBoard",
+        "0298"
+      ]
+    },
+    "02EC-1": {
+      "up": [
+        "circuitBoard",
+        "028C"
+      ],
+      "down": [
+        "circuitBoard",
+        "0298",
+        "02A9",
+        "02B2",
+        "024A"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02E8-2": {
+      "up": [
+        "028C"
+      ],
+      "down": [
+        "circuitBoard",
+        "0298",
+        "02A9",
+        "02B2",
+        "024A"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EE-1": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "02A9"
+      ],
+      "left": [
+        "circuitBoard",
+        "02B2",
+        "024A"
+      ],
+      "right": [
+        "circuitBoard",
+        "0298",
+        "028C"
+      ]
+    },
+    "02E9-2": {
+      "up": [
+        "circuitBoard",
+        "0298",
+        "02B2",
+        "024A",
+        "028C"
+      ],
+      "down": [
+        "02A9"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02ED-1": {
+      "up": [
+        "circuitBoard",
+        "02B2"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "024A"
+      ],
+      "right": [
+        "circuitBoard",
+        "02A9",
+        "0298",
+        "028C"
+      ]
+    },
+    "02E8-1": {
+      "up": [
+        "02B2"
+      ],
+      "down": [
+        "circuitBoard",
+        "024A",
+        "02A9",
+        "0298",
+        "028C"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02E9-1": {
+      "up": [],
+      "down": [
+        "024A"
+      ],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "02B2",
+        "02A9",
+        "0298",
+        "028C"
+      ]
+    }
+  },
+  "9": {
+    "02E9-3": {
+      "up": [],
+      "down": [
+        "028F"
+      ],
+      "left": [
+        "circuitBoard",
+        "02B4",
+        "02C9",
+        "0299"
+      ],
+      "right": []
+    },
+    "02ED-2": {
+      "up": [
+        "circuitBoard",
+        "02C9",
+        "0299"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "02B4"
+      ],
+      "right": [
+        "circuitBoard",
+        "028F"
+      ]
+    },
+    "02EE-2": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "02B4"
+      ],
+      "left": [
+        "circuitBoard"
+      ],
+      "right": [
+        "circuitBoard",
+        "028F",
+        "02C9",
+        "0299"
+      ]
+    },
+    "02E9-2": {
+      "up": [
+        "circuitBoard",
+        "028F",
+        "02C9",
+        "0299"
+      ],
+      "down": [
+        "02B4"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EA-2": {
+      "up": [],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "02B4",
+        "028F",
+        "02C9",
+        "0299"
+      ]
+    },
+    "02EE-1": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "028F",
+        "02B4"
+      ],
+      "left": [
+        "circuitBoard",
+        "02C9"
+      ],
+      "right": [
+        "circuitBoard",
+        "0299"
+      ]
+    },
+    "02EC-1": {
+      "up": [
+        "circuitBoard",
+        "02C9"
+      ],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "028F",
+        "0299",
+        "02B4"
+      ]
+    },
+    "02E8-1": {
+      "up": [
+        "02C9"
+      ],
+      "down": [
+        "circuitBoard",
+        "028F",
+        "0299",
+        "02B4"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02ED-1": {
+      "up": [
+        "circuitBoard"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "028F",
+        "02C9",
+        "02B4"
+      ],
+      "right": [
+        "circuitBoard",
+        "0299"
+      ]
+    },
+    "02EA-1": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "0299",
+        "028F",
+        "02C9",
+        "02B4"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02E9-1": {
+      "up": [],
+      "down": [
+        "0299"
+      ],
+      "left": [
+        "circuitBoard",
+        "028F",
+        "02C9",
+        "02B4"
+      ],
+      "right": []
+    }
+  },
+  "10": {
+    "02E9-2": {
+      "up": [
+        "circuitBoard",
+        "0264",
+        "0247",
+        "0265"
+      ],
+      "down": [
+        "024B"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EC-2": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "024B"
+      ],
+      "left": [
+        "circuitBoard",
+        "0264",
+        "0247",
+        "0265"
+      ],
+      "right": []
+    },
+    "02ED-1": {
+      "up": [
+        "circuitBoard",
+        "0264"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "0247",
+        "0265"
+      ],
+      "right": [
+        "circuitBoard",
+        "024B"
+      ]
+    },
+    "02E8-2": {
+      "up": [
+        "0264"
+      ],
+      "down": [
+        "circuitBoard",
+        "024B",
+        "0247",
+        "0265"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EE-1": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "0247"
+      ],
+      "left": [
+        "circuitBoard",
+        "0265"
+      ],
+      "right": [
+        "circuitBoard",
+        "0264",
+        "024B"
+      ]
+    },
+    "02E9-1": {
+      "up": [
+        "circuitBoard",
+        "0264",
+        "0265",
+        "024B"
+      ],
+      "down": [
+        "0247"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EC-1": {
+      "up": [
+        "circuitBoard",
+        "0265"
+      ],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "0247",
+        "0264",
+        "024B"
+      ]
+    },
+    "02E8-1": {
+      "up": [
+        "0265"
+      ],
+      "down": [
+        "circuitBoard",
+        "0247",
+        "0264",
+        "024B"
+      ],
+      "left": [],
+      "right": []
+    }
+  },
+  "11": {
+    "02E9-2": {
+      "up": [
+        "circuitBoard",
+        "02CC",
+        "02B1",
+        "02CD"
+      ],
+      "down": [
+        "02B5"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EC-2": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "02B5"
+      ],
+      "left": [
+        "circuitBoard",
+        "02CC",
+        "02B1",
+        "02CD"
+      ],
+      "right": []
+    },
+    "02ED-1": {
+      "up": [
+        "circuitBoard",
+        "02CC"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "02B1",
+        "02CD"
+      ],
+      "right": [
+        "circuitBoard",
+        "02B5"
+      ]
+    },
+    "02E8-2": {
+      "up": [
+        "02CC"
+      ],
+      "down": [
+        "circuitBoard",
+        "02B5",
+        "02B1",
+        "02CD"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EE-1": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "02B1"
+      ],
+      "left": [
+        "circuitBoard",
+        "02CD"
+      ],
+      "right": [
+        "circuitBoard",
+        "02CC",
+        "02B5"
+      ]
+    },
+    "02E9-1": {
+      "up": [
+        "circuitBoard",
+        "02CC",
+        "02CD",
+        "02B5"
+      ],
+      "down": [
+        "02B1"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EC-1": {
+      "up": [
+        "circuitBoard",
+        "02CD"
+      ],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "02B1",
+        "02CC",
+        "02B5"
+      ]
+    },
+    "02E8-1": {
+      "up": [
+        "02CD"
+      ],
+      "down": [
+        "circuitBoard",
+        "02B1",
+        "02CC",
+        "02B5"
+      ],
+      "left": [],
+      "right": []
+    }
+  },
+  "12": {
+    "02E8-1": {
+      "up": [
+        "0261"
+      ],
+      "down": [
+        "circuitBoard",
+        "0264"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02ED-1": {
+      "up": [
+        "circuitBoard",
+        "0261"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard"
+      ],
+      "right": [
+        "circuitBoard",
+        "0264"
+      ]
+    },
+    "02EC-3": {
+      "up": [],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "0261",
+        "0264"
+      ]
+    },
+    "02EB-1": {
+      "up": [
+        "circuitBoard",
+        "0261",
+        "0264"
+      ],
+      "down": [],
+      "left": [],
+      "right": []
+    },
+    "02EE-1": {
+      "up": [],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [
+        "circuitBoard",
+        "0261"
+      ],
+      "right": [
+        "circuitBoard",
+        "0264"
+      ]
+    },
+    "02EC-4": {
+      "up": [
+        "circuitBoard",
+        "0261",
+        "0264"
+      ],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EB-2": {
+      "up": [
+        "circuitBoard",
+        "0261",
+        "0264"
+      ],
+      "down": [],
+      "left": [],
+      "right": []
+    },
+    "02ED-2": {
+      "up": [
+        "circuitBoard"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "0261"
+      ],
+      "right": [
+        "circuitBoard",
+        "0264"
+      ]
+    },
+    "02EC-1": {
+      "up": [
+        "circuitBoard"
+      ],
+      "down": [
+        "circuitBoard",
+        "0261",
+        "0264"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EA-1": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "0261",
+        "0264"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EE-2": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "0264"
+      ],
+      "left": [
+        "circuitBoard",
+        "0261"
+      ],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02EC-2": {
+      "up": [
+        "circuitBoard"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "0264",
+        "0261"
+      ],
+      "right": []
+    },
+    "02EA-2": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "0264",
+        "0261"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EC-5": {
+      "up": [
+        "circuitBoard",
+        "0261"
+      ],
+      "down": [
+        "circuitBoard",
+        "0264"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02E9-1": {
+      "up": [
+        "circuitBoard",
+        "0261"
+      ],
+      "down": [
+        "0264"
+      ],
+      "left": [],
+      "right": []
+    }
+  },
+  "13": {
+    "02E8-1": {
+      "up": [
+        "02C9"
+      ],
+      "down": [
+        "circuitBoard",
+        "02CC"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EC-2": {
+      "up": [
+        "circuitBoard",
+        "02C9"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "02CC"
+      ],
+      "right": []
+    },
+    "02EE-2": {
+      "up": [],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [
+        "circuitBoard",
+        "02CC"
+      ],
+      "right": [
+        "circuitBoard",
+        "02C9"
+      ]
+    },
+    "02EC-6": {
+      "up": [
+        "circuitBoard",
+        "02C9",
+        "02CC"
+      ],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EB-2": {
+      "up": [
+        "circuitBoard",
+        "02C9",
+        "02CC"
+      ],
+      "down": [],
+      "left": [],
+      "right": []
+    },
+    "02ED-2": {
+      "up": [
+        "circuitBoard"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "02CC"
+      ],
+      "right": [
+        "circuitBoard",
+        "02C9"
+      ]
+    },
+    "02EC-1": {
+      "up": [
+        "circuitBoard"
+      ],
+      "down": [
+        "circuitBoard",
+        "02C9",
+        "02CC"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EA-1": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "02C9",
+        "02CC"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EE-1": {
+      "up": [],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [
+        "circuitBoard",
+        "02CC"
+      ],
+      "right": [
+        "circuitBoard",
+        "02C9"
+      ]
+    },
+    "02EC-5": {
+      "up": [
+        "circuitBoard",
+        "02C9",
+        "02CC"
+      ],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EB-1": {
+      "up": [
+        "circuitBoard",
+        "02C9",
+        "02CC"
+      ],
+      "down": [],
+      "left": [],
+      "right": []
+    },
+    "02ED-1": {
+      "up": [
+        "circuitBoard"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "02CC"
+      ],
+      "right": [
+        "circuitBoard",
+        "02C9"
+      ]
+    },
+    "02EA-2": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "02CC",
+        "02C9"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EC-3": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "02CC"
+      ],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "02C9"
+      ]
+    },
+    "02EC-4": {
+      "up": [
+        "circuitBoard",
+        "02C9"
+      ],
+      "down": [
+        "circuitBoard",
+        "02CC"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02E9-1": {
+      "up": [
+        "circuitBoard",
+        "02C9"
+      ],
+      "down": [
+        "02CC"
+      ],
+      "left": [],
+      "right": []
+    }
+  },
+  "14": {
+    "02E9-1": {
+      "up": [],
+      "down": [
+        "023A"
+      ],
+      "left": [],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02ED-2": {
+      "up": [],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "023A"
+      ],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02EB-2": {
+      "up": [],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "023A"
+      ],
+      "right": []
+    },
+    "02ED-1": {
+      "up": [
+        "circuitBoard"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard"
+      ],
+      "right": [
+        "circuitBoard",
+        "023A"
+      ]
+    },
+    "02EA-1": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "023A"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EB-1": {
+      "up": [],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "023A"
+      ]
+    }
+  },
+  "15": {
+    "02E8-1": {
+      "up": [
+        "0220"
+      ],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EB-1": {
+      "up": [
+        "circuitBoard",
+        "0220"
+      ],
+      "down": [],
+      "left": [],
+      "right": []
+    }
+  },
+  "16": {
+    "02E8-1": {
+      "up": [
+        "024C"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard"
+      ],
+      "right": []
+    },
+    "02EE-1": {
+      "up": [],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [
+        "circuitBoard"
+      ],
+      "right": [
+        "circuitBoard",
+        "024C"
+      ]
+    },
+    "02EA-1": {
+      "up": [],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "024C"
+      ]
+    },
+    "02ED-1": {
+      "up": [
+        "circuitBoard",
+        "024C"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard"
+      ],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02EB-2": {
+      "up": [],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "024C"
+      ],
+      "right": []
+    },
+    "02EB-1": {
+      "up": [],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "024C"
+      ]
+    }
+  },
+  "17": {
+    "02E8-1": {
+      "up": [
+        "021D"
+      ],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EB-1": {
+      "up": [
+        "circuitBoard",
+        "021D"
+      ],
+      "down": [],
+      "left": [],
+      "right": []
+    }
+  },
+  "18": {
+    "02E8-1": {
+      "up": [
+        "02B4"
+      ],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EC-1": {
+      "up": [
+        "circuitBoard",
+        "02B4"
+      ],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EB-1": {
+      "up": [
+        "circuitBoard",
+        "02B4"
+      ],
+      "down": [],
+      "left": [],
+      "right": []
+    }
+  },
+  "19": {
+    "02E8-1": {
+      "up": [
+        "0262"
+      ],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EC-2": {
+      "up": [
+        "circuitBoard",
+        "0262"
+      ],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02EE-2": {
+      "up": [],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [
+        "circuitBoard",
+        "0262"
+      ],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02EC-3": {
+      "up": [
+        "circuitBoard"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "0262"
+      ],
+      "right": []
+    },
+    "02EE-1": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "0262"
+      ],
+      "left": [
+        "circuitBoard"
+      ],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02EA-2": {
+      "up": [],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "0262"
+      ]
+    },
+    "02EC-1": {
+      "up": [
+        "circuitBoard"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "0262"
+      ],
+      "right": []
+    },
+    "02EA-1": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "0262"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02ED-1": {
+      "up": [
+        "circuitBoard",
+        "0262"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard"
+      ],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02ED-2": {
+      "up": [],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "0262"
+      ],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02EB-2": {
+      "up": [],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "0262"
+      ],
+      "right": []
+    },
+    "02EB-1": {
+      "up": [],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "0262"
+      ]
+    },
+    "02EC-4": {
+      "up": [],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "0262"
+      ]
+    },
+    "02ED-3": {
+      "up": [
+        "circuitBoard",
+        "0262"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard"
+      ],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02EB-3": {
+      "up": [],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "0262"
+      ]
+    },
+    "02EC-5": {
+      "up": [],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [
+        "circuitBoard",
+        "0262"
+      ],
+      "right": []
+    },
+    "02EB-4": {
+      "up": [
+        "circuitBoard",
+        "0262"
+      ],
+      "down": [],
+      "left": [],
+      "right": []
+    }
+  },
+  "20": {
+    "02E8-1": {
+      "up": [
+        "02CA"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard"
+      ],
+      "right": []
+    },
+    "02EE-1": {
+      "up": [],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [
+        "circuitBoard"
+      ],
+      "right": [
+        "circuitBoard",
+        "02CA"
+      ]
+    },
+    "02EA-1": {
+      "up": [],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "02CA"
+      ]
+    },
+    "02EC-2": {
+      "up": [
+        "circuitBoard",
+        "02CA"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard"
+      ],
+      "right": []
+    },
+    "02EE-2": {
+      "up": [],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [
+        "circuitBoard"
+      ],
+      "right": [
+        "circuitBoard",
+        "02CA"
+      ]
+    },
+    "02EC-1": {
+      "up": [
+        "circuitBoard"
+      ],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "02CA"
+      ]
+    },
+    "02EA-2": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "02CA"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02ED-1": {
+      "up": [
+        "circuitBoard",
+        "02CA"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard"
+      ],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02ED-2": {
+      "up": [],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "02CA"
+      ],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02EB-1": {
+      "up": [],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "02CA"
+      ]
+    },
+    "02EC-4": {
+      "up": [],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [
+        "circuitBoard",
+        "02CA"
+      ],
+      "right": []
+    },
+    "02ED-4": {
+      "up": [
+        "circuitBoard",
+        "02CA"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard"
+      ],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02EB-3": {
+      "up": [],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "02CA"
+      ]
+    },
+    "02EC-6": {
+      "up": [],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [
+        "circuitBoard",
+        "02CA"
+      ],
+      "right": []
+    },
+    "02EB-4": {
+      "up": [
+        "circuitBoard",
+        "02CA"
+      ],
+      "down": [],
+      "left": [],
+      "right": []
+    },
+    "02EC-3": {
+      "up": [],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "02CA"
+      ]
+    },
+    "02ED-3": {
+      "up": [
+        "circuitBoard",
+        "02CA"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard"
+      ],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02EB-2": {
+      "up": [],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "02CA"
+      ]
+    },
+    "02EC-5": {
+      "up": [],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [
+        "circuitBoard",
+        "02CA"
+      ],
+      "right": []
+    },
+    "02ED-5": {
+      "up": [
+        "circuitBoard",
+        "02CA"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard"
+      ],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02EC-8": {
+      "up": [],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [
+        "circuitBoard",
+        "02CA"
+      ],
+      "right": []
+    },
+    "02EB-5": {
+      "up": [
+        "circuitBoard",
+        "02CA"
+      ],
+      "down": [],
+      "left": [],
+      "right": []
+    },
+    "02EC-7": {
+      "up": [],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "02CA"
+      ]
+    },
+    "02ED-6": {
+      "up": [
+        "circuitBoard",
+        "02CA"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard"
+      ],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02EB-7": {
+      "up": [],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "02CA"
+      ],
+      "right": []
+    },
+    "02EC-9": {
+      "up": [],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "02CA"
+      ]
+    },
+    "02EB-6": {
+      "up": [
+        "circuitBoard",
+        "02CA"
+      ],
+      "down": [],
+      "left": [],
+      "right": []
+    }
+  },
+  "21": {
+    "02E8-1": {
+      "up": [
+        "0264"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard"
+      ],
+      "right": []
+    },
+    "02EE-1": {
+      "up": [],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [
+        "circuitBoard"
+      ],
+      "right": [
+        "circuitBoard",
+        "0264"
+      ]
+    },
+    "02EB-1": {
+      "up": [
+        "circuitBoard",
+        "0264"
+      ],
+      "down": [],
+      "left": [],
+      "right": []
+    },
+    "02EC-2": {
+      "up": [
+        "circuitBoard"
+      ],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "0264"
+      ]
+    },
+    "02EC-1": {
+      "up": [
+        "circuitBoard"
+      ],
+      "down": [
+        "circuitBoard",
+        "0264"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EA-1": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "0264"
+      ],
+      "left": [],
+      "right": []
+    }
+  },
+  "22": {
+    "02E8-2": {
+      "up": [
+        "0261"
+      ],
+      "down": [
+        "circuitBoard",
+        "0265"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EC-2": {
+      "up": [
+        "circuitBoard",
+        "0261"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "0265"
+      ],
+      "right": []
+    },
+    "02EE-1": {
+      "up": [],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [
+        "circuitBoard",
+        "0265"
+      ],
+      "right": [
+        "circuitBoard",
+        "0261"
+      ]
+    },
+    "02EC-3": {
+      "up": [
+        "circuitBoard",
+        "0261",
+        "0265"
+      ],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EB-1": {
+      "up": [
+        "circuitBoard",
+        "0261",
+        "0265"
+      ],
+      "down": [],
+      "left": [],
+      "right": []
+    },
+    "02EC-1": {
+      "up": [
+        "circuitBoard",
+        "0265"
+      ],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "0261"
+      ]
+    },
+    "02E8-1": {
+      "up": [
+        "0265"
+      ],
+      "down": [
+        "circuitBoard",
+        "0261"
+      ],
+      "left": [],
+      "right": []
+    }
+  },
+  "23": {
+    "02E8-2": {
+      "up": [
+        "02C9"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "02CD"
+      ],
+      "right": []
+    },
+    "02EE-1": {
+      "up": [],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [
+        "circuitBoard",
+        "02CD"
+      ],
+      "right": [
+        "circuitBoard",
+        "02C9"
+      ]
+    },
+    "02EB-1": {
+      "up": [
+        "circuitBoard",
+        "02C9",
+        "02CD"
+      ],
+      "down": [],
+      "left": [],
+      "right": []
+    },
+    "02EC-3": {
+      "up": [
+        "circuitBoard",
+        "02CD"
+      ],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "02C9"
+      ]
+    },
+    "02EC-2": {
+      "up": [
+        "circuitBoard",
+        "02CD"
+      ],
+      "down": [
+        "circuitBoard",
+        "02C9"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EC-1": {
+      "up": [
+        "circuitBoard",
+        "02CD"
+      ],
+      "down": [
+        "circuitBoard",
+        "02C9"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02E8-1": {
+      "up": [
+        "02CD"
+      ],
+      "down": [
+        "circuitBoard",
+        "02C9"
+      ],
+      "left": [],
+      "right": []
+    }
+  },
+  "24": {
+    "02E8-1": {
+      "up": [
+        "02CC"
+      ],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EC-1": {
+      "up": [
+        "circuitBoard",
+        "02CC"
+      ],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EC-2": {
+      "up": [
+        "circuitBoard",
+        "02CC"
+      ],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EC-3": {
+      "up": [
+        "circuitBoard",
+        "02CC"
+      ],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EC-4": {
+      "up": [
+        "circuitBoard",
+        "02CC"
+      ],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EC-5": {
+      "up": [
+        "circuitBoard",
+        "02CC"
+      ],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EB-1": {
+      "up": [
+        "circuitBoard",
+        "02CC"
+      ],
+      "down": [],
+      "left": [],
+      "right": []
+    }
+  },
+  "25": {
+    "02E8-1": {
+      "up": [
+        "02B6"
+      ],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02EE-1": {
+      "up": [],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [
+        "circuitBoard",
+        "02B6"
+      ],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02EA-1": {
+      "up": [],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "02B6"
+      ],
+      "right": []
+    },
+    "02ED-1": {
+      "up": [
+        "circuitBoard",
+        "02B6"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard"
+      ],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02EB-1": {
+      "up": [],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "02B6"
+      ]
+    },
+    "02EB-2": {
+      "up": [],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "02B6"
+      ],
+      "right": []
+    }
+  },
+  "26": {
+    "02E8-1": {
+      "up": [
+        "02A7"
+      ],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EB-1": {
+      "up": [
+        "circuitBoard",
+        "02A7"
+      ],
+      "down": [],
+      "left": [],
+      "right": []
+    }
+  },
+  "27": {
+    "02E9-1": {
+      "up": [],
+      "down": [
+        "0248"
+      ],
+      "left": [],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02ED-2": {
+      "up": [],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "0248"
+      ],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02EB-2": {
+      "up": [],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "0248"
+      ],
+      "right": []
+    },
+    "02ED-1": {
+      "up": [
+        "circuitBoard"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard"
+      ],
+      "right": [
+        "circuitBoard",
+        "0248"
+      ]
+    },
+    "02EB-1": {
+      "up": [],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "0248"
+      ]
+    },
+    "02EA-1": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "0248"
+      ],
+      "left": [],
+      "right": []
+    }
+  },
+  "28": {
+    "02E8-1": {
+      "up": [
+        "028C"
+      ],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02ED-1": {
+      "up": [
+        "circuitBoard",
+        "028C"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard"
+      ],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02EC-3": {
+      "up": [],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "028C"
+      ]
+    },
+    "02EB-1": {
+      "up": [
+        "circuitBoard",
+        "028C"
+      ],
+      "down": [],
+      "left": [],
+      "right": []
+    },
+    "02EE-1": {
+      "up": [],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [
+        "circuitBoard",
+        "028C"
+      ],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02EC-4": {
+      "up": [
+        "circuitBoard",
+        "028C"
+      ],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EB-2": {
+      "up": [
+        "circuitBoard",
+        "028C"
+      ],
+      "down": [],
+      "left": [],
+      "right": []
+    },
+    "02ED-2": {
+      "up": [
+        "circuitBoard"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "028C"
+      ],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02EC-1": {
+      "up": [
+        "circuitBoard"
+      ],
+      "down": [
+        "circuitBoard",
+        "028C"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EA-1": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "028C"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EE-2": {
+      "up": [],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [
+        "circuitBoard",
+        "028C"
+      ],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02EB-3": {
+      "up": [
+        "circuitBoard",
+        "028C"
+      ],
+      "down": [],
+      "left": [],
+      "right": []
+    },
+    "02EC-2": {
+      "up": [
+        "circuitBoard"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "028C"
+      ],
+      "right": []
+    },
+    "02EA-2": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "028C"
+      ],
+      "left": [],
+      "right": []
+    }
+  },
+  "29": {
+    "02E8-1": {
+      "up": [
+        "028F"
+      ],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EC-1": {
+      "up": [
+        "circuitBoard",
+        "028F"
+      ],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02EE-1": {
+      "up": [],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [
+        "circuitBoard",
+        "028F"
+      ],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02EC-2": {
+      "up": [
+        "circuitBoard"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "028F"
+      ],
+      "right": []
+    },
+    "02EA-1": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "028F"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02ED-1": {
+      "up": [
+        "circuitBoard",
+        "028F"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard"
+      ],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02EB-1": {
+      "up": [],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "028F"
+      ]
+    },
+    "02ED-2": {
+      "up": [],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "028F"
+      ],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02EB-2": {
+      "up": [],
+      "down": [],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "028F"
+      ]
+    },
+    "02EB-3": {
+      "up": [],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "028F"
+      ],
+      "right": []
+    }
+  },
+  "30": {
+    "02E8-1": {
+      "up": [
+        "02B4"
+      ],
+      "down": [
+        "circuitBoard",
+        "024A",
+        "02B2"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02ED-1": {
+      "up": [
+        "circuitBoard",
+        "02B4"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard"
+      ],
+      "right": [
+        "circuitBoard",
+        "024A",
+        "02B2"
+      ]
+    },
+    "02EC-1": {
+      "up": [],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [],
+      "right": [
+        "circuitBoard",
+        "02B4",
+        "024A",
+        "02B2"
+      ]
+    },
+    "02EB-1": {
+      "up": [
+        "circuitBoard",
+        "02B4",
+        "024A",
+        "02B2"
+      ],
+      "down": [],
+      "left": [],
+      "right": []
+    },
+    "02EE-1": {
+      "up": [],
+      "down": [
+        "circuitBoard",
+        "024A"
+      ],
+      "left": [
+        "circuitBoard",
+        "02B4"
+      ],
+      "right": [
+        "circuitBoard",
+        "02B2"
+      ]
+    },
+    "02E9-1": {
+      "up": [
+        "circuitBoard",
+        "02B4",
+        "02B2"
+      ],
+      "down": [
+        "024A"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02ED-2": {
+      "up": [
+        "circuitBoard",
+        "02B2"
+      ],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "024A",
+        "02B4"
+      ],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02E8-2": {
+      "up": [
+        "02B2"
+      ],
+      "down": [
+        "circuitBoard",
+        "024A",
+        "02B4"
+      ],
+      "left": [],
+      "right": []
+    },
+    "02EE-2": {
+      "up": [],
+      "down": [
+        "circuitBoard"
+      ],
+      "left": [
+        "circuitBoard",
+        "02B2",
+        "024A",
+        "02B4"
+      ],
+      "right": [
+        "circuitBoard"
+      ]
+    },
+    "02EA-1": {
+      "up": [],
+      "down": [],
+      "left": [
+        "circuitBoard",
+        "02B2",
+        "024A",
+        "02B4"
+      ],
+      "right": []
+    },
+    "02EB-2": {
+      "up": [
+        "circuitBoard",
+        "02B2",
+        "024A",
+        "02B4"
+      ],
+      "down": [],
+      "left": [],
+      "right": []
+    }
+  }
+}
