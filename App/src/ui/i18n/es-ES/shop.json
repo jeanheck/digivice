@@ -14,6 +14,12 @@
     },
     "genbuCardShop": {
       "name": "Tienda de Cartas"
+    },
+    "qingLongCardShop": {
+      "name": "Tienda de Cartas"
+    },
+    "zhuQueCardShop": {
+      "name": "Tienda de Cartas"
     }
   },
   "equipmentShop": {
@@ -40,6 +46,15 @@
     },
     "suzakuPawnshop": {
       "name": "Casa de Empeño Suzaku"
+    },
+    "qingLongArsenal": {
+      "name": "Armería Qing Long"
+    },
+    "zhuQueArsenal": {
+      "name": "Armería Zhu Que"
+    },
+    "zhuQuePawnshop": {
+      "name": "Casa de Empeño Zhu Que"
     }
   },
   "itemShop": {
@@ -60,6 +75,12 @@
     },
     "genbuItemShop": {
       "name": "Tienda Genbu"
+    },
+    "qingLongItemShop": {
+      "name": "Tienda Qing Long"
+    },
+    "zhuQueItemShop": {
+      "name": "Tienda Zhu Que"
     }
   }
 }

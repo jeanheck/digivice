@@ -3183,7 +3183,37 @@
     "worldLocation": {
       "x": 81,
       "y": 43
-    }
+    },
+    "cardShops": [
+      {
+        "id": "qingLongCardShop",
+        "coordinates": {
+          "x": 21,
+          "y": 40.5
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "equipmentShops": [
+      {
+        "id": "qingLongArsenal",
+        "coordinates": {
+          "x": 52,
+          "y": 74
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "itemShops": [
+      {
+        "id": "qingLongItemShop",
+        "coordinates": {
+          "x": 64,
+          "y": 66
+        },
+        "labelPlacement": "below"
+      }
+    ]
   },
   "029E": {
     "imageName": "Qing Long Tower",
@@ -3250,6 +3280,44 @@
           "y": 60
         },
         "labelPlacement": "above"
+      }
+    ],
+    "cardShops": [
+      {
+        "id": "zhuQueCardShop",
+        "coordinates": {
+          "x": 87,
+          "y": 83
+        },
+        "labelPlacement": "above"
+      }
+    ],
+    "equipmentShops": [
+      {
+        "id": "zhuQueArsenal",
+        "coordinates": {
+          "x": 58,
+          "y": 51
+        },
+        "labelPlacement": "below"
+      },
+      {
+        "id": "zhuQuePawnshop",
+        "coordinates": {
+          "x": 70,
+          "y": 71
+        },
+        "labelPlacement": "above"
+      }
+    ],
+    "itemShops": [
+      {
+        "id": "zhuQueItemShop",
+        "coordinates": {
+          "x": 65,
+          "y": 87
+        },
+        "labelPlacement": "below"
       }
     ]
   },
