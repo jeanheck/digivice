@@ -47,7 +47,9 @@
       "boss": "(Chefe Lv {level})",
       "tamer": "(Digimon de domador(a) {name} Lv {level})",
       "npc": "(Digimon de {name} Lv {level})",
-      "shop": "Loja · {location}"
+      "shop": "Loja · {location}",
+      "locationWithSector": "Localização · {sector} · {server}",
+      "locationWithServer": "Localização · {server}"
     },
     "noEnemiesOnMap": "Zona segura",
     "techniques": "Técnicas"

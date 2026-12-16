@@ -1,5 +1,6 @@
 import type { Journal } from "@/state/models";
 import type { MapRegion } from "@/shared/types/map-region.type";
+import type { MapSector } from "@/shared/types/map-sector.type";
 import type { MapTheme, MapThemeRef } from "@/shared/types/map-theme.type";
 import { MomentService } from "@/presentation/services/moment.service";
 import { MapBossRepository } from "@/presentation/repositories/map-boss.repository";
@@ -83,6 +84,20 @@ export class MapService {
 
   public static getThemeByMapId(id: string): MapThemeRef {
     return MapRepository.getMapById(id).theme ?? "asuka";
+  }
+
+  public static getSectorByMapId(id: string): MapSector | null {
+    return MapRepository.getMapById(id).sector ?? null;
+  }
+
+  public static getServerLabelKeyByMapId(id: string): string {
+    return this.getThemeByMapId(id) === "amaterasu"
+      ? "map.server.amaterasu"
+      : "map.server.asuka";
+  }
+
+  public static getSectorLabelKey(sector: MapSector): string {
+    return `map.sector.${sector}`;
   }
 
   public static resolveEffectiveTheme(

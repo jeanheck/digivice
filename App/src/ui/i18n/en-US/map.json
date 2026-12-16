@@ -1,5 +1,15 @@
 {
   "map": {
+    "sector": {
+      "east": "East Sector",
+      "south": "South Sector",
+      "west": "West Sector",
+      "north": "North Sector"
+    },
+    "server": {
+      "asuka": "Asuka",
+      "amaterasu": "Amaterasu"
+    },
     "0001": "East Sector (Asuka)",
     "0002": "South Sector (Asuka)",
     "0003": "West Sector (Asuka)",
