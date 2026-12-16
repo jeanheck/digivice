@@ -185,6 +185,7 @@ export class CircuitBoardModalPresenter {
     playerMapId: string,
     playerMapVariant: number | null,
     playerSeabedRoute: number | null,
+    selectedCellMapId: string | null,
     translateMap: (mapId: string) => string,
     translate: Translate,
   ): CircuitBoardModalViewModel {
@@ -197,12 +198,13 @@ export class CircuitBoardModalPresenter {
     const currentCellId = inside
       ? this.resolveCurrentCellId(route, playerMapId, playerMapVariant, playerSeabedRoute)
       : null;
+    const previewMapId = selectedCellMapId ?? (inside ? playerMapId : null);
 
     return {
       mode: "searchRoute",
       leftMapSlide: null,
       leftDiagram: this.buildDiagram(route, currentCellId, translateMap, translate),
-      rightMapSlide: inside ? this.buildMapSlide(playerMapId, []) : null,
+      rightMapSlide: previewMapId !== null ? this.buildMapSlide(previewMapId, []) : null,
       rightDiagram: null,
       holes: [],
       rightMessageKey: null,
@@ -372,6 +374,7 @@ export class CircuitBoardModalPresenter {
         id: cell.id,
         kind: "cell" as const,
         label: "",
+        targetMapId: cell.mapId,
         x: cell.x,
         y: cell.y,
         isCurrent: currentCellId === cell.id,
@@ -384,6 +387,7 @@ export class CircuitBoardModalPresenter {
         id: entry.id,
         kind: "entry" as const,
         label: translateMap(entry.surfaceMapId),
+        targetMapId: entry.surfaceMapId,
         x: entry.x,
         y: entry.y,
         isCurrent: false,

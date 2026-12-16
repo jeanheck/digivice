@@ -2,6 +2,7 @@
 import { computed } from "vue";
 import type {
   CircuitBoardDiagramEdgeViewModel,
+  CircuitBoardDiagramNodeKind,
   CircuitBoardDiagramNodeViewModel,
   CircuitBoardDiagramViewModel,
 } from "@/presentation/viewmodels/circuit-board/circuit-board-diagram.viewmodel";
@@ -9,6 +10,18 @@ import type { MobiusDesertSpecialAreaTheme } from "@/shared/types/mobius-desert-
 
 const props = defineProps<{
   diagram: CircuitBoardDiagramViewModel;
+}>();
+
+const emit = defineEmits<{
+  (
+    e: "select-node",
+    payload: {
+      id: string;
+      kind: CircuitBoardDiagramNodeKind;
+      targetMapId: string;
+      routeId: string;
+    },
+  ): void;
 }>();
 
 const cellSizePx = 64;
@@ -83,6 +96,15 @@ const connectionBars = computed(() => {
       return bar !== null;
     });
 });
+
+function onNodeClick(node: CircuitBoardDiagramNodeViewModel): void {
+  emit("select-node", {
+    id: node.id,
+    kind: node.kind,
+    targetMapId: node.targetMapId,
+    routeId: props.diagram.routeId,
+  });
+}
 </script>
 
 <template>
@@ -115,10 +137,11 @@ const connectionBars = computed(() => {
           }"
         />
 
-        <div
+        <button
           v-for="node in diagram.nodes"
           :key="node.id"
-          class="absolute flex items-center justify-center"
+          type="button"
+          class="absolute flex items-center justify-center border-0 p-0 cursor-pointer hover:brightness-110 transition-[filter]"
           :class="nodeBackgroundClass(node)"
           :style="{
             left: `${node.x - cellHalfPx}px`,
@@ -126,6 +149,7 @@ const connectionBars = computed(() => {
             width: `${cellSizePx}px`,
             height: `${cellSizePx}px`,
           }"
+          @click="onNodeClick(node)"
         >
           <span
             v-if="node.kind === 'entry'"
@@ -133,7 +157,7 @@ const connectionBars = computed(() => {
           >
             {{ node.label }}
           </span>
-        </div>
+        </button>
       </div>
     </div>
   </div>

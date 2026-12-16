@@ -6,6 +6,7 @@ export interface CircuitBoardDiagramNodeViewModel {
   id: string;
   kind: CircuitBoardDiagramNodeKind;
   label: string;
+  targetMapId: string;
   x: number;
   y: number;
   isCurrent: boolean;

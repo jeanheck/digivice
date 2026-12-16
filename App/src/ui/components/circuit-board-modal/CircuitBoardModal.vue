@@ -9,6 +9,7 @@ import CircuitBoardRouteDiagram from "@/ui/components/circuit-board-modal/Circui
 import CircuitBoardDetailMessage from "@/ui/components/circuit-board-modal/CircuitBoardDetailMessage.vue";
 import { CircuitBoardModalPresenter } from "@/presentation/presenters/circuit-board-modal/circuit-board-modal.presenter";
 import { CircuitBoardRoutesRepository } from "@/presentation/repositories/circuit-board-routes.repository";
+import type { CircuitBoardDiagramNodeKind } from "@/presentation/viewmodels/circuit-board/circuit-board-diagram.viewmodel";
 import { useGameState } from "@/ui/composables/use-game-state";
 import { useTooltipPosition } from "@/ui/composables/use-tooltip-position";
 import { MapFrameWidthPx } from "@/shared/constants/map-display.constant";
@@ -42,6 +43,7 @@ const navigationKind = ref<NavigationKind>("default");
 const selectedSearchId = ref<string | null>(null);
 const selectedSearchKind = ref<"location" | undefined>(undefined);
 const selectedEntryId = ref<string | null>(null);
+const selectedCellMapId = ref<string | null>(null);
 const tooltipTitle = ref("");
 
 function translateMap(mapId: string): string {
@@ -53,6 +55,7 @@ function resetToCurrentLocation(): void {
   selectedSearchId.value = null;
   selectedSearchKind.value = undefined;
   selectedEntryId.value = null;
+  selectedCellMapId.value = null;
 }
 
 function showCurrentLocationTooltip(event: MouseEvent): void {
@@ -104,6 +107,7 @@ const viewModel = computed(() => {
       player.mapId,
       player.mapVariant,
       player.seabedRoute,
+      selectedCellMapId.value,
       translateMap,
       t,
     );
@@ -141,10 +145,34 @@ function onSearchSelect(payload: { id: string }): void {
   selectedSearchId.value = payload.id;
   selectedSearchKind.value = "location";
   selectedEntryId.value = null;
+  selectedCellMapId.value = null;
 }
 
 function onSelectHole(entryId: string): void {
   selectedEntryId.value = entryId;
+  selectedCellMapId.value = null;
+}
+
+function onSelectDiagramNode(payload: {
+  id: string;
+  kind: CircuitBoardDiagramNodeKind;
+  targetMapId: string;
+  routeId: string;
+}): void {
+  if (payload.kind === "cell") {
+    navigationKind.value = "route";
+    selectedSearchId.value = payload.routeId;
+    selectedSearchKind.value = "location";
+    selectedEntryId.value = null;
+    selectedCellMapId.value = payload.targetMapId;
+    return;
+  }
+
+  navigationKind.value = "map";
+  selectedSearchId.value = payload.targetMapId;
+  selectedSearchKind.value = "location";
+  selectedEntryId.value = payload.id;
+  selectedCellMapId.value = null;
 }
 
 function closeModal(): void {
@@ -198,6 +226,7 @@ function closeModal(): void {
         <CircuitBoardRouteDiagram
           v-else-if="viewModel.leftDiagram !== null"
           :diagram="viewModel.leftDiagram"
+          @select-node="onSelectDiagramNode"
         />
         <CircuitBoardDetailMessage
           v-else-if="viewModel.rightMessageKey !== null"
@@ -220,6 +249,7 @@ function closeModal(): void {
         <CircuitBoardRouteDiagram
           v-else-if="viewModel.rightDiagram !== null"
           :diagram="viewModel.rightDiagram"
+          @select-node="onSelectDiagramNode"
         />
         <MapFrame
           v-else-if="rightMapSlides.length > 0"
