@@ -1,4 +1,5 @@
 import { ImageCatalog } from "@/ui/catalogs/image.catalog";
+import { SearchItemConverter } from "@/presentation/presenters/converter/search-item.converter";
 import { MapService } from "@/presentation/services/map.service";
 import { CircuitBoardRoutesRepository } from "@/presentation/repositories/circuit-board-routes.repository";
 import type { CircuitBoardRouteRaw } from "@/presentation/repositories/tables/raws/circuit-board/circuit-board-route.raw";
@@ -37,7 +38,7 @@ export class CircuitBoardModalPresenter {
     translateMap: (mapId: string) => string,
     translate: Translate,
   ): SearchItemViewModel[] {
-    const mapIds = new Set<string>();
+    const surfaceMapIds = new Set<string>();
     const items: SearchItemViewModel[] = [];
 
     for (const route of CircuitBoardRoutesRepository.getAll()) {
@@ -49,22 +50,30 @@ export class CircuitBoardModalPresenter {
       });
 
       for (const entry of route.entries) {
-        mapIds.add(entry.surfaceMapId);
-      }
-      for (const cell of route.cells) {
-        mapIds.add(cell.mapId);
+        surfaceMapIds.add(entry.surfaceMapId);
       }
     }
 
-    for (const mapId of [...mapIds].sort((left, right) => {
+    for (const mapId of [...surfaceMapIds].sort((left, right) => {
       return translateMap(left).localeCompare(translateMap(right));
     })) {
-      items.push({
-        id: mapId,
-        name: translateMap(mapId),
-        kind: "location",
-        kindLabelKey: "circuitBoard.searchKind.map",
-      });
+      const sector = MapService.getSectorByMapId(mapId);
+      const sectorName =
+        sector !== null ? translate(MapService.getSectorLabelKey(sector)) : null;
+      const serverName = translate(MapService.getServerLabelKeyByMapId(mapId));
+
+      const locationItem = SearchItemConverter.convertLocation(
+        mapId,
+        translateMap(mapId),
+        sectorName,
+        serverName,
+      );
+
+      if (sectorName !== null) {
+        locationItem.searchTerms = [sectorName];
+      }
+
+      items.push(locationItem);
     }
 
     return items;

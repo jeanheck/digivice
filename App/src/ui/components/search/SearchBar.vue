@@ -49,7 +49,15 @@ const filteredItems = computed(() => {
 
   return SearchItemSortHelper.sort(
     props.items.filter((item) => {
-      return item.name.toLowerCase().includes(query);
+      if (item.name.toLowerCase().includes(query)) {
+        return true;
+      }
+
+      return (
+        item.searchTerms?.some((term) => {
+          return term.toLowerCase().includes(query);
+        }) ?? false
+      );
     }),
   );
 });

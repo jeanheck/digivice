@@ -43,8 +43,7 @@
       "1E": "Rota 30"
     },
     "searchKind": {
-      "map": "Mapa",
-      "route": "Rota"
+      "route": ""
     }
   }
 }
