@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import { computed } from "vue";
 import { useI18n } from "vue-i18n";
-import { CircuitBoardDirectionDestination } from "@/shared/constants/circuit-board-direction-destination.constant";
 import { CircuitBoardMapPresenter } from "@/presentation/presenters/map/circuit-board-map.presenter";
 
 const props = defineProps<{
@@ -57,10 +56,6 @@ const hasAnyDirection = computed(() => {
 });
 
 function getDestinationName(destinationId: string): string {
-  if (destinationId === CircuitBoardDirectionDestination.circuitBoard) {
-    return t("circuitBoard.title");
-  }
-
   return t(`map.${destinationId}`);
 }
 </script>
