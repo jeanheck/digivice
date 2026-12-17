@@ -23,4 +23,3 @@ export { SeabedRoutesRepository } from "./seabed-routes.repository";
 export { MobiusDesertAreasRepository } from "./mobius-desert-areas.repository";
 export { MobiusDesertAreasMapRepository } from "./mobius-desert-areas-map.repository";
 export { CircuitBoardRoutesRepository } from "./circuit-board-routes.repository";
-export { CircuitBoardCellDirectionsRepository } from "./circuit-board-cell-directions.repository";

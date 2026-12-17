@@ -66,7 +66,7 @@ const openNpcWikiModal = (npcId: string) => {
           v-for="enemy in resumedEnemies"
           :key="enemy.id"
           type="button"
-          class="font-bold text-[8px] fhdscaled:text-xs tracking-wide transition-all flex items-center justify-center focus:outline-none rounded px-1 cursor-pointer"
+          class="font-bold text-[9px] fhdscaled:text-xs tracking-wide transition-all flex items-center justify-center focus:outline-none rounded px-1 cursor-pointer"
           :class="
             enemy.boss
               ? 'text-amber-400 hover:text-amber-200'

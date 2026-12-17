@@ -6,12 +6,6 @@
       "west": "Setor Oeste",
       "north": "Setor Norte"
     },
-    "sectorLetter": {
-      "north": "N",
-      "east": "L",
-      "south": "S",
-      "west": "O"
-    },
     "server": {
       "asuka": "Asuka",
       "amaterasu": "Amaterasu"
