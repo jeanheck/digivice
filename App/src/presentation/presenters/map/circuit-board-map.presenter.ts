@@ -1,7 +1,16 @@
+import { storeLogger } from "@/core/logger/logger";
 import { CircuitBoardCellDirectionsRepository } from "@/presentation/repositories/circuit-board-cell-directions.repository";
 import { MapService } from "@/presentation/services/map.service";
 import { CircuitBoardDirectionDestination } from "@/shared/constants/circuit-board-direction-destination.constant";
-import type { CircuitBoardCellDirectionsViewModel } from "@/presentation/viewmodels/circuit-board/circuit-board-cell-directions.viewmodel";
+import type { MapSector } from "@/shared/types/map-sector.type";
+import type {
+  CircuitBoardCellDirectionsViewModel,
+  CircuitBoardDirectionServer,
+  CircuitBoardDirectionServerSummaryViewModel,
+} from "@/presentation/viewmodels/circuit-board/circuit-board-cell-directions.viewmodel";
+
+const SectorDisplayOrder: readonly MapSector[] = ["north", "east", "south", "west"];
+const ServerDisplayOrder: readonly CircuitBoardDirectionServer[] = ["asuka", "amaterasu"];
 
 export class CircuitBoardMapPresenter {
   public static getEnemyIds(seabedRoute: number | null): string[] {
@@ -28,16 +37,63 @@ export class CircuitBoardMapPresenter {
     }
 
     return {
-      up: this.filterExitDestinations(directionsRaw.up),
-      down: this.filterExitDestinations(directionsRaw.down),
-      left: this.filterExitDestinations(directionsRaw.left),
-      right: this.filterExitDestinations(directionsRaw.right),
+      up: this.summarizeDirection(directionsRaw.up),
+      down: this.summarizeDirection(directionsRaw.down),
+      left: this.summarizeDirection(directionsRaw.left),
+      right: this.summarizeDirection(directionsRaw.right),
     };
   }
 
-  private static filterExitDestinations(destinations: string[]): string[] {
-    return destinations.filter((destinationId) => {
+  private static summarizeDirection(
+    destinations: string[],
+  ): CircuitBoardDirectionServerSummaryViewModel[] {
+    const exitIds = destinations.filter((destinationId) => {
       return destinationId !== CircuitBoardDirectionDestination.circuitBoard;
     });
+
+    const sectorsByServer: Record<CircuitBoardDirectionServer, Set<MapSector>> = {
+      asuka: new Set(),
+      amaterasu: new Set(),
+    };
+    const exitIdsByServer: Record<CircuitBoardDirectionServer, string[]> = {
+      asuka: [],
+      amaterasu: [],
+    };
+
+    for (const exitId of exitIds) {
+      const sector = MapService.getSectorByMapId(exitId);
+      if (sector === null) {
+        storeLogger.warn(
+          `Circuit board exit "${exitId}" has no sector; omitted from direction summary.`,
+        );
+        continue;
+      }
+
+      const server = this.resolveServer(exitId);
+      sectorsByServer[server].add(sector);
+      exitIdsByServer[server].push(exitId);
+    }
+
+    return ServerDisplayOrder.flatMap((server) => {
+      const sectors = SectorDisplayOrder.filter((sector) => {
+        return sectorsByServer[server].has(sector);
+      });
+
+      if (sectors.length === 0) {
+        return [];
+      }
+
+      return [
+        {
+          server,
+          sectors,
+          exitIds: exitIdsByServer[server],
+        },
+      ];
+    });
+  }
+
+  private static resolveServer(mapId: string): CircuitBoardDirectionServer {
+    return MapService.getThemeByMapId(mapId) === "amaterasu" ? "amaterasu" : "asuka";
   }
 }
