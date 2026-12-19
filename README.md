@@ -31,10 +31,6 @@ Past that point, many features will still work, but others will be missing. I'll
 
 More Digivice is on the way. Here's a preview of what's planned next — details and timing may change as development continues.
 
-### 5.5 — Amaterasu
-
-This version will cover as much of the Amaterasu server as possible, including maps, enemies, NPCs, quests, etc.
-
 ### 6.0 — The battle agains Galactimon
 
 This version will continue to cover the main story and parallel developments, leading up to the final battle against Galactimon.
