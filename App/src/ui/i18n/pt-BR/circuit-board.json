@@ -1,7 +1,7 @@
 {
   "circuitBoard": {
     "title": "Circuito",
-    "searchPlaceholder": "Buscar mapa ou rota",
+    "searchPlaceholder": "Digite o nome de um setor, mapa ou rota",
     "noResults": "Nenhum resultado",
     "currentLocationTooltip": "Ver localização atual",
     "pickHole": "CLIQUE EM UM BURACO NO MAPA PARA VER A ROTA",
