@@ -10222,12 +10222,6 @@
     "techniqueId": "none",
     "memoryId": 443,
     "groupId": 316,
-    "drops": [
-      {
-        "dropId": 506,
-        "type": "booster"
-      }
-    ],
     "locations": [
       {
         "id": "0295",
@@ -10279,12 +10273,6 @@
     "techniqueId": "none",
     "memoryId": 444,
     "groupId": 15,
-    "drops": [
-      {
-        "dropId": 509,
-        "type": "booster"
-      }
-    ],
     "locations": [
       {
         "id": "029A",
@@ -10336,12 +10324,6 @@
     "techniqueId": "none",
     "memoryId": 447,
     "groupId": 17,
-    "drops": [
-      {
-        "dropId": 510,
-        "type": "booster"
-      }
-    ],
     "locations": [
       {
         "id": "02B0",
