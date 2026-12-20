@@ -36,7 +36,7 @@ describe("JournalProvider", () => {
         ...journal.driAgents,
         ...journal.duelIsland,
       ];
-      expect(quests).toHaveLength(20);
+      expect(quests).toHaveLength(21);
       quests.forEach((quest) => {
         expect(quest.requisites.every((requisite) => !requisite.isDone)).toBe(true);
         expect(quest.steps.every((step) => !step.isDone)).toBe(true);
