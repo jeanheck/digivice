@@ -16,7 +16,7 @@ It's the companion you wished you had when you first walked through Asuka Server
 
 You can see more in the video below:
 
-[![Digivice 5.0.0 (Latest major release)](https://img.youtube.com/vi/h1-KS3wvZSc/hqdefault.jpg)](https://www.youtube.com/watch?v=h1-KS3wvZSc)
+[![Digivice 5.5.0 (Latest major release)](https://img.youtube.com/vi/6cakpFd0jk0/hqdefault.jpg)](https://www.youtube.com/watch?v=6cakpFd0jk0)
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/R5R028MD8Y)
 
