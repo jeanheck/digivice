@@ -151,9 +151,8 @@ const onClick = () => {
     <p
       class="text-[10px] leading-tight line-clamp-1 relative z-10"
       :class="{
-        'text-highlight': quest.isDone && isMainDisplayMode,
         'text-success': quest.isDone && !isMainDisplayMode,
-        'text-yellow-300': !quest.isDone && isMainDisplayMode,
+        'text-yellow-300': isMainDisplayMode,
         'text-ink-muted/70': !quest.isDone && !isMainDisplayMode,
         'opacity-50': !isMainDisplayMode && (quest.isDone || quest.isLocked || quest.isUnavailable),
       }"
