@@ -2,18 +2,20 @@
 @import "./ui/styles/theme.css";
 
 @theme {
-  /* Resolution profiles; unprefixed classes target 1280x720 */
+  /* Tailwind default breakpoints are off; resolution profiles are the custom variants below */
   --breakpoint-*: initial;
-  --breakpoint-hd: 1366px;
-  --breakpoint-fhdscaled: 1536px;
-  --breakpoint-hdplus: 1600px;
-  --breakpoint-fhd: 1920px;
-  --breakpoint-qhd: 2560px;
 
   --font-emoji: "Noto Emoji", sans-serif;
   --font-emoji-color: "Noto Color Emoji", sans-serif;
   --font-chakra-petch: "Chakra Petch", sans-serif;
 }
+
+/* Resolution profiles; unprefixed classes target 1280x720. Each profile needs both width and height, in ascending order. */
+@custom-variant hd (@media (width >= 1366px) and (height >= 768px));
+@custom-variant fhdscaled (@media (width >= 1536px) and (height >= 864px));
+@custom-variant hdplus (@media (width >= 1600px) and (height >= 900px));
+@custom-variant fhd (@media (width >= 1920px) and (height >= 1080px));
+@custom-variant qhd (@media (width >= 2560px) and (height >= 1440px));
 
 html,
 body {
