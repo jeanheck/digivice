@@ -69,8 +69,8 @@ const openNpcWikiModal = (npcId: string) => {
           class="font-bold text-[9px] fhdscaled:text-xs tracking-wide transition-all flex items-center justify-center focus:outline-none rounded px-1 cursor-pointer"
           :class="
             enemy.boss
-              ? 'text-amber-400 hover:text-amber-200 drop-shadow-[0_0_5px_rgba(255,191,0,0.8)]'
-              : 'text-red-400 hover:text-red-200 drop-shadow-[0_0_2px_rgba(158,55,55,0.8)]'
+              ? 'text-amber-400 hover:text-amber-200'
+              : 'text-red-400 hover:text-red-200'
           "
           @click="openWikiModal(enemy.id)"
         >

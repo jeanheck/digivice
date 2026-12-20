@@ -54,8 +54,8 @@ defineExpose({
     :class="[
       isListVariant ? 'w-full shrink-0' : 'shrink-0',
       isSelected
-        ? 'bg-blue-900/40 border-[#0033aa] text-blue-100'
-        : 'border-transparent text-white hover:bg-blue-900/40',
+        ? 'bg-accent/20 border-frame text-ink'
+        : 'border-transparent text-ink hover:bg-accent/20',
     ]"
     @click="$emit('select')"
   >

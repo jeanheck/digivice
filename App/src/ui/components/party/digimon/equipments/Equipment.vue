@@ -40,7 +40,7 @@ function onMouseEnter(event: MouseEvent): void {
 <template>
   <div
     :class="[
-      'flex items-center py-1 border-b border-[#0033aa] last:border-0',
+      'flex items-center py-1 border-b border-frame last:border-0',
       isEquipped ? 'cursor-help' : 'cursor-default',
     ]"
     @mouseenter="onMouseEnter"
@@ -48,10 +48,10 @@ function onMouseEnter(event: MouseEvent): void {
     @mouseleave="emit('hideTooltip')"
   >
     <span
-      class="w-full truncate shadow-text font-bold text-center"
+      class="w-full truncate font-bold text-center"
       :class="
         isEquipped
-          ? 'text-[10px] fhdscaled:text-sm tracking-widest text-[#0077ff]'
+          ? 'text-[10px] fhdscaled:text-sm tracking-widest text-accent-bright'
           : 'text-gray-400 text-[10px] fhdscaled:text-sm'
       "
     >

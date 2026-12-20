@@ -1,12 +1,15 @@
 {
   "1000": {
-    "imageName": "In Menu Screen"
+    "imageName": "In Menu Screen",
+    "theme": "previousMap"
   },
   "1300": {
-    "imageName": "Card Shop Screen"
+    "imageName": "Card Shop Screen",
+    "theme": "previousMap"
   },
   "1400": {
-    "imageName": "Reward Screen"
+    "imageName": "Reward Screen",
+    "theme": "previousMap"
   },
   "0001": {
     "imageName": "East Sector"
@@ -21,49 +24,112 @@
     "imageName": "North Sector"
   },
   "0500": {
-    "imageName": "Initial Pack Screen"
+    "imageName": "Initial Pack Screen",
+    "theme": "undefined"
   },
   "0C01": {
-    "imageName": "Saving at Asuka Inn 1F"
+    "imageName": "Saving at Asuka Inn 1F",
+    "theme": "asuka"
   },
   "0C02": {
-    "imageName": "Saving at Seiryu Tower"
+    "imageName": "Saving at Seiryu Tower",
+    "theme": "asuka"
   },
   "0C03": {
-    "imageName": "Saving at Swamp Inn"
+    "imageName": "Saving at Swamp Inn",
+    "theme": "asuka"
   },
   "0C04": {
-    "imageName": "Saving at Suzaku Inn"
+    "imageName": "Saving at Suzaku Inn",
+    "theme": "asuka"
+  },
+  "0C07": {
+    "imageName": "Saving at Kulon Armory",
+    "theme": "asuka"
+  },
+  "0C08": {
+    "imageName": "Saving at Emergency Room",
+    "theme": "asuka"
+  },
+  "0C09": {
+    "imageName": "Saving at Genbu City",
+    "theme": "asuka"
+  },
+  "0C10": {
+    "imageName": "Saving at Kulon Armory Amaterasu",
+    "theme": "amaterasu"
   },
   "0C12": {
-    "imageName": "Saving at Forest Inn"
+    "imageName": "Saving at Forest Inn",
+    "theme": "asuka"
   },
   "0C13": {
-    "imageName": "Saving at Mirage Hall"
+    "imageName": "Saving at Mirage Hall",
+    "theme": "asuka"
   },
   "0C14": {
-    "imageName": "Saving at Pelche Oasis"
+    "imageName": "Saving at Pelche Oasis",
+    "theme": "asuka"
+  },
+  "0C15": {
+    "imageName": "Saving at Mountain Inn",
+    "theme": "asuka"
+  },
+  "0C16": {
+    "imageName": "Saving at Swamp Inn Amaterasu",
+    "theme": "amaterasu"
+  },
+  "0C17": {
+    "imageName": "Saving at Mirage Hall Amaterasu",
+    "theme": "amaterasu"
+  },
+  "0C18": {
+    "imageName": "Saving at Pelche Oasis Amaterasu",
+    "theme": "amaterasu"
+  },
+  "0C19": {
+    "imageName": "Saving at Mountain Inn Amaterasu",
+    "theme": "amaterasu"
+  },
+  "0C0B": {
+    "imageName": "Saving at Forest Inn Amaterasu",
+    "theme": "amaterasu"
+  },
+  "0C0C": {
+    "imageName": "Saving at Qing Long Tower",
+    "theme": "amaterasu"
+  },
+  "0C0D": {
+    "imageName": "Saving at Zhu Que Inn",
+    "theme": "amaterasu"
   },
   "0A00": {
-    "imageName": "In Training Screen"
+    "imageName": "In Training Screen",
+    "theme": "previousMap"
   },
   "0D00": {
-    "imageName": "Kadomatsu Piximon Screen"
+    "imageName": "Kadomatsu Piximon Screen",
+    "theme": "previousMap"
   },
   "0E03": {
-    "imageName": "Cutscene"
+    "imageName": "Cutscene",
+    "theme": "previousMap"
   },
   "0F00": {
-    "imageName": "In Store Screen"
+    "imageName": "In Store Screen",
+    "theme": "previousMap"
   },
   "0600": {
-    "imageName": "In Battle Screen"
+    "imageName": "In Battle Screen",
+    "theme": "previousMap"
   },
   "0700": {
-    "imageName": "In Card Battle Screen"
+    "imageName": "In Card Battle Screen",
+    "theme": "previousMap"
   },
   "0200": {
     "imageName": "Asuka City",
+    "theme": "asuka",
     "worldLocation": {
       "x": 50.5,
       "y": 43
@@ -81,6 +147,7 @@
   },
   "0201": {
     "imageName": "Asuka City 2",
+    "theme": "asuka",
     "worldLocation": {
       "x": 50.5,
       "y": 43
@@ -111,6 +178,7 @@
   },
   "0202": {
     "imageName": "Asuka Bridge",
+    "theme": "asuka",
     "worldLocation": {
       "x": 50.5,
       "y": 43
@@ -129,6 +197,7 @@
   },
   "0203": {
     "imageName": "Main Lobby",
+    "theme": "asuka",
     "worldLocation": {
       "x": 50.5,
       "y": 43
@@ -145,6 +214,7 @@
   },
   "0204": {
     "imageName": "Main Lobby",
+    "theme": "asuka",
     "worldLocation": {
       "x": 50.5,
       "y": 43
@@ -152,6 +222,7 @@
   },
   "0205": {
     "imageName": "Asuka City 3",
+    "theme": "asuka",
     "worldLocation": {
       "x": 50.5,
       "y": 43
@@ -159,6 +230,7 @@
   },
   "0206": {
     "imageName": "Digimon Lab",
+    "theme": "asuka",
     "worldLocation": {
       "x": 50.5,
       "y": 43
@@ -166,6 +238,7 @@
   },
   "0207": {
     "imageName": "Login Room",
+    "theme": "asuka",
     "worldLocation": {
       "x": 50.5,
       "y": 43
@@ -173,6 +246,7 @@
   },
   "0208": {
     "imageName": "Arena Front Desk",
+    "theme": "asuka",
     "worldLocation": {
       "x": 50.5,
       "y": 43
@@ -180,6 +254,7 @@
   },
   "0210": {
     "imageName": "Cargo Tower",
+    "theme": "asuka",
     "worldLocation": {
       "x": 50.5,
       "y": 43
@@ -187,6 +262,7 @@
   },
   "0211": {
     "imageName": "Yellow Cruiser",
+    "theme": "asuka",
     "worldLocation": {
       "x": 50.5,
       "y": 43
@@ -268,6 +344,7 @@
   },
   "0212": {
     "imageName": "Water Tunnel",
+    "theme": "asuka",
     "worldLocation": {
       "x": 50.5,
       "y": 43
@@ -275,6 +352,7 @@
   },
   "0213": {
     "imageName": "El Dorado",
+    "theme": "asuka",
     "worldLocation": {
       "x": 50.5,
       "y": 43
@@ -282,6 +360,7 @@
   },
   "0214": {
     "imageName": "Admin Center 1F",
+    "theme": "asuka",
     "worldLocation": {
       "x": 50.5,
       "y": 43
@@ -315,6 +394,7 @@
   },
   "0215": {
     "imageName": "Basement Stairs",
+    "theme": "asuka",
     "worldLocation": {
       "x": 50.5,
       "y": 43
@@ -348,6 +428,7 @@
   },
   "0216": {
     "imageName": "Prison Tower",
+    "theme": "asuka",
     "worldLocation": {
       "x": 50.5,
       "y": 43
@@ -355,6 +436,7 @@
   },
   "0217": {
     "imageName": "Admin Center 2F",
+    "theme": "asuka",
     "worldLocation": {
       "x": 50.5,
       "y": 43
@@ -429,6 +511,7 @@
   },
   "0218": {
     "imageName": "Master Room",
+    "theme": "asuka",
     "worldLocation": {
       "x": 50.5,
       "y": 43
@@ -436,6 +519,7 @@
   },
   "0219": {
     "imageName": "A.o.A Headquarters",
+    "theme": "asuka",
     "worldLocation": {
       "x": 50.5,
       "y": 43
@@ -461,6 +545,7 @@
   },
   "021A": {
     "imageName": "Admin Center B1F",
+    "theme": "asuka",
     "worldLocation": {
       "x": 50.5,
       "y": 43
@@ -510,6 +595,7 @@
   },
   "021C": {
     "imageName": "Control Room",
+    "theme": "asuka",
     "worldLocation": {
       "x": 50.5,
       "y": 43
@@ -559,6 +645,7 @@
   },
   "020A": {
     "imageName": "Asuka City - Inn 1F",
+    "theme": "asuka",
     "worldLocation": {
       "x": 50.5,
       "y": 43
@@ -566,6 +653,7 @@
   },
   "020B": {
     "imageName": "Underground Path",
+    "theme": "asuka",
     "worldLocation": {
       "x": 50.5,
       "y": 43
@@ -589,6 +677,7 @@
   },
   "020C": {
     "imageName": "Asuka City - Inn 2F",
+    "theme": "asuka",
     "worldLocation": {
       "x": 50.5,
       "y": 43
@@ -612,6 +701,7 @@
   },
   "020D": {
     "imageName": "Smiths Shop",
+    "theme": "asuka",
     "worldLocation": {
       "x": 50.5,
       "y": 43
@@ -647,6 +737,7 @@
   },
   "020E": {
     "imageName": "Junk Shop",
+    "theme": "asuka",
     "worldLocation": {
       "x": 50.5,
       "y": 43
@@ -674,6 +765,7 @@
   },
   "020F": {
     "imageName": "Lamb Chop",
+    "theme": "asuka",
     "worldLocation": {
       "x": 50.5,
       "y": 43
@@ -690,6 +782,7 @@
   },
   "021B": {
     "imageName": "Asuka Sewers",
+    "theme": "asuka",
     "worldLocation": {
       "x": 50.5,
       "y": 43
@@ -726,6 +819,7 @@
   },
   "021D": {
     "imageName": "Central Park",
+    "theme": "asuka",
     "worldLocation": {
       "x": 50.5,
       "y": 50.5
@@ -754,10 +848,12 @@
         "labelPlacement": "below"
       }
     ],
-    "dock": true
+    "dock": true,
+    "sector": "east"
   },
   "021E": {
     "imageName": "Wire Forest Entrance",
+    "theme": "asuka",
     "worldLocation": {
       "x": 60.5,
       "y": 46
@@ -804,10 +900,12 @@
         },
         "labelPlacement": "below"
       }
-    ]
+    ],
+    "sector": "east"
   },
   "021F": {
     "imageName": "Shell Beach",
+    "theme": "asuka",
     "worldLocation": {
       "x": 54,
       "y": 59
@@ -840,10 +938,12 @@
         "515"
       ]
     },
-    "dock": true
+    "dock": true,
+    "sector": "south"
   },
   "0220": {
     "imageName": "Plug Cape",
+    "theme": "asuka",
     "worldLocation": {
       "x": 45,
       "y": 49
@@ -878,10 +978,12 @@
         "515"
       ]
     },
-    "dock": true
+    "dock": true,
+    "sector": "east"
   },
   "0221": {
     "imageName": "West Wire Forest",
+    "theme": "asuka",
     "worldLocation": {
       "x": 60.5,
       "y": 46
@@ -931,10 +1033,12 @@
         },
         "labelPlacement": "below"
       }
-    ]
+    ],
+    "sector": "east"
   },
   "0222": {
     "imageName": "East Wire Forest",
+    "theme": "asuka",
     "worldLocation": {
       "x": 67,
       "y": 45.5
@@ -988,17 +1092,21 @@
         },
         "labelPlacement": "below"
       }
-    ]
+    ],
+    "sector": "east"
   },
   "0223": {
     "imageName": "Forest Inn",
+    "theme": "asuka",
     "worldLocation": {
       "x": 67.25,
       "y": 54
-    }
+    },
+    "sector": "east"
   },
   "0224": {
     "imageName": "Forest Inn BF",
+    "theme": "asuka",
     "worldLocation": {
       "x": 67.25,
       "y": 54
@@ -1011,10 +1119,12 @@
           "y": 87
         }
       }
-    ]
+    ],
+    "sector": "east"
   },
   "0225": {
     "imageName": "Protocol Forest",
+    "theme": "asuka",
     "worldLocation": {
       "x": 69.5,
       "y": 37.5
@@ -1037,10 +1147,12 @@
           ]
         }
       ]
-    }
+    },
+    "sector": "east"
   },
   "0226": {
     "imageName": "Protocol Ruins",
+    "theme": "asuka",
     "worldLocation": {
       "x": 69.5,
       "y": 37.5
@@ -1081,10 +1193,12 @@
           "labelPlacement": "below"
         }
       ]
-    }
+    },
+    "sector": "east"
   },
   "0227": {
     "imageName": "Divermons Lake",
+    "theme": "asuka",
     "worldLocation": {
       "x": 74.5,
       "y": 47
@@ -1122,10 +1236,12 @@
         "515"
       ]
     },
-    "dock": true
+    "dock": true,
+    "sector": "east"
   },
   "0228": {
     "imageName": "Duel Island",
+    "theme": "asuka",
     "worldLocation": {
       "x": 76.5,
       "y": 24
@@ -1197,18 +1313,33 @@
         "labelPlacement": "above"
       }
     ],
-    "dock": true
+    "dock": true,
+    "sector": "east"
   },
   "0229": {
     "imageName": "Wind Prairie",
+    "theme": "asuka",
     "worldLocation": {
       "x": 81,
       "y": 50
     },
     "enemies": {
       "walking": [
-        "79",
-        "80"
+        {
+          "lastMainQuestStepDone": 0,
+          "ids": [
+            "79",
+            "80"
+          ]
+        },
+        {
+          "lastMainQuestStepDone": 97,
+          "ids": [
+            "79",
+            "80",
+            "190"
+          ]
+        }
       ],
       "kickingTree": [
         "86",
@@ -1224,10 +1355,12 @@
         },
         "labelPlacement": "below"
       }
-    ]
+    ],
+    "sector": "east"
   },
   "0230": {
     "imageName": "Seiryu Tower",
+    "theme": "asuka",
     "worldLocation": {
       "x": 81,
       "y": 43
@@ -1240,17 +1373,21 @@
           "y": 29.5
         }
       }
-    ]
+    ],
+    "sector": "east"
   },
   "0231": {
     "imageName": "Gale Tower",
+    "theme": "asuka",
     "worldLocation": {
       "x": 81,
       "y": 43
-    }
+    },
+    "sector": "east"
   },
   "022A": {
     "imageName": "Kicking Forest",
+    "theme": "asuka",
     "worldLocation": {
       "x": 87.5,
       "y": 46
@@ -1269,6 +1406,14 @@
           "lastMainQuestStepDone": 27,
           "ids": [
             "74",
+            "182"
+          ]
+        },
+        {
+          "lastMainQuestStepDone": 97,
+          "ids": [
+            "74",
+            "138",
             "182"
           ]
         }
@@ -1292,10 +1437,12 @@
         "labelPlacement": "below"
       }
     ],
-    "dock": true
+    "dock": true,
+    "sector": "east"
   },
   "022B": {
     "imageName": "Tyranno Valley",
+    "theme": "asuka",
     "worldLocation": {
       "x": 90.5,
       "y": 38.5
@@ -1316,10 +1463,12 @@
           "labelPlacement": "below"
         }
       ]
-    }
+    },
+    "sector": "east"
   },
   "022C": {
     "imageName": "East Station",
+    "theme": "asuka",
     "worldLocation": {
       "x": 88,
       "y": 53
@@ -1333,10 +1482,12 @@
         },
         "labelPlacement": "below"
       }
-    ]
+    ],
+    "sector": "east"
   },
   "022D": {
     "imageName": "Deeper Crevice",
+    "theme": "asuka",
     "enemies": {
       "boss": [
         {
@@ -1352,6 +1503,7 @@
   },
   "022E": {
     "imageName": "Seiryu City",
+    "theme": "asuka",
     "worldLocation": {
       "x": 81,
       "y": 43
@@ -1375,10 +1527,12 @@
         },
         "labelPlacement": "below"
       }
-    ]
+    ],
+    "sector": "east"
   },
   "022F": {
     "imageName": "Zephyr Tower",
+    "theme": "asuka",
     "worldLocation": {
       "x": 81,
       "y": 43
@@ -1421,10 +1575,12 @@
         },
         "labelPlacement": "below"
       }
-    ]
+    ],
+    "sector": "east"
   },
   "0232": {
     "imageName": "South Station",
+    "theme": "asuka",
     "worldLocation": {
       "x": 79,
       "y": 65
@@ -1438,10 +1594,12 @@
         },
         "labelPlacement": "below"
       }
-    ]
+    ],
+    "sector": "south"
   },
   "0233": {
     "imageName": "Bulk Swamp",
+    "theme": "asuka",
     "worldLocation": {
       "x": 79,
       "y": 73
@@ -1494,10 +1652,12 @@
         },
         "labelPlacement": "below"
       }
-    ]
+    ],
+    "sector": "south"
   },
   "0234": {
     "imageName": "Bulk Bridge",
+    "theme": "asuka",
     "worldLocation": {
       "x": 79,
       "y": 73
@@ -1551,10 +1711,12 @@
         "labelPlacement": "below"
       }
     ],
-    "dock": true
+    "dock": true,
+    "sector": "south"
   },
   "0235": {
     "imageName": "Bios Swamp",
+    "theme": "asuka",
     "worldLocation": {
       "x": 85,
       "y": 78.5
@@ -1572,17 +1734,21 @@
         "184",
         "517"
       ]
-    }
+    },
+    "sector": "south"
   },
   "0236": {
     "imageName": "Reliability Spot",
+    "theme": "asuka",
     "worldLocation": {
       "x": 85,
       "y": 78.5
-    }
+    },
+    "sector": "south"
   },
   "0237": {
     "imageName": "Tranquil Swamp",
+    "theme": "asuka",
     "worldLocation": {
       "x": 74,
       "y": 77.5
@@ -1611,24 +1777,30 @@
         },
         "labelPlacement": "below"
       }
-    ]
+    ],
+    "sector": "south"
   },
   "0238": {
     "imageName": "Swamp Inn",
+    "theme": "asuka",
     "worldLocation": {
       "x": 68,
       "y": 74
-    }
+    },
+    "sector": "south"
   },
   "0239": {
     "imageName": "Shaman House",
+    "theme": "asuka",
     "worldLocation": {
       "x": 71,
       "y": 67
-    }
+    },
+    "sector": "south"
   },
   "023A": {
     "imageName": "Jungle Grave",
+    "theme": "asuka",
     "worldLocation": {
       "x": 79,
       "y": 85
@@ -1675,10 +1847,12 @@
         "184",
         "517"
       ]
-    }
+    },
+    "sector": "south"
   },
   "023B": {
     "imageName": "Phoenix Bay",
+    "theme": "asuka",
     "worldLocation": {
       "x": 60.5,
       "y": 84
@@ -1699,10 +1873,12 @@
         "517"
       ]
     },
-    "dock": true
+    "dock": true,
+    "sector": "south"
   },
   "023C": {
     "imageName": "Ether Jungle",
+    "theme": "asuka",
     "worldLocation": {
       "x": 52,
       "y": 82.5
@@ -1749,10 +1925,12 @@
           }
         }
       ]
-    }
+    },
+    "sector": "south"
   },
   "023D": {
     "imageName": "South Cape",
+    "theme": "asuka",
     "worldLocation": {
       "x": 43.5,
       "y": 75
@@ -1776,10 +1954,12 @@
         "labelPlacement": "below"
       }
     ],
-    "dock": true
+    "dock": true,
+    "sector": "south"
   },
   "023E": {
     "imageName": "Suzaku City",
+    "theme": "asuka",
     "worldLocation": {
       "x": 60.5,
       "y": 77
@@ -1832,17 +2012,21 @@
         "labelPlacement": "below"
       }
     ],
-    "dock": true
+    "dock": true,
+    "sector": "south"
   },
   "023F": {
     "imageName": "Suzaku Inn",
+    "theme": "asuka",
     "worldLocation": {
       "x": 60.5,
       "y": 77
-    }
+    },
+    "sector": "south"
   },
   "0240": {
     "imageName": "Suzaku Hall",
+    "theme": "asuka",
     "worldLocation": {
       "x": 60.5,
       "y": 77
@@ -1865,10 +2049,12 @@
         },
         "labelPlacement": "below"
       }
-    ]
+    ],
+    "sector": "south"
   },
   "0241": {
     "imageName": "Suzaku UG Lake",
+    "theme": "asuka",
     "worldLocation": {
       "x": 60.5,
       "y": 77
@@ -1915,10 +2101,12 @@
           }
         }
       ]
-    }
+    },
+    "sector": "south"
   },
   "0242": {
     "imageName": "Jungle Shrine",
+    "theme": "asuka",
     "worldLocation": {
       "x": 50,
       "y": 74
@@ -1927,10 +2115,12 @@
       "walking": [
         "202"
       ]
-    }
+    },
+    "sector": "south"
   },
   "0243": {
     "imageName": "Catacomb",
+    "theme": "asuka",
     "worldLocation": {
       "x": 52,
       "y": 82.5
@@ -1965,10 +2155,12 @@
           "labelPlacement": "below"
         }
       ]
-    }
+    },
+    "sector": "south"
   },
   "0244": {
     "imageName": "Catacomb 2",
+    "theme": "asuka",
     "worldLocation": {
       "x": 52,
       "y": 82.5
@@ -2003,10 +2195,12 @@
           "labelPlacement": "below"
         }
       ]
-    }
+    },
+    "sector": "south"
   },
   "0245": {
     "imageName": "Bug Maze",
+    "theme": "undefined",
     "worldLocation": {
       "x": 52,
       "y": 82.5
@@ -2041,10 +2235,12 @@
         "210",
         "202"
       ]
-    }
+    },
+    "sector": "south"
   },
   "0246": {
     "imageName": "Bug Maze Pit",
+    "theme": "undefined",
     "worldLocation": {
       "x": 52,
       "y": 82.5
@@ -2096,10 +2292,12 @@
           "labelPlacement": "below"
         }
       ]
-    }
+    },
+    "sector": "south"
   },
   "0247": {
     "imageName": "South Badland",
+    "theme": "asuka",
     "worldLocation": {
       "x": 31,
       "y": 69.5
@@ -2129,10 +2327,12 @@
         }
       ]
     },
-    "dock": true
+    "dock": true,
+    "sector": "south"
   },
   "0248": {
     "imageName": "Noise Desert",
+    "theme": "asuka",
     "worldLocation": {
       "x": 21.5,
       "y": 72
@@ -2142,10 +2342,12 @@
         "191",
         "185"
       ]
-    }
+    },
+    "sector": "west"
   },
   "0249": {
     "imageName": "Pelche Oasis",
+    "theme": "asuka",
     "worldLocation": {
       "x": 18,
       "y": 59
@@ -2159,10 +2361,13 @@
         "98",
         "518"
       ]
-    }
+    },
+    "dock": true,
+    "sector": "west"
   },
   "024A": {
     "imageName": "North Badland W",
+    "theme": "asuka",
     "worldLocation": {
       "x": 26,
       "y": 56.5
@@ -2192,10 +2397,12 @@
           }
         }
       ]
-    }
+    },
+    "sector": "west"
   },
   "024B": {
     "imageName": "North Badland E",
+    "theme": "asuka",
     "worldLocation": {
       "x": 34.5,
       "y": 57
@@ -2210,10 +2417,12 @@
         "518"
       ]
     },
-    "dock": true
+    "dock": true,
+    "sector": "west"
   },
   "024C": {
     "imageName": "Bullet Valley",
+    "theme": "asuka",
     "worldLocation": {
       "x": 17.5,
       "y": 45
@@ -2228,10 +2437,12 @@
         "193",
         "517"
       ]
-    }
+    },
+    "sector": "west"
   },
   "024D": {
     "imageName": "Dum Dum Factory",
+    "theme": "asuka",
     "worldLocation": {
       "x": 18,
       "y": 38
@@ -2243,10 +2454,12 @@
         "116",
         "117"
       ]
-    }
+    },
+    "sector": "west"
   },
   "024E": {
     "imageName": "Duct Room",
+    "theme": "asuka",
     "worldLocation": {
       "x": 18,
       "y": 38
@@ -2264,10 +2477,12 @@
       "walking": [
         "112"
       ]
-    }
+    },
+    "sector": "west"
   },
   "024F": {
     "imageName": "Duct Room",
+    "theme": "asuka",
     "worldLocation": {
       "x": 18,
       "y": 38
@@ -2285,10 +2500,12 @@
       "walking": [
         "112"
       ]
-    }
+    },
+    "sector": "west"
   },
   "0250": {
     "imageName": "Duct Room",
+    "theme": "asuka",
     "worldLocation": {
       "x": 18,
       "y": 38
@@ -2306,10 +2523,12 @@
       "walking": [
         "112"
       ]
-    }
+    },
+    "sector": "west"
   },
   "0251": {
     "imageName": "Duct Room",
+    "theme": "asuka",
     "worldLocation": {
       "x": 18,
       "y": 38
@@ -2327,10 +2546,12 @@
       "walking": [
         "112"
       ]
-    }
+    },
+    "sector": "west"
   },
   "0252": {
     "imageName": "Operation Room",
+    "theme": "asuka",
     "worldLocation": {
       "x": 18,
       "y": 38
@@ -2359,10 +2580,12 @@
           "labelPlacement": "below"
         }
       ]
-    }
+    },
+    "sector": "west"
   },
   "0253": {
     "imageName": "Secret Stairs",
+    "theme": "asuka",
     "worldLocation": {
       "x": 18,
       "y": 38
@@ -2372,10 +2595,12 @@
         "112",
         "117"
       ]
-    }
+    },
+    "sector": "west"
   },
   "0254": {
     "imageName": "Sewers",
+    "theme": "asuka",
     "worldLocation": {
       "x": 18,
       "y": 38
@@ -2405,16 +2630,18 @@
         {
           "id": "15",
           "coordinates": {
-            "x": 50,
-            "y": 50
+            "x": 54,
+            "y": 60
           },
           "labelPlacement": "below"
         }
       ]
-    }
+    },
+    "sector": "west"
   },
   "0255": {
     "imageName": "Secret Room",
+    "theme": "asuka",
     "worldLocation": {
       "x": 18,
       "y": 38
@@ -2465,13 +2692,16 @@
         },
         "labelPlacement": "below"
       }
-    ]
+    ],
+    "sector": "west"
   },
   "0256": {
-    "imageName": "Secret Room"
+    "imageName": "Secret Room",
+    "theme": "asuka"
   },
   "0257": {
     "imageName": "Noise Desert S",
+    "theme": "asuka",
     "worldLocation": {
       "x": 21.5,
       "y": 72
@@ -2480,10 +2710,12 @@
       "walking": [
         "193"
       ]
-    }
+    },
+    "sector": "west"
   },
   "0258": {
     "imageName": "Mobius Desert",
+    "theme": "asuka",
     "worldLocation": {
       "x": 21,
       "y": 82
@@ -2495,10 +2727,12 @@
         "193"
       ]
     },
-    "region": "mobiusDesert"
+    "region": "mobiusDesert",
+    "sector": "west"
   },
   "0259": {
     "imageName": "Mobius Desert 2",
+    "theme": "asuka",
     "worldLocation": {
       "x": 21,
       "y": 82
@@ -2510,10 +2744,12 @@
         "193"
       ]
     },
-    "region": "mobiusDesert"
+    "region": "mobiusDesert",
+    "sector": "west"
   },
   "025A": {
     "imageName": "Mirage Tower",
+    "theme": "asuka",
     "worldLocation": {
       "x": 12.5,
       "y": 84.5
@@ -2523,10 +2759,12 @@
         "110",
         "193"
       ]
-    }
+    },
+    "sector": "west"
   },
   "025B": {
     "imageName": "Mirage Hall",
+    "theme": "asuka",
     "worldLocation": {
       "x": 12,
       "y": 84.5
@@ -2540,10 +2778,12 @@
         },
         "labelPlacement": "below"
       }
-    ]
+    ],
+    "sector": "west"
   },
   "025C": {
     "imageName": "Mirage Room",
+    "theme": "asuka",
     "worldLocation": {
       "x": 12.5,
       "y": 84.5
@@ -2573,13 +2813,15 @@
         },
         "labelPlacement": "below"
       }
-    ]
+    ],
+    "sector": "west"
   },
   "025D": {
     "imageName": "Byakko City",
+    "theme": "asuka",
     "worldLocation": {
-      "x": 18.5,
-      "y": 59
+      "x": 15,
+      "y": 68
     },
     "equipmentShops": [
       {
@@ -2600,13 +2842,15 @@
         },
         "labelPlacement": "above"
       }
-    ]
+    ],
+    "sector": "west"
   },
   "025E": {
     "imageName": "Byakko Dome",
+    "theme": "asuka",
     "worldLocation": {
-      "x": 18.5,
-      "y": 59
+      "x": 15,
+      "y": 68
     },
     "innerLocation": [
       {
@@ -2636,16 +2880,19 @@
         },
         "labelPlacement": "below"
       }
-    ]
+    ],
+    "sector": "west"
   },
   "025F": {
-    "imageName": "Storage Room"
+    "imageName": "Storage Room",
+    "theme": "asuka"
   },
   "0260": {
     "imageName": "Underground Cave",
+    "theme": "asuka",
     "worldLocation": {
-      "x": 18.5,
-      "y": 59
+      "x": 15,
+      "y": 68
     },
     "innerLocation": [
       {
@@ -2662,95 +2909,245 @@
           "y": 73
         }
       }
-    ]
+    ],
+    "sector": "west"
   },
   "02D7": {
-    "imageName": "Corner Street"
+    "imageName": "Corner Street",
+    "theme": "undefined"
   },
   "02D8": {
-    "imageName": "Online Center"
+    "imageName": "Online Center",
+    "theme": "undefined"
   },
   "02D9": {
-    "imageName": "Chamber Room"
+    "imageName": "Chamber Room",
+    "theme": "undefined"
   },
   "02E0": {
     "imageName": "Seabed 0",
+    "theme": "seabed",
     "region": "seabed"
   },
   "02E1": {
     "imageName": "Seabed 1",
+    "theme": "seabed",
     "region": "seabed"
   },
   "02E2": {
     "imageName": "Seabed 2",
+    "theme": "seabed",
     "region": "seabed"
   },
   "02E3": {
     "imageName": "Seabed 3",
+    "theme": "seabed",
     "region": "seabed"
   },
   "02E4": {
     "imageName": "Seabed 4",
+    "theme": "seabed",
     "region": "seabed"
   },
   "02E5": {
     "imageName": "Seabed 5",
+    "theme": "seabed",
     "region": "seabed"
   },
   "02E6": {
     "imageName": "Seabed 6",
+    "theme": "seabed",
     "region": "seabed"
   },
   "02E7": {
     "imageName": "Seabed 7",
+    "theme": "seabed",
     "region": "seabed"
+  },
+  "0272": {
+    "imageName": "Amaterasu Bridge",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 50.5,
+      "y": 43
+    },
+    "dock": true
   },
   "028C": {
     "imageName": "Central Park Amaterasu",
+    "theme": "amaterasu",
     "worldLocation": {
       "x": 50.5,
       "y": 50.5
     },
-    "dock": true
+    "tamers": [
+      {
+        "id": "patrolCentralParkAmaterasu",
+        "coordinates": {
+          "x": 50,
+          "y": 50
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "enemies": {
+      "walking": [
+        "163",
+        "164"
+      ],
+      "fishing": [
+        "217",
+        "518"
+      ],
+      "kickingTree": [
+        "130",
+        "517"
+      ]
+    },
+    "dock": true,
+    "sector": "east"
   },
   "028D": {
     "imageName": "Wire Forest Entrance Amaterasu",
+    "theme": "amaterasu",
     "worldLocation": {
       "x": 60.5,
       "y": 46
-    }
+    },
+    "enemies": {
+      "walking": [
+        "130",
+        "164"
+      ],
+      "fishing": [
+        "217",
+        "518"
+      ],
+      "kickingTree": [
+        "130",
+        "517"
+      ]
+    },
+    "sector": "east"
   },
   "028E": {
     "imageName": "Shell Beach Amaterasu",
+    "theme": "amaterasu",
     "worldLocation": {
       "x": 54,
       "y": 59
     },
-    "dock": true
+    "enemies": {
+      "walking": [
+        "163",
+        "216",
+        "130"
+      ],
+      "fishing": [
+        "217",
+        "518"
+      ],
+      "kickingTree": [
+        "130",
+        "517"
+      ]
+    },
+    "dock": true,
+    "sector": "south"
+  },
+  "028F": {
+    "imageName": "Plug Cape Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 54,
+      "y": 59
+    },
+    "enemies": {
+      "walking": [
+        "135",
+        "216",
+        "130"
+      ],
+      "fishing": [
+        "217",
+        "518"
+      ],
+      "kickingTree": [
+        "130",
+        "517"
+      ]
+    },
+    "dock": true,
+    "sector": "east"
   },
   "0290": {
     "imageName": "West Wire Forest Amaterasu",
+    "theme": "amaterasu",
     "worldLocation": {
       "x": 60.5,
       "y": 46
-    }
+    },
+    "tamers": [
+      {
+        "id": "patrol1WestWireForestAmaterasu",
+        "coordinates": {
+          "x": 49,
+          "y": 18
+        },
+        "labelPlacement": "below"
+      },
+      {
+        "id": "patrol2WestWireForestAmaterasu",
+        "coordinates": {
+          "x": 51,
+          "y": 80
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "enemies": {
+      "walking": [
+        "130",
+        "132"
+      ],
+      "kickingTree": [
+        "517",
+        "136"
+      ]
+    },
+    "sector": "east"
   },
   "0291": {
     "imageName": "East Wire Forest Amaterasu",
+    "theme": "amaterasu",
     "worldLocation": {
       "x": 67,
       "y": 45.5
-    }
+    },
+    "enemies": {
+      "walking": [
+        "188",
+        "131"
+      ],
+      "kickingTree": [
+        "517",
+        "136"
+      ]
+    },
+    "sector": "east"
   },
   "0292": {
     "imageName": "Forest Inn Amaterasu",
+    "theme": "amaterasu",
     "worldLocation": {
       "x": 67.25,
       "y": 54
-    }
+    },
+    "sector": "east"
   },
   "0293": {
     "imageName": "Forest Inn BF Amaterasu",
+    "theme": "amaterasu",
     "worldLocation": {
       "x": 67.25,
       "y": 54
@@ -2763,25 +3160,106 @@
           "y": 87
         }
       }
-    ]
+    ],
+    "sector": "east"
+  },
+  "0294": {
+    "imageName": "Protocol Forest Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 69.5,
+      "y": 37.5
+    },
+    "enemies": {
+      "walking": [
+        "136",
+        "133"
+      ]
+    },
+    "sector": "east"
+  },
+  "0295": {
+    "imageName": "Protocol Ruins Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 69.5,
+      "y": 37.5
+    },
+    "enemies": {
+      "walking": [
+        "134",
+        "133"
+      ],
+      "boss": [
+        {
+          "id": "411",
+          "coordinates": {
+            "x": 76,
+            "y": 12
+          },
+          "labelPlacement": "below"
+        }
+      ]
+    },
+    "sector": "east"
   },
   "0296": {
     "imageName": "Divermons Lake Amaterasu",
+    "theme": "amaterasu",
     "worldLocation": {
       "x": 74.5,
       "y": 47
     },
-    "dock": true
+    "enemies": {
+      "walking": [
+        "143",
+        "188"
+      ],
+      "fishing": [
+        "101",
+        "518"
+      ],
+      "kickingTree": [
+        "517",
+        "136"
+      ]
+    },
+    "dock": true,
+    "sector": "east"
   },
   "0298": {
     "imageName": "Wind Prairie Amaterasu",
+    "theme": "amaterasu",
     "worldLocation": {
       "x": 81,
       "y": 50
-    }
+    },
+    "enemies": {
+      "walking": [
+        "188",
+        "131",
+        "137"
+      ],
+      "kickingTree": [
+        "517",
+        "136"
+      ]
+    },
+    "tamers": [
+      {
+        "id": "patrolWindPrairieAmaterasu",
+        "coordinates": {
+          "x": 80,
+          "y": 82
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "sector": "east"
   },
   "029C": {
     "imageName": "Qing Long City",
+    "theme": "amaterasu",
     "worldLocation": {
       "x": 81,
       "y": 43
@@ -2795,10 +3273,51 @@
         },
         "labelPlacement": "below"
       }
-    ]
+    ],
+    "sector": "east"
+  },
+  "029D": {
+    "imageName": "Zephyr Tower Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 81,
+      "y": 43
+    },
+    "cardShops": [
+      {
+        "id": "qingLongCardShop",
+        "coordinates": {
+          "x": 21,
+          "y": 40.5
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "equipmentShops": [
+      {
+        "id": "qingLongArsenal",
+        "coordinates": {
+          "x": 52,
+          "y": 74
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "itemShops": [
+      {
+        "id": "qingLongItemShop",
+        "coordinates": {
+          "x": 64,
+          "y": 66
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "sector": "east"
   },
   "029E": {
     "imageName": "Qing Long Tower",
+    "theme": "amaterasu",
     "worldLocation": {
       "x": 81,
       "y": 43
@@ -2811,26 +3330,103 @@
           "y": 29.5
         }
       }
-    ]
+    ],
+    "sector": "east"
   },
   "02A8": {
     "imageName": "Phoenix Bay Amaterasu",
+    "theme": "amaterasu",
     "worldLocation": {
       "x": 60.5,
       "y": 84
     },
-    "dock": true
+    "enemies": {
+      "walking": [
+        "213",
+        "146",
+        "194"
+      ],
+      "kickingTree": [
+        "214",
+        "519"
+      ],
+      "fishing": [
+        "143",
+        "520"
+      ]
+    },
+    "dock": true,
+    "sector": "south"
   },
   "02AB": {
     "imageName": "Zhu Que City",
+    "theme": "amaterasu",
     "worldLocation": {
       "x": 60.5,
       "y": 77
     },
-    "dock": true
+    "dock": true,
+    "tamers": [
+      {
+        "id": "patrol1ZhuQueCity",
+        "coordinates": {
+          "x": 38,
+          "y": 65
+        },
+        "labelPlacement": "below"
+      },
+      {
+        "id": "patrol2ZhuQueCity",
+        "coordinates": {
+          "x": 50,
+          "y": 60
+        },
+        "labelPlacement": "above"
+      }
+    ],
+    "cardShops": [
+      {
+        "id": "zhuQueCardShop",
+        "coordinates": {
+          "x": 87,
+          "y": 83
+        },
+        "labelPlacement": "above"
+      }
+    ],
+    "equipmentShops": [
+      {
+        "id": "zhuQueArsenal",
+        "coordinates": {
+          "x": 58,
+          "y": 51
+        },
+        "labelPlacement": "below"
+      },
+      {
+        "id": "zhuQuePawnshop",
+        "coordinates": {
+          "x": 70,
+          "y": 71
+        },
+        "labelPlacement": "above"
+      }
+    ],
+    "itemShops": [
+      {
+        "id": "zhuQueItemShop",
+        "coordinates": {
+          "x": 65,
+          "y": 87
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "sector": "south"
   },
   "02AD": {
     "imageName": "Zhu Que Hall",
+    "theme": "amaterasu",
     "worldLocation": {
       "x": 60.5,
       "y": 77
@@ -2853,10 +3449,12 @@
         },
         "labelPlacement": "below"
       }
-    ]
+    ],
+    "sector": "south"
   },
   "02AE": {
-    "imageName": "Suzaku UG Lake Amaterasu",
+    "imageName": "Zhu Que UG Lake",
+    "theme": "amaterasu",
     "worldLocation": {
       "x": 60.5,
       "y": 77
@@ -2883,16 +3481,52 @@
           "y": 40
         }
       }
-    ]
+    ],
+    "enemies": {
+      "walking": [
+        "195"
+      ]
+    },
+    "sector": "south"
+  },
+  "02E8": {
+    "imageName": "Circuit Board 6",
+    "theme": "circuitBoard",
+    "region": "circuitBoard"
   },
   "02E9": {
-    "imageName": "Circuit Board"
+    "imageName": "Circuit Board 1",
+    "theme": "circuitBoard",
+    "region": "circuitBoard"
+  },
+  "02EA": {
+    "imageName": "Circuit Board 4",
+    "theme": "circuitBoard",
+    "region": "circuitBoard"
+  },
+  "02EC": {
+    "imageName": "Circuit Board 5",
+    "theme": "circuitBoard",
+    "region": "circuitBoard"
   },
   "02ED": {
-    "imageName": "Circuit Board"
+    "imageName": "Circuit Board 2",
+    "theme": "circuitBoard",
+    "region": "circuitBoard"
+  },
+  "02EE": {
+    "imageName": "Circuit Board 3",
+    "theme": "circuitBoard",
+    "region": "circuitBoard"
+  },
+  "02EB": {
+    "imageName": "Circuit Board 7",
+    "theme": "circuitBoard",
+    "region": "circuitBoard"
   },
   "0261": {
     "imageName": "Boot Mountain",
+    "theme": "asuka",
     "worldLocation": {
       "x": 41,
       "y": 40
@@ -2912,15 +3546,17 @@
       {
         "id": "haruka",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 44,
+          "y": 66
         },
         "labelPlacement": "below"
       }
-    ]
+    ],
+    "sector": "north"
   },
   "0265": {
     "imageName": "Kulon Mine",
+    "theme": "asuka",
     "worldLocation": {
       "x": 35.5,
       "y": 31
@@ -2940,23 +3576,25 @@
       {
         "id": "makoto",
         "coordinates": {
-          "x": 40,
-          "y": 50
+          "x": 33,
+          "y": 23
         },
         "labelPlacement": "below"
       },
       {
         "id": "brown",
         "coordinates": {
-          "x": 60,
-          "y": 50
+          "x": 78,
+          "y": 28
         },
         "labelPlacement": "below"
       }
-    ]
+    ],
+    "sector": "north"
   },
   "0268": {
     "imageName": "Kulon Pit",
+    "theme": "asuka",
     "worldLocation": {
       "x": 33,
       "y": 39
@@ -2970,22 +3608,30 @@
       {
         "id": "mitaka",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 80,
+          "y": 32
         },
         "labelPlacement": "below"
       }
-    ]
+    ],
+    "sector": "north"
   },
   "0269": {
     "imageName": "Kulon Armory",
+    "theme": "asuka",
     "worldLocation": {
       "x": 33,
       "y": 39
-    }
+    },
+    "sector": "north"
   },
   "0266": {
     "imageName": "Lake of Ice",
+    "theme": "asuka",
+    "worldLocation": {
+      "x": 29,
+      "y": 26
+    },
     "enemies": {
       "walking": [
         "152"
@@ -2998,23 +3644,32 @@
         "151",
         "521"
       ]
-    }
+    },
+    "dock": true,
+    "sector": "north"
   },
   "0267": {
     "imageName": "Legendary Gym",
+    "theme": "asuka",
+    "worldLocation": {
+      "x": 18,
+      "y": 24
+    },
     "tamers": [
       {
         "id": "pierre",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 41,
+          "y": 24
         },
         "labelPlacement": "below"
       }
-    ]
+    ],
+    "sector": "north"
   },
   "0262": {
     "imageName": "Snow Mountain",
+    "theme": "asuka",
     "worldLocation": {
       "x": 47.5,
       "y": 32
@@ -3033,22 +3688,26 @@
       {
         "id": "poemy",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 58,
+          "y": 45
         },
         "labelPlacement": "below"
       }
-    ]
+    ],
+    "sector": "north"
   },
   "0263": {
     "imageName": "Mountain Inn",
+    "theme": "asuka",
     "worldLocation": {
       "x": 55.5,
       "y": 34.5
-    }
+    },
+    "sector": "north"
   },
   "0264": {
     "imageName": "Freeze Mountain",
+    "theme": "asuka",
     "worldLocation": {
       "x": 56,
       "y": 27
@@ -3063,15 +3722,17 @@
       {
         "id": "shingo",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 42,
+          "y": 40
         },
         "labelPlacement": "below"
       }
-    ]
+    ],
+    "sector": "north"
   },
   "026E": {
     "imageName": "Battle Gate",
+    "theme": "asuka",
     "worldLocation": {
       "x": 56.5,
       "y": 19.5
@@ -3085,10 +3746,12 @@
         },
         "labelPlacement": "below"
       }
-    ]
+    ],
+    "sector": "north"
   },
   "026F": {
     "imageName": "Genbu City",
+    "theme": "asuka",
     "worldLocation": {
       "x": 56.5,
       "y": 19.5
@@ -3122,10 +3785,12 @@
         },
         "labelPlacement": "below"
       }
-    ]
+    ],
+    "sector": "north"
   },
   "026A": {
     "imageName": "Ice Dungeon",
+    "theme": "asuka",
     "worldLocation": {
       "x": 33,
       "y": 39
@@ -3140,15 +3805,17 @@
       {
         "id": "iceWitch",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 21,
+          "y": 65
         },
         "labelPlacement": "below"
       }
-    ]
+    ],
+    "sector": "north"
   },
   "026B": {
     "imageName": "Fire Dungeon",
+    "theme": "asuka",
     "worldLocation": {
       "x": 33,
       "y": 39
@@ -3162,15 +3829,17 @@
       {
         "id": "fireKnight",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 45,
+          "y": 74
         },
         "labelPlacement": "below"
       }
-    ]
+    ],
+    "sector": "north"
   },
   "026C": {
     "imageName": "Dark Dungeon",
+    "theme": "asuka",
     "worldLocation": {
       "x": 33,
       "y": 39
@@ -3186,30 +3855,36 @@
       {
         "id": "darkKnight",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 19,
+          "y": 23
         },
         "labelPlacement": "below"
       }
-    ]
+    ],
+    "sector": "north"
   },
   "026D": {
     "imageName": "Emergency Room",
+    "theme": "asuka",
     "worldLocation": {
       "x": 33,
       "y": 39
-    }
+    },
+    "sector": "north"
   },
   "02DA": {
     "imageName": "Magasta B1F",
+    "theme": "undefined",
     "enemies": {
       "walking": [
+        "160",
         "161"
       ]
     }
   },
   "02DB": {
     "imageName": "Magasta B2F",
+    "theme": "undefined",
     "enemies": {
       "walking": [
         "139",
@@ -3228,6 +3903,1129 @@
     ]
   },
   "02DC": {
-    "imageName": "Magasta"
+    "imageName": "Magasta",
+    "theme": "undefined"
+  },
+  "029F": {
+    "imageName": "Gale Tower Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 81,
+      "y": 43
+    },
+    "sector": "east"
+  },
+  "0299": {
+    "imageName": "Kicking Forest Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 87.5,
+      "y": 46
+    },
+    "enemies": {
+      "walking": [
+        {
+          "lastMainQuestStepDone": 0,
+          "ids": [
+            "143",
+            "136",
+            "137"
+          ]
+        },
+        {
+          "lastMainQuestStepDone": 97,
+          "ids": [
+            "143",
+            "136",
+            "137",
+            "138"
+          ]
+        }
+      ],
+      "kickingTree": [
+        "519",
+        "214"
+      ],
+      "fishing": [
+        "143",
+        "518"
+      ]
+    },
+    "tamers": [
+      {
+        "id": "patrolKickingForestAmaterasu",
+        "coordinates": {
+          "x": 40,
+          "y": 50
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "sector": "east"
+  },
+  "029B": {
+    "imageName": "East Station Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 88,
+      "y": 53
+    },
+    "sector": "east"
+  },
+  "029A": {
+    "imageName": "Tyranno Valley Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 90.5,
+      "y": 38.5
+    },
+    "enemies": {
+      "walking": [
+        "138",
+        "137"
+      ],
+      "boss": [
+        {
+          "id": "412",
+          "coordinates": {
+            "x": 72,
+            "y": 24
+          },
+          "labelPlacement": "below"
+        }
+      ]
+    },
+    "sector": "east"
+  },
+  "0297": {
+    "imageName": "Duel Island Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 76.5,
+      "y": 24
+    },
+    "duelIsland": [
+      {
+        "id": "amaterasuWhiteMaster",
+        "coordinates": {
+          "x": 48,
+          "y": 43
+        },
+        "labelPlacement": "right"
+      },
+      {
+        "id": "amaterasuBlackMaster",
+        "coordinates": {
+          "x": 31,
+          "y": 39
+        },
+        "labelPlacement": "above"
+      },
+      {
+        "id": "amaterasuGreenMaster",
+        "coordinates": {
+          "x": 20,
+          "y": 43
+        },
+        "labelPlacement": "below"
+      },
+      {
+        "id": "amaterasuRedMaster",
+        "coordinates": {
+          "x": 23,
+          "y": 28
+        },
+        "labelPlacement": "above"
+      },
+      {
+        "id": "amaterasuBlueMaster",
+        "coordinates": {
+          "x": 27,
+          "y": 20
+        },
+        "labelPlacement": "right"
+      },
+      {
+        "id": "amaterasuDuelKing",
+        "coordinates": {
+          "x": 12.5,
+          "y": 11
+        },
+        "labelPlacement": "above"
+      }
+    ],
+    "sector": "east"
+  },
+  "02A9": {
+    "imageName": "Ether Jungle Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 52,
+      "y": 82.5
+    },
+    "enemies": {
+      "walking": [
+        "213",
+        "146",
+        "132"
+      ],
+      "kickingTree": [
+        "214",
+        "519"
+      ],
+      "fishing": [
+        "143",
+        "520"
+      ]
+    },
+    "sector": "south"
+  },
+  "02AF": {
+    "imageName": "Jungle Shrine Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 50,
+      "y": 74
+    },
+    "enemies": {
+      "walking": [
+        "203"
+      ]
+    },
+    "sector": "south"
+  },
+  "02B0": {
+    "imageName": "Catacomb Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 52,
+      "y": 82.5
+    },
+    "enemies": {
+      "walking": [
+        "145"
+      ],
+      "boss": [
+        {
+          "id": "413",
+          "coordinates": {
+            "x": 75,
+            "y": 23
+          },
+          "labelPlacement": "below"
+        }
+      ]
+    },
+    "sector": "south"
+  },
+  "02AA": {
+    "imageName": "South Cape Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 43.5,
+      "y": 75
+    },
+    "enemies": {
+      "walking": [
+        "132",
+        "194"
+      ],
+      "fishing": [
+        "143",
+        "520"
+      ]
+    },
+    "sector": "south"
+  },
+  "02A7": {
+    "imageName": "Jungle Grave Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 79,
+      "y": 85
+    },
+    "enemies": {
+      "walking": [
+        "142",
+        "192",
+        "196",
+        "144"
+      ],
+      "kickingTree": [
+        "214",
+        "519"
+      ],
+      "fishing": [
+        "143",
+        "520"
+      ]
+    },
+    "sector": "south"
+  },
+  "02A2": {
+    "imageName": "Bulk Bridge Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 79,
+      "y": 73
+    },
+    "enemies": {
+      "walking": [
+        "142",
+        "196"
+      ],
+      "fishing": [
+        "143",
+        "520"
+      ]
+    },
+    "tamers": [
+      {
+        "id": "patrolBulkBridgeAmaterasu",
+        "coordinates": {
+          "x": 40,
+          "y": 50
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "sector": "south"
+  },
+  "02A3": {
+    "imageName": "Bios Swamp Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 85,
+      "y": 78.5
+    },
+    "enemies": {
+      "walking": [
+        "142",
+        "196"
+      ],
+      "kickingTree": [
+        "214",
+        "519"
+      ],
+      "fishing": [
+        "143",
+        "520"
+      ]
+    },
+    "sector": "south"
+  },
+  "02A4": {
+    "imageName": "Tranquil Swamp Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 74,
+      "y": 77.5
+    },
+    "enemies": {
+      "walking": [
+        "142",
+        "196"
+      ],
+      "kickingTree": [
+        "214",
+        "519"
+      ],
+      "fishing": [
+        "143",
+        "520"
+      ]
+    },
+    "tamers": [
+      {
+        "id": "patrolTranquilSwampAmaterasu",
+        "coordinates": {
+          "x": 40,
+          "y": 50
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "sector": "south"
+  },
+  "02A5": {
+    "imageName": "Swamp Inn Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 68,
+      "y": 74
+    },
+    "sector": "south"
+  },
+  "02A1": {
+    "imageName": "Bulk Swamp Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 79,
+      "y": 73
+    },
+    "enemies": {
+      "walking": [
+        "142",
+        "196"
+      ],
+      "kickingTree": [
+        "214",
+        "519"
+      ]
+    },
+    "tamers": [
+      {
+        "id": "patrolBulkSwampAmaterasu",
+        "coordinates": {
+          "x": 40,
+          "y": 50
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "sector": "south"
+  },
+  "02A0": {
+    "imageName": "South Station Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 79,
+      "y": 65
+    },
+    "sector": "south"
+  },
+  "02B1": {
+    "imageName": "South Badland Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 31,
+      "y": 69.5
+    },
+    "enemies": {
+      "walking": [
+        "169",
+        "170"
+      ],
+      "fishing": [
+        "217",
+        "522"
+      ]
+    },
+    "tamers": [
+      {
+        "id": "patrolSouthBadlandAmaterasu",
+        "coordinates": {
+          "x": 60,
+          "y": 59
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "sector": "south"
+  },
+  "02A6": {
+    "imageName": "Shaman House Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 71,
+      "y": 67
+    },
+    "sector": "south"
+  },
+  "02AC": {
+    "imageName": "Zhu Que Inn",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 60.5,
+      "y": 77
+    },
+    "sector": "south"
+  },
+  "02B2": {
+    "imageName": "Noise Desert Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 21.5,
+      "y": 72
+    },
+    "enemies": {
+      "walking": [
+        "171",
+        "109",
+        "209"
+      ]
+    },
+    "tamers": [
+      {
+        "id": "patrolNoiseDesertAmaterasu",
+        "coordinates": {
+          "x": 26,
+          "y": 40
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "sector": "west"
+  },
+  "02B3": {
+    "imageName": "Pelche Oasis Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 18,
+      "y": 59
+    },
+    "enemies": {
+      "walking": [
+        "171",
+        "209"
+      ],
+      "fishing": [
+        "217",
+        "522"
+      ]
+    },
+    "sector": "west"
+  },
+  "02B4": {
+    "imageName": "North Badland W Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 26,
+      "y": 56.5
+    },
+    "enemies": {
+      "walking": [
+        "135",
+        "168",
+        "167"
+      ],
+      "kickingTree": [
+        "212",
+        "521"
+      ]
+    },
+    "tamers": [
+      {
+        "id": "patrolNorthBadlandWAmaterasu",
+        "coordinates": {
+          "x": 47,
+          "y": 33
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "sector": "west"
+  },
+  "02B6": {
+    "imageName": "Bullet Valley Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 17.5,
+      "y": 45
+    },
+    "enemies": {
+      "walking": [
+        "135",
+        "168",
+        "167"
+      ],
+      "kickingTree": [
+        "212",
+        "521"
+      ]
+    },
+    "sector": "west"
+  },
+  "02B7": {
+    "imageName": "Dum Dum Factory Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 18,
+      "y": 38
+    },
+    "enemies": {
+      "walking": [
+        "201",
+        "176",
+        "124"
+      ]
+    },
+    "sector": "west"
+  },
+  "02B9": {
+    "imageName": "Duct Room Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 18,
+      "y": 38
+    },
+    "enemies": {
+      "walking": [
+        "153"
+      ]
+    },
+    "sector": "west"
+  },
+  "02BA": {
+    "imageName": "Duct Room Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 18,
+      "y": 38
+    },
+    "enemies": {
+      "walking": [
+        "153"
+      ]
+    },
+    "sector": "west"
+  },
+  "02B8": {
+    "imageName": "Duct Room Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 18,
+      "y": 38
+    },
+    "enemies": {
+      "walking": [
+        "153"
+      ]
+    },
+    "sector": "west"
+  },
+  "02BB": {
+    "imageName": "Duct Room Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 18,
+      "y": 38
+    },
+    "enemies": {
+      "walking": [
+        "153"
+      ]
+    },
+    "sector": "west"
+  },
+  "02BC": {
+    "imageName": "Operation Room Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 18,
+      "y": 38
+    },
+    "enemies": {
+      "walking": [
+        "153",
+        "201"
+      ],
+      "boss": [
+        {
+          "id": "414",
+          "coordinates": {
+            "x": 72,
+            "y": 23
+          },
+          "labelPlacement": "below"
+        }
+      ]
+    },
+    "sector": "west"
+  },
+  "02BD": {
+    "imageName": "Secret Stairs Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 18,
+      "y": 38
+    },
+    "enemies": {
+      "walking": [
+        "153",
+        "201"
+      ]
+    },
+    "sector": "west"
+  },
+  "02BE": {
+    "imageName": "Sewers Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 18,
+      "y": 38
+    },
+    "enemies": {
+      "walking": [
+        "121",
+        "120"
+      ],
+      "boss": [
+        {
+          "id": "415",
+          "coordinates": {
+            "x": 54,
+            "y": 60
+          },
+          "labelPlacement": "below"
+        }
+      ]
+    },
+    "sector": "west"
+  },
+  "02BF": {
+    "imageName": "Secret Room Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 18,
+      "y": 38
+    },
+    "sector": "west"
+  },
+  "02B5": {
+    "imageName": "North Badland E Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 34.5,
+      "y": 57
+    },
+    "enemies": {
+      "walking": [
+        "170",
+        "169"
+      ],
+      "fishing": [
+        "217",
+        "522"
+      ]
+    },
+    "tamers": [
+      {
+        "id": "patrolNorthBadlandEAmaterasu",
+        "coordinates": {
+          "x": 36,
+          "y": 79
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "sector": "west"
+  },
+  "02C0": {
+    "imageName": "Noise Desert S Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 21.5,
+      "y": 72
+    },
+    "enemies": {
+      "walking": [
+        "109"
+      ]
+    },
+    "tamers": [
+      {
+        "id": "patrolNoiseDesertSAmaterasu",
+        "coordinates": {
+          "x": 42.5,
+          "y": 35
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "sector": "west"
+  },
+  "02C1": {
+    "imageName": "Mobius Desert Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 21,
+      "y": 82
+    },
+    "enemies": {
+      "walking": [
+        "199",
+        "109"
+      ]
+    },
+    "region": "mobiusDesert",
+    "sector": "west"
+  },
+  "02C2": {
+    "imageName": "Mobius Desert 2 Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 21,
+      "y": 82
+    },
+    "enemies": {
+      "walking": [
+        "199",
+        "109"
+      ]
+    },
+    "region": "mobiusDesert",
+    "sector": "west"
+  },
+  "02C3": {
+    "imageName": "Mirage Tower Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 12.5,
+      "y": 84.5
+    },
+    "enemies": {
+      "walking": [
+        "109"
+      ]
+    },
+    "tamers": [
+      {
+        "id": "heinrich",
+        "coordinates": {
+          "x": 71,
+          "y": 35
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "sector": "west"
+  },
+  "02C4": {
+    "imageName": "Mirage Hall Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 12,
+      "y": 84.5
+    },
+    "tamers": [
+      {
+        "id": "murdock",
+        "coordinates": {
+          "x": 53,
+          "y": 68
+        },
+        "labelPlacement": "below"
+      },
+      {
+        "id": "takuya",
+        "coordinates": {
+          "x": 47,
+          "y": 57
+        },
+        "labelPlacement": "below"
+      },
+      {
+        "id": "banch",
+        "coordinates": {
+          "x": 31.5,
+          "y": 22
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "sector": "west"
+  },
+  "02C5": {
+    "imageName": "Mirage Room Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 12.5,
+      "y": 84.5
+    },
+    "sector": "west"
+  },
+  "02C9": {
+    "imageName": "Boot Mountain Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 41,
+      "y": 40
+    },
+    "enemies": {
+      "walking": [
+        "173",
+        "220"
+      ],
+      "kickingTree": [
+        "212",
+        "521"
+      ]
+    },
+    "tamers": [
+      {
+        "id": "patrol1BootMountainAmaterasu",
+        "coordinates": {
+          "x": 60,
+          "y": 49
+        },
+        "labelPlacement": "above"
+      },
+      {
+        "id": "patrol2BootMountainAmaterasu",
+        "coordinates": {
+          "x": 43,
+          "y": 65
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "sector": "north"
+  },
+  "02CA": {
+    "imageName": "Snow Mountain Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 47.5,
+      "y": 32
+    },
+    "enemies": {
+      "walking": [
+        "197",
+        "221"
+      ],
+      "kickingTree": [
+        "224",
+        "521"
+      ]
+    },
+    "tamers": [
+      {
+        "id": "patrol1SnowMountainAmaterasu",
+        "coordinates": {
+          "x": 62,
+          "y": 64
+        },
+        "labelPlacement": "below"
+      },
+      {
+        "id": "patrol2SnowMountainAmaterasu",
+        "coordinates": {
+          "x": 30,
+          "y": 35
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "sector": "north"
+  },
+  "02CB": {
+    "imageName": "Mountain Inn Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 55.5,
+      "y": 34.5
+    },
+    "sector": "north"
+  },
+  "02CC": {
+    "imageName": "Freeze Mountain Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 56,
+      "y": 27
+    },
+    "enemies": {
+      "walking": [
+        "197",
+        "221"
+      ]
+    },
+    "tamers": [
+      {
+        "id": "patrol1FreezeMountainAmaterasu",
+        "coordinates": {
+          "x": 39,
+          "y": 72
+        },
+        "labelPlacement": "below"
+      },
+      {
+        "id": "patrol2FreezeMountainAmaterasu",
+        "coordinates": {
+          "x": 70,
+          "y": 23
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "sector": "north"
+  },
+  "02D5": {
+    "imageName": "Battle Gate Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 56.5,
+      "y": 19.5
+    },
+    "sector": "north"
+  },
+  "02CD": {
+    "imageName": "Kulon Mine Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 35.5,
+      "y": 31
+    },
+    "enemies": {
+      "walking": [
+        "174",
+        "200"
+      ],
+      "kickingTree": [
+        "212",
+        "521"
+      ]
+    },
+    "sector": "north"
+  },
+  "02CE": {
+    "imageName": "Lake of Ice Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 29,
+      "y": 26
+    },
+    "enemies": {
+      "walking": [
+        "197"
+      ],
+      "kickingTree": [
+        "224",
+        "521"
+      ],
+      "fishing": [
+        "223",
+        "522"
+      ]
+    },
+    "sector": "north"
+  },
+  "02CF": {
+    "imageName": "Legendary Gym Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 18,
+      "y": 24
+    },
+    "tamers": [
+      {
+        "id": "mai",
+        "coordinates": {
+          "x": 41,
+          "y": 24
+        },
+        "labelPlacement": "below"
+      },
+      {
+        "id": "gon",
+        "coordinates": {
+          "x": 24,
+          "y": 17
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "sector": "north"
+  },
+  "02D0": {
+    "imageName": "Kulon Pit Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 33,
+      "y": 39
+    },
+    "enemies": {
+      "walking": [
+        "174",
+        "200"
+      ]
+    },
+    "sector": "north"
+  },
+  "02D1": {
+    "imageName": "Kulon Armory Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 33,
+      "y": 39
+    },
+    "sector": "north"
+  },
+  "02D2": {
+    "imageName": "Ice Dungeon Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 33,
+      "y": 39
+    },
+    "enemies": {
+      "walking": [
+        "224",
+        "166"
+      ]
+    },
+    "npcs": [
+      {
+        "id": "iceMaster",
+        "coordinates": {
+          "x": 21,
+          "y": 65
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "sector": "north"
+  },
+  "02D3": {
+    "imageName": "Fire Dungeon Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 33,
+      "y": 39
+    },
+    "enemies": {
+      "walking": [
+        "155",
+        "220",
+        "173"
+      ]
+    },
+    "npcs": [
+      {
+        "id": "fireMaster",
+        "coordinates": {
+          "x": 45,
+          "y": 74
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "sector": "north"
+  },
+  "02D4": {
+    "imageName": "Dark Dungeon Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 33,
+      "y": 39
+    },
+    "enemies": {
+      "walking": [
+        "179",
+        "218"
+      ]
+    },
+    "npcs": [
+      {
+        "id": "darkMaster",
+        "coordinates": {
+          "x": 19,
+          "y": 23
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "sector": "north"
   }
 }

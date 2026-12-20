@@ -1,6 +1,6 @@
 {
   "regularAttacks": {
-    "noElement": "Physical, no element",
+    "noElement": "Physical",
     "machineElement": "Machine Element",
     "waterElement": "Water Element",
     "thunderElemental": "Thunder Elemental",
@@ -17,6 +17,8 @@
     "iceElement": "Ice Element",
     "machineElementCounterPhysical": "Machine Element; Counter (Physical)",
     "thunderElementCounterPhysical": "Thunder Element; Counter (Physical)",
-    "machineElementHitsTwice": "Machine Element (Hits Twice)"
+    "machineElementHitsTwice": "Machine Element (Hits Twice)",
+    "physicalDecreasesDefense": "Physical (Decreases Defense)",
+    "fireElementChanceOfSleep": "Fire Element (Chance of Sleep)"
   }
 }

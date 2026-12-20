@@ -214,10 +214,10 @@ describe("QuestReader", () => {
 
       expect(mainQuest.id).toBe("mainQuest");
       expect(mainQuest.requisites).toEqual([]);
-      expect(mainQuest.steps).toHaveLength(103);
+      expect(mainQuest.steps).toHaveLength(102);
       expect(mainQuest.steps[0]).toMatchObject({ number: 1, value: 0x80 });
       expect(mainQuest.steps[1]).toMatchObject({ number: 2, value: 0x01 });
-      expect(mainQuest.steps.at(-1)?.number).toBe(103);
+      expect(mainQuest.steps.at(-1)?.number).toBe(102);
     });
 
     it("should read the side quests", () => {
@@ -354,7 +354,7 @@ describe("QuestReader", () => {
         QuestReader.read(snapshot, addresses),
       );
 
-      expect(duelIsland).toHaveLength(2);
+      expect(duelIsland).toHaveLength(4);
 
       const asukaTrophy = findQuest(duelIsland, "asukaTrophy");
       expect(asukaTrophy.requisites).toEqual([{ id: "submarimon", value: 0x01 }]);
@@ -363,6 +363,14 @@ describe("QuestReader", () => {
       const asukaRematch = findQuest(duelIsland, "asukaRematch");
       expect(asukaRematch.requisites).toEqual([{ id: "asukaTrophy", value: 1 }]);
       expect(stepValues(asukaRematch)).toEqual([0x80, 0x01, 0x02, 0x04, 0x08, 0x08]);
+
+      const sunTrophy = findQuest(duelIsland, "sunTrophy");
+      expect(sunTrophy.requisites).toEqual([{ id: "digiEggOfKnowledge", value: 0 }]);
+      expect(stepValues(sunTrophy)).toEqual([0, 0, 0, 0, 0, 0, 0, 0]);
+
+      const sunRematch = findQuest(duelIsland, "sunRematch");
+      expect(sunRematch.requisites).toEqual([{ id: "sunTrophy", value: 0 }]);
+      expect(stepValues(sunRematch)).toEqual([0, 0, 0, 0, 0, 0, 0, 0]);
     });
   });
 });

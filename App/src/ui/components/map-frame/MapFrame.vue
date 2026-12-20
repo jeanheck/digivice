@@ -34,6 +34,10 @@ const props = withDefaults(
   },
 );
 
+const emit = defineEmits<{
+  (e: "pin-click", pinId: string): void;
+}>();
+
 const currentSlideIndex = ref(0);
 
 const activeSlide = computed(() => {
@@ -99,6 +103,18 @@ function hasPinLabel(pin: MapFramePinViewModel): boolean {
   return pin.label != null && pin.label !== "";
 }
 
+function isPinClickable(pin: MapFramePinViewModel): boolean {
+  return typeof pin.id === "string" && pin.id.length > 0;
+}
+
+function onPinClick(pin: MapFramePinViewModel): void {
+  if (!isPinClickable(pin) || pin.id === undefined) {
+    return;
+  }
+
+  emit("pin-click", pin.id);
+}
+
 function showPreviousSlide(): void {
   currentSlideIndex.value =
     (currentSlideIndex.value - 1 + props.slides.length) % props.slides.length;
@@ -123,25 +139,23 @@ watch(
 <template>
   <div
     v-if="activeSlide"
-    class="relative shrink-0 min-h-0 bg-[#00051a] border border-cyan-800/50 rounded shadow-[0_0_15px_rgba(0,170,255,0.1)]"
+    class="relative shrink-0 min-h-0 bg-zinc-900 border border-zinc-600 rounded"
     :class="mapFrameOverflowClass"
     :style="mapFrameStyle"
   >
     <div
       v-if="showPagination"
-      class="flex items-center justify-center gap-3 px-3 py-2 border-b border-cyan-900/50 bg-black/40 z-20"
+      class="flex items-center justify-center gap-3 px-3 py-2 border-b border-zinc-700 bg-zinc-950/80 z-20"
     >
       <button
         type="button"
-        class="w-7 h-7 rounded bg-black/80 border border-cyan-800 flex items-center justify-center text-cyan-400 hover:bg-cyan-900/80 hover:border-cyan-400 hover:text-white transition-all font-bold text-sm shadow-[0_0_10px_rgba(0,170,255,0.2)]"
+        class="w-7 h-7 rounded bg-zinc-800 border border-zinc-600 flex items-center justify-center text-zinc-200 hover:bg-zinc-700 hover:border-zinc-400 hover:text-white transition-all font-bold text-sm"
         @click.prevent="showPreviousSlide"
       >
         &lt;
       </button>
 
-      <div
-        class="flex gap-2 px-3 py-1.5 bg-black/80 rounded border border-cyan-900/80 shadow-[0_0_10px_rgba(0,170,255,0.2)]"
-      >
+      <div class="flex gap-2 px-3 py-1.5 bg-zinc-800 rounded border border-zinc-600">
         <button
           v-for="(_, slideDotIndex) in slides"
           :key="slideDotIndex"
@@ -149,8 +163,8 @@ watch(
           class="w-2 h-2 rounded-full transition-all cursor-pointer"
           :class="
             Number(slideDotIndex) === currentSlideIndex
-              ? 'bg-cyan-400 shadow-[0_0_8px_rgba(0,255,255,1)] scale-110'
-              : 'bg-cyan-900 hover:bg-cyan-600'
+              ? 'bg-white scale-110'
+              : 'bg-zinc-600 hover:bg-zinc-400'
           "
           @click.prevent="selectSlide(Number(slideDotIndex))"
         />
@@ -158,7 +172,7 @@ watch(
 
       <button
         type="button"
-        class="w-7 h-7 rounded bg-black/80 border border-cyan-800 flex items-center justify-center text-cyan-400 hover:bg-cyan-900/80 hover:border-cyan-400 hover:text-white transition-all font-bold text-sm shadow-[0_0_10px_rgba(0,170,255,0.2)]"
+        class="w-7 h-7 rounded bg-zinc-800 border border-zinc-600 flex items-center justify-center text-zinc-200 hover:bg-zinc-700 hover:border-zinc-400 hover:text-white transition-all font-bold text-sm"
         @click.prevent="showNextSlide"
       >
         &gt;
@@ -188,17 +202,21 @@ watch(
           height: pinWrapperSizePx + 'px',
         }"
       >
-        <div class="absolute inset-0 rounded-full border border-cyan-400 animate-ping opacity-90" />
         <div
-          class="rounded-full bg-cyan-400 shadow-[0_0_8px_rgba(0,255,255,1)]"
+          class="absolute inset-0 rounded-full border border-yellow-400 animate-ping opacity-90 pointer-events-none"
+        />
+        <div
+          class="rounded-full bg-yellow-400 shadow-[0_0_8px_rgba(250,204,21,0.85)]"
+          :class="isPinClickable(pin) ? 'pointer-events-auto cursor-pointer' : 'pointer-events-none'"
           :style="{
             width: pinDotSizePx + 'px',
             height: pinDotSizePx + 'px',
           }"
+          @click="onPinClick(pin)"
         />
         <div
           v-if="hasPinLabel(pin)"
-          class="absolute w-max whitespace-nowrap text-cyan-100 drop-shadow bg-cyan-950/95 rounded border border-cyan-700/80 text-center z-20 shadow-[0_0_10px_rgba(0,0,0,0.5)] leading-tight"
+          class="absolute w-max whitespace-nowrap text-white drop-shadow bg-zinc-900/95 rounded border border-zinc-500 text-center z-20 shadow-[0_0_10px_rgba(0,0,0,0.5)] leading-tight pointer-events-none"
           :class="[pinLabelClass, getPinLabelHorizontalAnchorClass(pin.coordinates.x)]"
           :style="getPinLabelVerticalAnchorStyle(pin.coordinates.y)"
         >

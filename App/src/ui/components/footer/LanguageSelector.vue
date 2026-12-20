@@ -102,7 +102,7 @@ onBeforeUnmount(() => {
     @mousemove="onMoveTooltip"
     @mouseleave="onHideTooltip"
   >
-    <span class="font-emoji-color text-lg leading-none">{{ activeOption.flag }}</span>
+    <span class="font-emoji-color emoji-shadow text-lg leading-none">{{ activeOption.flag }}</span>
   </button>
 
   <Teleport to="body">
@@ -110,20 +110,20 @@ onBeforeUnmount(() => {
       <div
         v-if="isMenuOpen"
         ref="menuElement"
-        class="fixed z-9999 flex flex-col gap-1 p-1.5 bg-[#001133ee] border-2 border-[#0066cc] rounded-sm shadow-[0_4px_12px_rgba(0,0,0,0.8)] -translate-x-1/2 -translate-y-full"
+        class="fixed z-9999 flex flex-col gap-1 p-1.5 bg-surface/95 border-2 border-accent rounded-sm shadow-[0_4px_12px_rgba(0,0,0,0.8)] -translate-x-1/2 -translate-y-full"
         :style="{ left: `${menuPosition.x}px`, top: `${menuPosition.y}px` }"
       >
         <button
           v-for="option in otherOptions"
           :key="option.locale"
           type="button"
-          class="px-1 py-0.5 leading-none rounded-sm cursor-pointer hover:bg-[#0055ff]/30 transition-colors"
+          class="px-1 py-0.5 leading-none rounded-sm cursor-pointer hover:bg-accent/30 transition-colors"
           @click="setLocale(option.locale)"
           @mouseenter="onShowTooltip($event, option.label)"
           @mousemove="onMoveTooltip"
           @mouseleave="onHideTooltip"
         >
-          <span class="font-emoji-color text-lg leading-none">{{ option.flag }}</span>
+          <span class="font-emoji-color emoji-shadow text-lg leading-none">{{ option.flag }}</span>
         </button>
       </div>
     </Transition>

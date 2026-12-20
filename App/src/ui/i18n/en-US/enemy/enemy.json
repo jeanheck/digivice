@@ -47,7 +47,9 @@
       "boss": "(Boss Lv {level})",
       "tamer": "(Tamer Digimon {name} Lv {level})",
       "npc": "({name}'s Digimon Lv {level})",
-      "shop": "Shop · {location}"
+      "shop": "Shop · {location}",
+      "locationWithSector": "Location · {sector} · {server}",
+      "locationWithServer": "Location · {server}"
     },
     "noEnemiesOnMap": "Safe zone",
     "techniques": "Techniques"

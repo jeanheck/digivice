@@ -2364,7 +2364,7 @@
     "regularAttackId": "waterElement",
     "techniqueId": "none",
     "memoryId": 221,
-    "groupId": null
+    "groupId": 63
   },
   "101": {
     "name": "Divermon",
@@ -2410,6 +2410,12 @@
     "locations": [
       {
         "id": "0227",
+        "sources": [
+          "fishing"
+        ]
+      },
+      {
+        "id": "0296",
         "sources": [
           "fishing"
         ]
@@ -2907,7 +2913,7 @@
     "regularAttackId": "noElement",
     "techniqueId": "doubleGuard",
     "memoryId": 108,
-    "groupId": null
+    "groupId": 71
   },
   "109": {
     "name": "Quetzalmon",
@@ -2949,7 +2955,39 @@
     "regularAttackId": "noElement",
     "techniqueId": "none",
     "memoryId": 273,
-    "groupId": null
+    "groupId": 72,
+    "locations": [
+      {
+        "id": "02B2",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02C0",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02C1",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02C2",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02C3",
+        "sources": [
+          "walking"
+        ]
+      }
+    ]
   },
   "110": {
     "name": "Vademon",
@@ -3654,11 +3692,19 @@
     "regularAttackId": "darkElement",
     "techniqueId": "none",
     "memoryId": 227,
-    "groupId": null,
+    "groupId": 83,
     "drops": [
       {
         "dropId": 332,
         "type": "equipment"
+      }
+    ],
+    "locations": [
+      {
+        "id": "02BE",
+        "sources": [
+          "walking"
+        ]
       }
     ]
   },
@@ -3702,7 +3748,15 @@
     "regularAttackId": "darkElement",
     "techniqueId": "none",
     "memoryId": 171,
-    "groupId": null
+    "groupId": 84,
+    "locations": [
+      {
+        "id": "02BE",
+        "sources": [
+          "walking"
+        ]
+      }
+    ]
   },
   "122": {
     "name": "Raremon",
@@ -3862,7 +3916,15 @@
     "regularAttackId": "machineElement",
     "techniqueId": "none",
     "memoryId": 54,
-    "groupId": null
+    "groupId": 87,
+    "locations": [
+      {
+        "id": "02B7",
+        "sources": [
+          "walking"
+        ]
+      }
+    ]
   },
   "125": {
     "name": "Monzaemon",
@@ -4063,7 +4125,42 @@
     "regularAttackId": "noElement",
     "techniqueId": "none",
     "memoryId": 238,
-    "groupId": 93
+    "groupId": 93,
+    "locations": [
+      {
+        "id": "028C",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "028D",
+        "sources": [
+          "walking",
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "028E",
+        "sources": [
+          "walking",
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "028F",
+        "sources": [
+          "walking",
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "0290",
+        "sources": [
+          "walking"
+        ]
+      }
+    ]
   },
   "131": {
     "name": "Blossomon",
@@ -4105,7 +4202,21 @@
     "regularAttackId": "noElement",
     "techniqueId": "none",
     "memoryId": 200,
-    "groupId": 94
+    "groupId": 94,
+    "locations": [
+      {
+        "id": "0291",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "0298",
+        "sources": [
+          "walking"
+        ]
+      }
+    ]
   },
   "132": {
     "name": "Cherrymon",
@@ -4153,6 +4264,32 @@
         "dropId": 320,
         "type": "equipment"
       }
+    ],
+    "locations": [
+      {
+        "id": "028D",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02A9",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02AA",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "0290",
+        "sources": [
+          "walking"
+        ]
+      }
     ]
   },
   "133": {
@@ -4195,11 +4332,25 @@
     "regularAttackId": "noElement",
     "techniqueId": "darkMatter",
     "memoryId": 302,
-    "groupId": null,
+    "groupId": 96,
     "drops": [
       {
         "dropId": 358,
         "type": "equipment"
+      }
+    ],
+    "locations": [
+      {
+        "id": "0294",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "0295",
+        "sources": [
+          "walking"
+        ]
       }
     ]
   },
@@ -4243,11 +4394,19 @@
     "regularAttackId": "noElement",
     "techniqueId": "darkFear",
     "memoryId": 364,
-    "groupId": null,
+    "groupId": 97,
     "drops": [
       {
         "dropId": 409,
         "type": "consumableItem"
+      }
+    ],
+    "locations": [
+      {
+        "id": "0295",
+        "sources": [
+          "walking"
+        ]
       }
     ]
   },
@@ -4291,11 +4450,31 @@
     "regularAttackId": "noElementChanceOfPoison",
     "techniqueId": "none",
     "memoryId": 365,
-    "groupId": null,
+    "groupId": 98,
     "drops": [
       {
         "dropId": 426,
         "type": "consumableItem"
+      }
+    ],
+    "locations": [
+      {
+        "id": "028F",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02B4",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02B6",
+        "sources": [
+          "walking"
+        ]
       }
     ]
   },
@@ -4339,7 +4518,39 @@
     "regularAttackId": "noElement",
     "techniqueId": "none",
     "memoryId": 226,
-    "groupId": null
+    "groupId": 99,
+    "locations": [
+      {
+        "id": "0291",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "0294",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "0296",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "0298",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "0299",
+        "sources": [
+          "walking"
+        ]
+      }
+    ]
   },
   "137": {
     "name": "MetalTyrannomon",
@@ -4381,11 +4592,34 @@
     "regularAttackId": "machineElement",
     "techniqueId": "none",
     "memoryId": 140,
-    "groupId": null,
+    "groupId": 100,
     "drops": [
       {
         "dropId": 408,
         "type": "consumableItem"
+      }
+    ],
+    "locations": [
+      {
+        "id": "029A",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "0299",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "0298",
+        "sources": [
+          "walking"
+        ],
+        "mainQuestAvailabilityWindow": {
+          "starts": 97
+        }
       }
     ]
   },
@@ -4429,11 +4663,28 @@
     "regularAttackId": "noElement",
     "techniqueId": "none",
     "memoryId": 138,
-    "groupId": null,
+    "groupId": 101,
     "drops": [
       {
         "dropId": 349,
         "type": "equipment"
+      }
+    ],
+    "locations": [
+      {
+        "id": "029A",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "022A",
+        "sources": [
+          "walking"
+        ],
+        "mainQuestAvailabilityWindow": {
+          "starts": 97
+        }
       }
     ]
   },
@@ -4620,11 +4871,43 @@
     "regularAttackId": "thunderElement",
     "techniqueId": "none",
     "memoryId": 61,
-    "groupId": null,
+    "groupId": 105,
     "drops": [
       {
         "dropId": 415,
         "type": "consumableItem"
+      }
+    ],
+    "locations": [
+      {
+        "id": "02A7",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02A2",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02A3",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02A4",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02A1",
+        "sources": [
+          "walking"
+        ]
       }
     ]
   },
@@ -4674,6 +4957,63 @@
         "dropId": 343,
         "type": "equipment"
       }
+    ],
+    "locations": [
+      {
+        "id": "0296",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "0299",
+        "sources": [
+          "walking",
+          "fishing"
+        ]
+      },
+      {
+        "id": "02A8",
+        "sources": [
+          "fishing"
+        ]
+      },
+      {
+        "id": "02A9",
+        "sources": [
+          "fishing"
+        ]
+      },
+      {
+        "id": "02AA",
+        "sources": [
+          "fishing"
+        ]
+      },
+      {
+        "id": "02A7",
+        "sources": [
+          "fishing"
+        ]
+      },
+      {
+        "id": "02A2",
+        "sources": [
+          "fishing"
+        ]
+      },
+      {
+        "id": "02A3",
+        "sources": [
+          "fishing"
+        ]
+      },
+      {
+        "id": "02A4",
+        "sources": [
+          "fishing"
+        ]
+      }
     ]
   },
   "144": {
@@ -4716,11 +5056,19 @@
     "regularAttackId": "fireElement",
     "techniqueId": "darkFear",
     "memoryId": 170,
-    "groupId": null,
+    "groupId": 107,
     "drops": [
       {
         "dropId": 403,
         "type": "consumableItem"
+      }
+    ],
+    "locations": [
+      {
+        "id": "02A7",
+        "sources": [
+          "walking"
+        ]
       }
     ]
   },
@@ -4764,11 +5112,19 @@
     "regularAttackId": "darkElement",
     "techniqueId": "none",
     "memoryId": 244,
-    "groupId": null,
+    "groupId": 108,
     "drops": [
       {
         "dropId": 327,
         "type": "equipment"
+      }
+    ],
+    "locations": [
+      {
+        "id": "02B0",
+        "sources": [
+          "walking"
+        ]
       }
     ]
   },
@@ -4812,11 +5168,25 @@
     "regularAttackId": "noElement",
     "techniqueId": "none",
     "memoryId": 126,
-    "groupId": null,
+    "groupId": 109,
     "drops": [
       {
         "dropId": 421,
         "type": "consumableItem"
+      }
+    ],
+    "locations": [
+      {
+        "id": "02A8",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02A9",
+        "sources": [
+          "walking"
+        ]
       }
     ]
   },
@@ -5203,7 +5573,45 @@
     "regularAttackId": "machineElementCounterPhysical",
     "techniqueId": "none",
     "memoryId": 41,
-    "groupId": null
+    "groupId": 116,
+    "locations": [
+      {
+        "id": "02B8",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02B9",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02BA",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02BB",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02BC",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02BD",
+        "sources": [
+          "walking"
+        ]
+      }
+    ]
   },
   "154": {
     "name": "Vikemon",
@@ -5298,11 +5706,19 @@
     "regularAttackId": "fireElement",
     "techniqueId": "none",
     "memoryId": 327,
-    "groupId": null,
+    "groupId": 118,
     "drops": [
       {
         "dropId": 341,
         "type": "equipment"
+      }
+    ],
+    "locations": [
+      {
+        "id": "02D3",
+        "sources": [
+          "walking"
+        ]
       }
     ]
   },
@@ -5438,8 +5854,8 @@
     "dvexp": 44,
     "exp": 223,
     "bits": 420,
-    "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "regularAttackId": "fireElementChanceOfSleep",
+    "techniqueId": "darkElemental",
     "memoryId": 237,
     "groupId": 121,
     "drops": [
@@ -5547,6 +5963,15 @@
     "locations": [
       {
         "id": "02DB",
+        "sources": [
+          "walking"
+        ],
+        "mainQuestAvailabilityWindow": {
+          "starts": 102
+        }
+      },
+      {
+        "id": "02DA",
         "sources": [
           "walking"
         ],
@@ -5709,6 +6134,20 @@
         "dropId": 423,
         "type": "consumableItem"
       }
+    ],
+    "locations": [
+      {
+        "id": "028C",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "028E",
+        "sources": [
+          "walking"
+        ]
+      }
     ]
   },
   "164": {
@@ -5748,7 +6187,7 @@
     "dvexp": 44,
     "exp": 222,
     "bits": 610,
-    "regularAttackId": "noElement",
+    "regularAttackId": "fireElement",
     "techniqueId": "none",
     "memoryId": 60,
     "groupId": 127,
@@ -5757,6 +6196,18 @@
         "id": "0265",
         "sources": [
           "kickingTree"
+        ]
+      },
+      {
+        "id": "028C",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "028D",
+        "sources": [
+          "walking"
         ]
       }
     ]
@@ -5843,7 +6294,15 @@
     "regularAttackId": "noElement",
     "techniqueId": "none",
     "memoryId": 215,
-    "groupId": null
+    "groupId": 129,
+    "locations": [
+      {
+        "id": "02D2",
+        "sources": [
+          "walking"
+        ]
+      }
+    ]
   },
   "167": {
     "name": "Valkyriemon",
@@ -5885,11 +6344,25 @@
     "regularAttackId": "noElement",
     "techniqueId": "none",
     "memoryId": 269,
-    "groupId": null,
+    "groupId": 130,
     "drops": [
       {
         "dropId": 334,
         "type": "equipment"
+      }
+    ],
+    "locations": [
+      {
+        "id": "02B4",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02B6",
+        "sources": [
+          "walking"
+        ]
       }
     ]
   },
@@ -5933,11 +6406,25 @@
     "regularAttackId": "noElement",
     "techniqueId": "none",
     "memoryId": 177,
-    "groupId": null,
+    "groupId": 131,
     "drops": [
       {
         "dropId": 426,
         "type": "consumableItem"
+      }
+    ],
+    "locations": [
+      {
+        "id": "02B4",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02B6",
+        "sources": [
+          "walking"
+        ]
       }
     ]
   },
@@ -5981,11 +6468,25 @@
     "regularAttackId": "noElement",
     "techniqueId": "megaHeal",
     "memoryId": 65,
-    "groupId": null,
+    "groupId": 132,
     "drops": [
       {
         "dropId": 407,
         "type": "consumableItem"
+      }
+    ],
+    "locations": [
+      {
+        "id": "02B1",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02B5",
+        "sources": [
+          "walking"
+        ]
       }
     ]
   },
@@ -6029,11 +6530,25 @@
     "regularAttackId": "noElement",
     "techniqueId": "fullHeal",
     "memoryId": 250,
-    "groupId": null,
+    "groupId": 133,
     "drops": [
       {
         "dropId": 402,
         "type": "consumableItem"
+      }
+    ],
+    "locations": [
+      {
+        "id": "02B1",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02B5",
+        "sources": [
+          "walking"
+        ]
       }
     ]
   },
@@ -6077,11 +6592,25 @@
     "regularAttackId": "noElement",
     "techniqueId": "slyphStorm",
     "memoryId": 193,
-    "groupId": null,
+    "groupId": 134,
     "drops": [
       {
         "dropId": 350,
         "type": "equipment"
+      }
+    ],
+    "locations": [
+      {
+        "id": "02B2",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02B3",
+        "sources": [
+          "walking"
+        ]
       }
     ]
   },
@@ -6167,7 +6696,21 @@
     "regularAttackId": "fireElement",
     "techniqueId": "none",
     "memoryId": 272,
-    "groupId": null
+    "groupId": 136,
+    "locations": [
+      {
+        "id": "02C9",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02D3",
+        "sources": [
+          "walking"
+        ]
+      }
+    ]
   },
   "174": {
     "name": "Boltmon",
@@ -6209,11 +6752,25 @@
     "regularAttackId": "thunderElementCounterPhysical",
     "techniqueId": "none",
     "memoryId": 190,
-    "groupId": null,
+    "groupId": 137,
     "drops": [
       {
         "dropId": 338,
         "type": "equipment"
+      }
+    ],
+    "locations": [
+      {
+        "id": "02CD",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02D0",
+        "sources": [
+          "walking"
+        ]
       }
     ]
   },
@@ -6299,11 +6856,19 @@
     "regularAttackId": "machineElementHitsTwice",
     "techniqueId": "none",
     "memoryId": 115,
-    "groupId": null,
+    "groupId": 139,
     "drops": [
       {
         "dropId": 356,
         "type": "equipment"
+      }
+    ],
+    "locations": [
+      {
+        "id": "02B7",
+        "sources": [
+          "walking"
+        ]
       }
     ]
   },
@@ -6431,11 +6996,19 @@
     "regularAttackId": "noElement",
     "techniqueId": "darknessChaos",
     "memoryId": 312,
-    "groupId": null,
+    "groupId": 142,
     "drops": [
       {
         "dropId": 359,
         "type": "equipment"
+      }
+    ],
+    "locations": [
+      {
+        "id": "02D4",
+        "sources": [
+          "walking"
+        ]
       }
     ]
   },
@@ -6980,6 +7553,26 @@
         "dropId": 331,
         "type": "equipment"
       }
+    ],
+    "locations": [
+      {
+        "id": "0291",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "0296",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "0298",
+        "sources": [
+          "walking"
+        ]
+      }
     ]
   },
   "189": {
@@ -7073,7 +7666,7 @@
     "dvexp": 41,
     "exp": 205,
     "bits": 400,
-    "regularAttackId": "noElement",
+    "regularAttackId": "fireElement",
     "techniqueId": "none",
     "memoryId": 402,
     "groupId": 153,
@@ -7089,6 +7682,15 @@
         "sources": [
           "walking"
         ]
+      },
+      {
+        "id": "0229",
+        "sources": [
+          "walking"
+        ],
+        "mainQuestAvailabilityWindow": {
+          "starts": 97
+        }
       }
     ]
   },
@@ -7200,11 +7802,19 @@
     "regularAttackId": "noElement",
     "techniqueId": "none",
     "memoryId": 404,
-    "groupId": null,
+    "groupId": 155,
     "drops": [
       {
         "dropId": 405,
         "type": "consumableItem"
+      }
+    ],
+    "locations": [
+      {
+        "id": "02A7",
+        "sources": [
+          "walking"
+        ]
       }
     ]
   },
@@ -7352,7 +7962,21 @@
     "regularAttackId": "noElement",
     "techniqueId": "none",
     "memoryId": 406,
-    "groupId": null
+    "groupId": null,
+    "locations": [
+      {
+        "id": "02A8",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02AA",
+        "sources": [
+          "walking"
+        ]
+      }
+    ]
   },
   "195": {
     "name": "ShogunGekomon(Blue)",
@@ -7403,7 +8027,7 @@
     ]
   },
   "196": {
-    "name": "Seadramon(Brown)",
+    "name": "Seadramon(White)",
     "level": 35,
     "hp": 960,
     "species": "dragon",
@@ -7442,7 +8066,39 @@
     "regularAttackId": "noElement",
     "techniqueId": "none",
     "memoryId": 408,
-    "groupId": null
+    "groupId": 159,
+    "locations": [
+      {
+        "id": "02A7",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02A2",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02A3",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02A4",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02A1",
+        "sources": [
+          "walking"
+        ]
+      }
+    ]
   },
   "197": {
     "name": "Mammothmon(Silver)",
@@ -7482,9 +8138,29 @@
     "exp": 236,
     "bits": 460,
     "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "techniqueId": "iceRain",
     "memoryId": 409,
-    "groupId": null
+    "groupId": 160,
+    "locations": [
+      {
+        "id": "02CA",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02CC",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02CE",
+        "sources": [
+          "walking"
+        ]
+      }
+    ]
   },
   "198": {
     "name": "Fugamon",
@@ -7582,11 +8258,25 @@
     "regularAttackId": "noElement",
     "techniqueId": "none",
     "memoryId": 410,
-    "groupId": null,
+    "groupId": 162,
     "drops": [
       {
         "dropId": 428,
         "type": "consumableItem"
+      }
+    ],
+    "locations": [
+      {
+        "id": "02C1",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02C2",
+        "sources": [
+          "walking"
+        ]
       }
     ]
   },
@@ -7630,11 +8320,25 @@
     "regularAttackId": "noElement",
     "techniqueId": "none",
     "memoryId": 411,
-    "groupId": null,
+    "groupId": 163,
     "drops": [
       {
         "dropId": 353,
         "type": "equipment"
+      }
+    ],
+    "locations": [
+      {
+        "id": "02CD",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02D0",
+        "sources": [
+          "walking"
+        ]
       }
     ]
   },
@@ -7678,7 +8382,27 @@
     "regularAttackId": "noElement",
     "techniqueId": "none",
     "memoryId": 412,
-    "groupId": null
+    "groupId": 164,
+    "locations": [
+      {
+        "id": "02B7",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02BC",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02BD",
+        "sources": [
+          "walking"
+        ]
+      }
+    ]
   },
   "202": {
     "name": "Numemon(Blue)",
@@ -7717,7 +8441,7 @@
     "dvexp": 31,
     "exp": 222,
     "bits": 660,
-    "regularAttackId": "noElement",
+    "regularAttackId": "physicalDecreasesDefense",
     "techniqueId": "none",
     "memoryId": 413,
     "groupId": 165,
@@ -7779,11 +8503,19 @@
     "regularAttackId": "noElement",
     "techniqueId": "none",
     "memoryId": 414,
-    "groupId": null,
+    "groupId": 166,
     "drops": [
       {
         "dropId": 337,
         "type": "equipment"
+      }
+    ],
+    "locations": [
+      {
+        "id": "02AF",
+        "sources": [
+          "walking"
+        ]
       }
     ]
   },
@@ -7984,7 +8716,7 @@
     "regularAttackId": "noElement",
     "techniqueId": "none",
     "memoryId": 418,
-    "groupId": null,
+    "groupId": 170,
     "drops": [
       {
         "dropId": 352,
@@ -8074,11 +8806,25 @@
     "regularAttackId": "noElement",
     "techniqueId": "none",
     "memoryId": 420,
-    "groupId": null,
+    "groupId": 172,
     "drops": [
       {
         "dropId": 336,
         "type": "equipment"
+      }
+    ],
+    "locations": [
+      {
+        "id": "02B2",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02B3",
+        "sources": [
+          "walking"
+        ]
       }
     ]
   },
@@ -8120,7 +8866,7 @@
     "exp": 160,
     "bits": 330,
     "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "techniqueId": "darkMatter",
     "memoryId": 421,
     "groupId": 173,
     "drops": [
@@ -8173,7 +8919,7 @@
     "groupId": 174
   },
   "212": {
-    "name": "Snimon(Brown)",
+    "name": "Snimon(Orange)",
     "level": 48,
     "hp": 1272,
     "species": "insect",
@@ -8212,11 +8958,37 @@
     "regularAttackId": "noElement",
     "techniqueId": "none",
     "memoryId": 423,
-    "groupId": null,
+    "groupId": 175,
     "drops": [
       {
         "dropId": 419,
         "type": "consumableItem"
+      }
+    ],
+    "locations": [
+      {
+        "id": "02B4",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "02B6",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "02C9",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "02CD",
+        "sources": [
+          "kickingTree"
+        ]
       }
     ]
   },
@@ -8260,7 +9032,21 @@
     "regularAttackId": "noElement",
     "techniqueId": "none",
     "memoryId": 424,
-    "groupId": null
+    "groupId": 176,
+    "locations": [
+      {
+        "id": "02A8",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02A9",
+        "sources": [
+          "walking"
+        ]
+      }
+    ]
   },
   "214": {
     "name": "Cherrymon(Red)",
@@ -8307,6 +9093,50 @@
       {
         "dropId": 417,
         "type": "consumableItem"
+      }
+    ],
+    "locations": [
+      {
+        "id": "0299",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "02A8",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "02A9",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "02A7",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "02A3",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "02A4",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "02A1",
+        "sources": [
+          "kickingTree"
+        ]
       }
     ]
   },
@@ -8396,7 +9226,7 @@
     "exp": 221,
     "bits": 450,
     "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "techniqueId": "grandWave",
     "memoryId": 427,
     "groupId": 179,
     "drops": [
@@ -8410,6 +9240,18 @@
         "id": "0266",
         "sources": [
           "fishing"
+        ]
+      },
+      {
+        "id": "028E",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "028F",
+        "sources": [
+          "walking"
         ]
       }
     ]
@@ -8454,11 +9296,55 @@
     "regularAttackId": "noElement",
     "techniqueId": "none",
     "memoryId": 428,
-    "groupId": null,
+    "groupId": 180,
     "drops": [
       {
         "dropId": 418,
         "type": "consumableItem"
+      }
+    ],
+    "locations": [
+      {
+        "id": "028C",
+        "sources": [
+          "fishing"
+        ]
+      },
+      {
+        "id": "028D",
+        "sources": [
+          "fishing"
+        ]
+      },
+      {
+        "id": "028E",
+        "sources": [
+          "fishing"
+        ]
+      },
+      {
+        "id": "028F",
+        "sources": [
+          "fishing"
+        ]
+      },
+      {
+        "id": "02B1",
+        "sources": [
+          "fishing"
+        ]
+      },
+      {
+        "id": "02B3",
+        "sources": [
+          "fishing"
+        ]
+      },
+      {
+        "id": "02B5",
+        "sources": [
+          "fishing"
+        ]
       }
     ]
   },
@@ -8500,13 +9386,21 @@
     "exp": 239,
     "bits": 480,
     "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "techniqueId": "darkElemental",
     "memoryId": 429,
-    "groupId": null,
+    "groupId": 181,
     "drops": [
       {
         "dropId": 328,
         "type": "equipment"
+      }
+    ],
+    "locations": [
+      {
+        "id": "02D4",
+        "sources": [
+          "walking"
+        ]
       }
     ]
   },
@@ -8550,7 +9444,7 @@
     "regularAttackId": "noElement",
     "techniqueId": "none",
     "memoryId": 430,
-    "groupId": null
+    "groupId": 182
   },
   "220": {
     "name": "BlueMeramon",
@@ -8592,11 +9486,25 @@
     "regularAttackId": "fireElement",
     "techniqueId": "flameSphere",
     "memoryId": 104,
-    "groupId": null,
+    "groupId": 183,
     "drops": [
       {
         "dropId": 324,
         "type": "equipment"
+      }
+    ],
+    "locations": [
+      {
+        "id": "02C9",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02D3",
+        "sources": [
+          "walking"
+        ]
       }
     ]
   },
@@ -8640,7 +9548,21 @@
     "regularAttackId": "noElement",
     "techniqueId": "none",
     "memoryId": 431,
-    "groupId": null
+    "groupId": 184,
+    "locations": [
+      {
+        "id": "02CA",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
+        "id": "02CC",
+        "sources": [
+          "walking"
+        ]
+      }
+    ]
   },
   "222": {
     "name": "MetalSeadramon(Black)",
@@ -8722,13 +9644,21 @@
     "exp": 272,
     "bits": 510,
     "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "techniqueId": "titanicWave",
     "memoryId": 433,
-    "groupId": null,
+    "groupId": 186,
     "drops": [
       {
         "dropId": 420,
         "type": "consumableItem"
+      }
+    ],
+    "locations": [
+      {
+        "id": "02CE",
+        "sources": [
+          "fishing"
+        ]
       }
     ]
   },
@@ -8770,13 +9700,33 @@
     "exp": 245,
     "bits": 490,
     "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "techniqueId": "gigaFreeze",
     "memoryId": 434,
-    "groupId": null,
+    "groupId": 187,
     "drops": [
       {
         "dropId": 347,
         "type": "equipment"
+      }
+    ],
+    "locations": [
+      {
+        "id": "02CA",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "02CE",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "02D2",
+        "sources": [
+          "walking"
+        ]
       }
     ]
   },
@@ -8912,7 +9862,7 @@
     "bits": 520,
     "boss": true,
     "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "techniqueId": "atomicBlaster",
     "memoryId": 451,
     "groupId": 265,
     "locations": [
@@ -8963,7 +9913,7 @@
     "bits": 560,
     "boss": true,
     "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "techniqueId": "gateOfDestiny",
     "memoryId": 452,
     "groupId": 266,
     "locations": [
@@ -9014,7 +9964,7 @@
     "bits": 580,
     "boss": true,
     "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "techniqueId": "bonhitsusen",
     "memoryId": 453,
     "groupId": 267,
     "locations": [
@@ -9065,7 +10015,7 @@
     "bits": 560,
     "boss": true,
     "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "techniqueId": "bladeTwister",
     "memoryId": 454,
     "groupId": 268,
     "locations": [
@@ -9116,7 +10066,7 @@
     "bits": 560,
     "boss": true,
     "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "techniqueId": "cycloneTurbine",
     "memoryId": 456,
     "groupId": 269,
     "locations": [
@@ -9167,7 +10117,7 @@
     "bits": 560,
     "boss": true,
     "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "techniqueId": "justiceStrike",
     "memoryId": 455,
     "groupId": 270,
     "locations": [
@@ -9218,12 +10168,267 @@
     "bits": 380,
     "boss": true,
     "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "techniqueId": "desperadoBlaster",
     "memoryId": 450,
     "groupId": 271,
     "locations": [
       {
         "id": "0234",
+        "sources": [
+          "boss"
+        ]
+      }
+    ]
+  },
+  "411": {
+    "name": "BK MegaGargomon",
+    "level": 65,
+    "hp": 3360,
+    "species": "machine",
+    "rate": 0,
+    "strength": 859,
+    "defense": 859,
+    "spirit": 660,
+    "wisdom": 687,
+    "speed": 467,
+    "fire": 112,
+    "water": 60,
+    "ice": 380,
+    "wind": 112,
+    "thunder": 60,
+    "machine": 380,
+    "dark": 380,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": false,
+    "paralyze": 0,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "dvexp": 65,
+    "exp": 650,
+    "bits": 1300,
+    "boss": true,
+    "regularAttackId": "noElement",
+    "techniqueId": "none",
+    "memoryId": 443,
+    "groupId": 316,
+    "locations": [
+      {
+        "id": "0295",
+        "sources": [
+          "boss"
+        ]
+      }
+    ]
+  },
+  "412": {
+    "name": "BK Imperialdramon",
+    "level": 46,
+    "hp": 2448,
+    "species": "dragon",
+    "rate": 0,
+    "strength": 510,
+    "defense": 510,
+    "spirit": 490,
+    "wisdom": 765,
+    "speed": 408,
+    "fire": 112,
+    "water": 112,
+    "ice": 112,
+    "wind": 112,
+    "thunder": 385,
+    "machine": 112,
+    "dark": 385,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": false,
+    "ko": 0,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "dvexp": 46,
+    "exp": 460,
+    "bits": 920,
+    "boss": true,
+    "regularAttackId": "noElement",
+    "techniqueId": "none",
+    "memoryId": 444,
+    "groupId": 15,
+    "locations": [
+      {
+        "id": "029A",
+        "sources": [
+          "boss"
+        ]
+      }
+    ]
+  },
+  "413": {
+    "name": "BK Seraphimon",
+    "level": 47,
+    "hp": 2496,
+    "species": "rare",
+    "rate": 0,
+    "strength": 442,
+    "defense": 520,
+    "spirit": 625,
+    "wisdom": 780,
+    "speed": 416,
+    "fire": 113,
+    "water": 113,
+    "ice": 113,
+    "wind": 113,
+    "thunder": 60,
+    "machine": 113,
+    "dark": 390,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": false,
+    "paralyze": 0,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": false,
+    "sleep": 0,
+    "canKO": true,
+    "ko": 99,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "dvexp": 47,
+    "exp": 470,
+    "bits": 940,
+    "boss": true,
+    "regularAttackId": "noElement",
+    "techniqueId": "none",
+    "memoryId": 447,
+    "groupId": 17,
+    "locations": [
+      {
+        "id": "02B0",
+        "sources": [
+          "boss"
+        ]
+      }
+    ]
+  },
+  "414": {
+    "name": "BK WarGrowlmon",
+    "level": 55,
+    "hp": 2880,
+    "species": "machine",
+    "rate": 0,
+    "strength": 750,
+    "defense": 510,
+    "spirit": 493,
+    "wisdom": 600,
+    "speed": 600,
+    "fire": 117,
+    "water": 60,
+    "ice": 430,
+    "wind": 430,
+    "thunder": 60,
+    "machine": 430,
+    "dark": 430,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": false,
+    "confuse": 0,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "dvexp": 55,
+    "exp": 550,
+    "bits": 1100,
+    "boss": true,
+    "regularAttackId": "noElement",
+    "techniqueId": "none",
+    "memoryId": 445,
+    "groupId": 23,
+    "locations": [
+      {
+        "id": "02BC",
+        "sources": [
+          "boss"
+        ]
+      }
+    ]
+  },
+  "415": {
+    "name": "BK KingNumemon",
+    "level": 57,
+    "hp": 2976,
+    "species": "rare",
+    "rate": 0,
+    "strength": 620,
+    "defense": 775,
+    "spirit": 510,
+    "wisdom": 527,
+    "speed": 496,
+    "fire": 118,
+    "water": 440,
+    "ice": 118,
+    "wind": 118,
+    "thunder": 118,
+    "machine": 118,
+    "dark": 440,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "dvexp": 57,
+    "exp": 570,
+    "bits": 1140,
+    "boss": true,
+    "regularAttackId": "noElement",
+    "techniqueId": "none",
+    "memoryId": 446,
+    "groupId": 24,
+    "locations": [
+      {
+        "id": "02BE",
         "sources": [
           "boss"
         ]
@@ -9552,7 +10757,13 @@
     "drops": [
       {
         "dropId": 504,
-        "type": "booster"
+        "type": "booster",
+        "locationOnly": "0009"
+      },
+      {
+        "dropId": 506,
+        "type": "booster",
+        "locationOnly": "0005"
       },
       {
         "dropId": 517,
@@ -9607,6 +10818,48 @@
         "sources": [
           "kickingTree"
         ]
+      },
+      {
+        "id": "028C",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "028D",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "028E",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "028F",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "0291",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "0296",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "0298",
+        "sources": [
+          "kickingTree"
+        ]
       }
     ]
   },
@@ -9656,6 +10909,11 @@
         "dropId": 505,
         "type": "booster",
         "locationOnly": "0003"
+      },
+      {
+        "dropId": 507,
+        "type": "booster",
+        "locationOnly": "0005"
       }
     ],
     "locations": [
@@ -9673,6 +10931,42 @@
       },
       {
         "id": "024B",
+        "sources": [
+          "fishing"
+        ]
+      },
+      {
+        "id": "028C",
+        "sources": [
+          "fishing"
+        ]
+      },
+      {
+        "id": "028D",
+        "sources": [
+          "fishing"
+        ]
+      },
+      {
+        "id": "028E",
+        "sources": [
+          "fishing"
+        ]
+      },
+      {
+        "id": "028F",
+        "sources": [
+          "fishing"
+        ]
+      },
+      {
+        "id": "0296",
+        "sources": [
+          "fishing"
+        ]
+      },
+      {
+        "id": "0299",
         "sources": [
           "fishing"
         ]
@@ -9719,7 +11013,63 @@
     "regularAttackId": "noElement",
     "techniqueId": "none",
     "memoryId": 461,
-    "groupId": null
+    "groupId": 331,
+    "drops": [
+      {
+        "dropId": 510,
+        "type": "booster",
+        "locationOnly": "0006"
+      },
+      {
+        "dropId": 509,
+        "type": "booster",
+        "locationOnly": "0299"
+      }
+    ],
+    "locations": [
+      {
+        "id": "0299",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "02A8",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "02A9",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "02A7",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "02A3",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "02A4",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "02A1",
+        "sources": [
+          "kickingTree"
+        ]
+      }
+    ]
   },
   "520": {
     "name": "Cardmon(F)",
@@ -9762,9 +11112,58 @@
     "techniqueId": "none",
     "memoryId": 462,
     "groupId": 332,
+    "drops": [
+      {
+        "dropId": 508,
+        "type": "booster",
+        "locationOnly": "0006"
+      }
+    ],
     "locations": [
       {
         "id": "0266",
+        "sources": [
+          "fishing"
+        ]
+      },
+      {
+        "id": "02A8",
+        "sources": [
+          "fishing"
+        ]
+      },
+      {
+        "id": "02A9",
+        "sources": [
+          "fishing"
+        ]
+      },
+      {
+        "id": "02AA",
+        "sources": [
+          "fishing"
+        ]
+      },
+      {
+        "id": "02A7",
+        "sources": [
+          "fishing"
+        ]
+      },
+      {
+        "id": "02A2",
+        "sources": [
+          "fishing"
+        ]
+      },
+      {
+        "id": "02A3",
+        "sources": [
+          "fishing"
+        ]
+      },
+      {
+        "id": "02A4",
         "sources": [
           "fishing"
         ]
@@ -9836,6 +11235,49 @@
         "sources": [
           "kickingTree"
         ]
+      },
+      {
+        "id": "02B4",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "02B6",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "02C9",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "02CA",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "02CD",
+        "sources": [
+          "kickingTree"
+        ]
+      },
+      {
+        "id": "02CE",
+        "sources": [
+          "kickingTree"
+        ]
+      }
+    ],
+    "drops": [
+      {
+        "dropId": 514,
+        "type": "booster",
+        "locationOnly": "0008"
       }
     ]
   },
@@ -9879,7 +11321,45 @@
     "regularAttackId": "noElement",
     "techniqueId": "none",
     "memoryId": 464,
-    "groupId": null
+    "groupId": 334,
+    "drops": [
+      {
+        "dropId": 513,
+        "type": "booster",
+        "locationOnly": "0007"
+      },
+      {
+        "dropId": 515,
+        "type": "booster",
+        "locationOnly": "02CE"
+      }
+    ],
+    "locations": [
+      {
+        "id": "02B1",
+        "sources": [
+          "fishing"
+        ]
+      },
+      {
+        "id": "02B3",
+        "sources": [
+          "fishing"
+        ]
+      },
+      {
+        "id": "02B5",
+        "sources": [
+          "fishing"
+        ]
+      },
+      {
+        "id": "02CE",
+        "sources": [
+          "fishing"
+        ]
+      }
+    ]
   },
   "523": {
     "name": "Kuwagamon",
@@ -12922,7 +14402,7 @@
     "defDown": "Yes",
     "spdDown": "Yes",
     "canEscape": false,
-    "regularAttackId": "noElement",
+    "regularAttackId": "fireElement",
     "techniqueId": "none",
     "memoryId": 402,
     "groupId": 14
@@ -12961,8 +14441,8 @@
     "defDown": "Yes",
     "spdDown": "Yes",
     "canEscape": false,
-    "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "regularAttackId": "fireElementChanceOfSleep",
+    "techniqueId": "darkElemental",
     "memoryId": 237,
     "groupId": 14
   },
@@ -13274,7 +14754,7 @@
     "spdDown": "Yes",
     "canEscape": false,
     "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "techniqueId": "grandWave",
     "memoryId": 427,
     "groupId": 19
   },
@@ -13313,7 +14793,7 @@
     "spdDown": "Yes",
     "canEscape": false,
     "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "techniqueId": "iceRain",
     "memoryId": 409,
     "groupId": 19
   },
@@ -13547,7 +15027,7 @@
     "spdDown": "Yes",
     "canEscape": false,
     "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "techniqueId": "darkElemental",
     "memoryId": 429,
     "groupId": 21
   },
@@ -14252,5 +15732,3086 @@
     "techniqueId": "none",
     "memoryId": 226,
     "groupId": 219
+  },
+  "630": {
+    "name": "Triceramon",
+    "level": 42,
+    "hp": 1692,
+    "species": "dino",
+    "rate": 0,
+    "strength": 586,
+    "defense": 467,
+    "spirit": 382,
+    "wisdom": 467,
+    "speed": 318,
+    "fire": 185,
+    "water": 92,
+    "ice": 60,
+    "wind": 92,
+    "thunder": 92,
+    "machine": 92,
+    "dark": 92,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 0,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "fireElement",
+    "techniqueId": "none",
+    "memoryId": 203,
+    "groupId": 225
+  },
+  "631": {
+    "name": "Tuskmon",
+    "level": 42,
+    "hp": 1692,
+    "species": "dino",
+    "rate": 0,
+    "strength": 708,
+    "defense": 472,
+    "spirit": 371,
+    "wisdom": 472,
+    "speed": 322,
+    "fire": 265,
+    "water": 100,
+    "ice": 60,
+    "wind": 100,
+    "thunder": 100,
+    "machine": 100,
+    "dark": 100,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 0,
+    "canKO": true,
+    "ko": 99,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "none",
+    "memoryId": 136,
+    "groupId": 225
+  },
+  "632": {
+    "name": "Tyrannomon",
+    "level": 42,
+    "hp": 1128,
+    "species": "dino",
+    "rate": 0,
+    "strength": 192,
+    "defense": 241,
+    "spirit": 196,
+    "wisdom": 164,
+    "speed": 131,
+    "fire": 185,
+    "water": 92,
+    "ice": 60,
+    "wind": 92,
+    "thunder": 92,
+    "machine": 92,
+    "dark": 92,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "fireElement",
+    "techniqueId": "none",
+    "memoryId": 8,
+    "groupId": 225
+  },
+  "633": {
+    "name": "Dokugumon",
+    "level": 41,
+    "hp": 1104,
+    "species": "insect",
+    "rate": 0,
+    "strength": 460,
+    "defense": 391,
+    "spirit": 402,
+    "wisdom": 460,
+    "speed": 414,
+    "fire": 91,
+    "water": 91,
+    "ice": 91,
+    "wind": 60,
+    "thunder": 175,
+    "machine": 91,
+    "dark": 175,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 0,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElementChanceOfPoison",
+    "techniqueId": "none",
+    "memoryId": 166,
+    "groupId": 226
+  },
+  "634": {
+    "name": "Dokugumon(Brown)",
+    "level": 42,
+    "hp": 1152,
+    "species": "insect",
+    "rate": 0,
+    "strength": 390,
+    "defense": 332,
+    "spirit": 360,
+    "wisdom": 390,
+    "speed": 390,
+    "fire": 100,
+    "water": 100,
+    "ice": 100,
+    "wind": 60,
+    "thunder": 260,
+    "machine": 100,
+    "dark": 260,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElementChanceOfPoison",
+    "techniqueId": "none",
+    "memoryId": 397,
+    "groupId": 226
+  },
+  "635": {
+    "name": "Sukamon",
+    "level": 42,
+    "hp": 1128,
+    "species": "rare",
+    "rate": 0,
+    "strength": 465,
+    "defense": 582,
+    "spirit": 369,
+    "wisdom": 465,
+    "speed": 372,
+    "fire": 102,
+    "water": 102,
+    "ice": 102,
+    "wind": 102,
+    "thunder": 102,
+    "machine": 102,
+    "dark": 285,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 99,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "darkElement",
+    "techniqueId": "none",
+    "memoryId": 39,
+    "groupId": 226
+  },
+  "636": {
+    "name": "Dolphmon",
+    "level": 34,
+    "hp": 936,
+    "species": "fish",
+    "rate": 0,
+    "strength": 331,
+    "defense": 390,
+    "spirit": 359,
+    "wisdom": 585,
+    "speed": 390,
+    "fire": 255,
+    "water": 255,
+    "ice": 60,
+    "wind": 99,
+    "thunder": 60,
+    "machine": 99,
+    "dark": 99,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 99,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "divineRain",
+    "memoryId": 210,
+    "groupId": 227
+  },
+  "637": {
+    "name": "Monzaemon",
+    "level": 34,
+    "hp": 960,
+    "species": "rare",
+    "rate": 0,
+    "strength": 531,
+    "defense": 530,
+    "spirit": 624,
+    "wisdom": 663,
+    "speed": 360,
+    "fire": 60,
+    "water": 104,
+    "ice": 300,
+    "wind": 104,
+    "thunder": 104,
+    "machine": 104,
+    "dark": 104,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 0,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "lovelyCharm",
+    "memoryId": 14,
+    "groupId": 227
+  },
+  "638": {
+    "name": "Shellmon",
+    "level": 35,
+    "hp": 960,
+    "species": "fish",
+    "rate": 0,
+    "strength": 402,
+    "defense": 402,
+    "spirit": 367,
+    "wisdom": 402,
+    "speed": 322,
+    "fire": 245,
+    "water": 245,
+    "ice": 60,
+    "wind": 98,
+    "thunder": 60,
+    "machine": 98,
+    "dark": 98,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "waterElement",
+    "techniqueId": "none",
+    "memoryId": 35,
+    "groupId": 228
+  },
+  "639": {
+    "name": "Divermon",
+    "level": 34,
+    "hp": 936,
+    "species": "fish",
+    "rate": 0,
+    "strength": 398,
+    "defense": 398,
+    "spirit": 371,
+    "wisdom": 497,
+    "speed": 319,
+    "fire": 275,
+    "water": 275,
+    "ice": 60,
+    "wind": 101,
+    "thunder": 60,
+    "machine": 101,
+    "dark": 101,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "none",
+    "memoryId": 241,
+    "groupId": 228
+  },
+  "640": {
+    "name": "Ebidramon",
+    "level": 34,
+    "hp": 984,
+    "species": "fish",
+    "rate": 0,
+    "strength": 535,
+    "defense": 535,
+    "spirit": 431,
+    "wisdom": 535,
+    "speed": 429,
+    "fire": 106,
+    "water": 325,
+    "ice": 106,
+    "wind": 106,
+    "thunder": 60,
+    "machine": 106,
+    "dark": 106,
+    "canPoison": true,
+    "poison": 0,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "waterElement",
+    "techniqueId": "none",
+    "memoryId": 165,
+    "groupId": 228
+  },
+  "641": {
+    "name": "Bakemon",
+    "level": 35,
+    "hp": 960,
+    "species": "ghoul",
+    "rate": 0,
+    "strength": 503,
+    "defense": 503,
+    "spirit": 345,
+    "wisdom": 342,
+    "speed": 483,
+    "fire": 60,
+    "water": 94,
+    "ice": 94,
+    "wind": 60,
+    "thunder": 94,
+    "machine": 94,
+    "dark": 200,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 99,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "darkElement",
+    "techniqueId": "none",
+    "memoryId": 37,
+    "groupId": 229
+  },
+  "642": {
+    "name": "Phantomon",
+    "level": 35,
+    "hp": 960,
+    "species": "ghoul",
+    "rate": 0,
+    "strength": 506,
+    "defense": 506,
+    "spirit": 382,
+    "wisdom": 344,
+    "speed": 324,
+    "fire": 60,
+    "water": 105,
+    "ice": 105,
+    "wind": 60,
+    "thunder": 105,
+    "machine": 105,
+    "dark": 310,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 99,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "darkElement",
+    "techniqueId": "none",
+    "memoryId": 223,
+    "groupId": 229
+  },
+  "643": {
+    "name": "Mummymon",
+    "level": 35,
+    "hp": 984,
+    "species": "ghoul",
+    "rate": 0,
+    "strength": 450,
+    "defense": 450,
+    "spirit": 534,
+    "wisdom": 450,
+    "speed": 360,
+    "fire": 60,
+    "water": 107,
+    "ice": 107,
+    "wind": 60,
+    "thunder": 107,
+    "machine": 107,
+    "dark": 330,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 0,
+    "canKO": true,
+    "ko": 99,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "darkFear",
+    "memoryId": 364,
+    "groupId": 229
+  },
+  "644": {
+    "name": "Hagurumon",
+    "level": 35,
+    "hp": 960,
+    "species": "machine",
+    "rate": 0,
+    "strength": 603,
+    "defense": 402,
+    "spirit": 373,
+    "wisdom": 402,
+    "speed": 483,
+    "fire": 101,
+    "water": 60,
+    "ice": 270,
+    "wind": 101,
+    "thunder": 60,
+    "machine": 270,
+    "dark": 101,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 99,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "machineElement",
+    "techniqueId": "speedUp",
+    "memoryId": 122,
+    "groupId": 230
+  },
+  "645": {
+    "name": "Clockmon",
+    "level": 35,
+    "hp": 960,
+    "species": "machine",
+    "rate": 0,
+    "strength": 398,
+    "defense": 398,
+    "spirit": 464,
+    "wisdom": 497,
+    "speed": 270,
+    "fire": 101,
+    "water": 60,
+    "ice": 275,
+    "wind": 101,
+    "thunder": 60,
+    "machine": 275,
+    "dark": 101,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 0,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 99,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "magicMissile",
+    "memoryId": 143,
+    "groupId": 230
+  },
+  "646": {
+    "name": "MegaSeadramon",
+    "level": 35,
+    "hp": 960,
+    "species": "dragon",
+    "rate": 0,
+    "strength": 340,
+    "defense": 340,
+    "spirit": 475,
+    "wisdom": 500,
+    "speed": 320,
+    "fire": 330,
+    "water": 330,
+    "ice": 107,
+    "wind": 107,
+    "thunder": 107,
+    "machine": 107,
+    "dark": 60,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "thunderElement",
+    "techniqueId": "none",
+    "memoryId": 61,
+    "groupId": 231
+  },
+  "647": {
+    "name": "Seadramon(White)",
+    "level": 35,
+    "hp": 960,
+    "species": "dragon",
+    "rate": 0,
+    "strength": 340,
+    "defense": 500,
+    "spirit": 570,
+    "wisdom": 500,
+    "speed": 272,
+    "fire": 330,
+    "water": 330,
+    "ice": 107,
+    "wind": 107,
+    "thunder": 107,
+    "machine": 107,
+    "dark": 60,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 99,
+    "canConfuse": true,
+    "confuse": 99,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "none",
+    "memoryId": 408,
+    "groupId": 231
+  },
+  "648": {
+    "name": "Cherrymon",
+    "level": 35,
+    "hp": 960,
+    "species": "plant",
+    "rate": 0,
+    "strength": 430,
+    "defense": 430,
+    "spirit": 410,
+    "wisdom": 430,
+    "speed": 344,
+    "fire": 60,
+    "water": 345,
+    "ice": 108,
+    "wind": 345,
+    "thunder": 108,
+    "machine": 60,
+    "dark": 108,
+    "canPoison": true,
+    "poison": 0,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "none",
+    "memoryId": 121,
+    "groupId": 231
+  },
+  "649": {
+    "name": "Gesomon",
+    "level": 36,
+    "hp": 984,
+    "species": "fish",
+    "rate": 0,
+    "strength": 400,
+    "defense": 500,
+    "spirit": 318,
+    "wisdom": 340,
+    "speed": 400,
+    "fire": 290,
+    "water": 290,
+    "ice": 103,
+    "wind": 103,
+    "thunder": 60,
+    "machine": 103,
+    "dark": 103,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "waterElement",
+    "techniqueId": "none",
+    "memoryId": 220,
+    "groupId": 232
+  },
+  "650": {
+    "name": "Octomon",
+    "level": 36,
+    "hp": 984,
+    "species": "fish",
+    "rate": 0,
+    "strength": 421,
+    "defense": 421,
+    "spirit": 504,
+    "wisdom": 526,
+    "speed": 286,
+    "fire": 355,
+    "water": 355,
+    "ice": 109,
+    "wind": 109,
+    "thunder": 60,
+    "machine": 109,
+    "dark": 109,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "waterElement",
+    "techniqueId": "none",
+    "memoryId": 221,
+    "groupId": 232
+  },
+  "651": {
+    "name": "Brachiomon",
+    "level": 36,
+    "hp": 984,
+    "species": "dino",
+    "rate": 0,
+    "strength": 410,
+    "defense": 348,
+    "spirit": 488,
+    "wisdom": 512,
+    "speed": 279,
+    "fire": 107,
+    "water": 335,
+    "ice": 60,
+    "wind": 107,
+    "thunder": 107,
+    "machine": 107,
+    "dark": 107,
+    "canPoison": true,
+    "poison": 0,
+    "canParalyze": true,
+    "paralyze": 0,
+    "canConfuse": true,
+    "confuse": 99,
+    "canSleep": true,
+    "sleep": 0,
+    "canKO": true,
+    "ko": 99,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "none",
+    "memoryId": 126,
+    "groupId": 233
+  },
+  "652": {
+    "name": "Tyrannomon",
+    "level": 34,
+    "hp": 936,
+    "species": "dino",
+    "rate": 0,
+    "strength": 391,
+    "defense": 491,
+    "spirit": 399,
+    "wisdom": 334,
+    "speed": 267,
+    "fire": 185,
+    "water": 92,
+    "ice": 60,
+    "wind": 92,
+    "thunder": 92,
+    "machine": 92,
+    "dark": 92,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "fireElement",
+    "techniqueId": "none",
+    "memoryId": 8,
+    "groupId": 233
+  },
+  "653": {
+    "name": "MetalTyrannomon",
+    "level": 36,
+    "hp": 1008,
+    "species": "machine",
+    "rate": 0,
+    "strength": 410,
+    "defense": 615,
+    "spirit": 585,
+    "wisdom": 287,
+    "speed": 230,
+    "fire": 335,
+    "water": 107,
+    "ice": 107,
+    "wind": 107,
+    "thunder": 60,
+    "machine": 335,
+    "dark": 107,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 0,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 99,
+    "canKO": true,
+    "ko": 99,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "machineElement",
+    "techniqueId": "none",
+    "memoryId": 140,
+    "groupId": 233
+  },
+  "654": {
+    "name": "Vilemon",
+    "level": 44,
+    "hp": 1176,
+    "species": "evil",
+    "rate": 0,
+    "strength": 486,
+    "defense": 413,
+    "spirit": 579,
+    "wisdom": 486,
+    "speed": 486,
+    "fire": 60,
+    "water": 107,
+    "ice": 335,
+    "wind": 60,
+    "thunder": 107,
+    "machine": 107,
+    "dark": 335,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 99,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "fireElement",
+    "techniqueId": "darkFear",
+    "memoryId": 170,
+    "groupId": 234
+  },
+  "655": {
+    "name": "Phantomon",
+    "level": 44,
+    "hp": 1176,
+    "species": "ghoul",
+    "rate": 0,
+    "strength": 618,
+    "defense": 618,
+    "spirit": 467,
+    "wisdom": 420,
+    "speed": 396,
+    "fire": 60,
+    "water": 105,
+    "ice": 105,
+    "wind": 60,
+    "thunder": 105,
+    "machine": 105,
+    "dark": 310,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 99,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "darkElement",
+    "techniqueId": "none",
+    "memoryId": 223,
+    "groupId": 234
+  },
+  "656": {
+    "name": "Phantomon(Blue)",
+    "level": 45,
+    "hp": 1200,
+    "species": "ghoul",
+    "rate": 0,
+    "strength": 623,
+    "defense": 748,
+    "spirit": 475,
+    "wisdom": 349,
+    "speed": 498,
+    "fire": 60,
+    "water": 108,
+    "ice": 108,
+    "wind": 60,
+    "thunder": 108,
+    "machine": 108,
+    "dark": 340,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 99,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "none",
+    "memoryId": 404,
+    "groupId": 234
+  },
+  "657": {
+    "name": "Betamon",
+    "level": 44,
+    "hp": 1176,
+    "species": "beast",
+    "rate": 0,
+    "strength": 491,
+    "defense": 491,
+    "spirit": 409,
+    "wisdom": 491,
+    "speed": 458,
+    "fire": 60,
+    "water": 165,
+    "ice": 90,
+    "wind": 165,
+    "thunder": 90,
+    "machine": 90,
+    "dark": 60,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 0,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "thunderElement",
+    "techniqueId": "none",
+    "memoryId": 4,
+    "groupId": 235
+  },
+  "658": {
+    "name": "Kiwimon",
+    "level": 44,
+    "hp": 1176,
+    "species": "bird",
+    "rate": 0,
+    "strength": 420,
+    "defense": 490,
+    "spirit": 420,
+    "wisdom": 490,
+    "speed": 560,
+    "fire": 91,
+    "water": 91,
+    "ice": 60,
+    "wind": 170,
+    "thunder": 60,
+    "machine": 91,
+    "dark": 91,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 0,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "none",
+    "memoryId": 198,
+    "groupId": 235
+  },
+  "659": {
+    "name": "Blossomon(Pink)",
+    "level": 45,
+    "hp": 1200,
+    "species": "plant",
+    "rate": 0,
+    "strength": 512,
+    "defense": 512,
+    "spirit": 487,
+    "wisdom": 512,
+    "speed": 410,
+    "fire": 60,
+    "water": 335,
+    "ice": 107,
+    "wind": 335,
+    "thunder": 107,
+    "machine": 60,
+    "dark": 107,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "none",
+    "memoryId": 424,
+    "groupId": 235
+  },
+  "660": {
+    "name": "Dolphmon",
+    "level": 43,
+    "hp": 1152,
+    "species": "fish",
+    "rate": 0,
+    "strength": 410,
+    "defense": 484,
+    "spirit": 445,
+    "wisdom": 726,
+    "speed": 484,
+    "fire": 255,
+    "water": 255,
+    "ice": 60,
+    "wind": 99,
+    "thunder": 60,
+    "machine": 99,
+    "dark": 99,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 99,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "divineRain",
+    "memoryId": 210,
+    "groupId": 236
+  },
+  "661": {
+    "name": "Monzaemon",
+    "level": 43,
+    "hp": 1176,
+    "species": "rare",
+    "rate": 0,
+    "strength": 658,
+    "defense": 658,
+    "spirit": 774,
+    "wisdom": 823,
+    "speed": 447,
+    "fire": 60,
+    "water": 104,
+    "ice": 300,
+    "wind": 104,
+    "thunder": 104,
+    "machine": 104,
+    "dark": 104,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 0,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "lovelyCharm",
+    "memoryId": 14,
+    "groupId": 236
+  },
+  "662": {
+    "name": "Valkyriemon",
+    "level": 45,
+    "hp": 1200,
+    "species": "rare",
+    "rate": 0,
+    "strength": 500,
+    "defense": 500,
+    "spirit": 408,
+    "wisdom": 500,
+    "speed": 600,
+    "fire": 112,
+    "water": 112,
+    "ice": 112,
+    "wind": 380,
+    "thunder": 112,
+    "machine": 112,
+    "dark": 112,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 0,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "none",
+    "memoryId": 269,
+    "groupId": 236
+  },
+  "663": {
+    "name": "Dokugumon(Brown)",
+    "level": 45,
+    "hp": 1200,
+    "species": "insect",
+    "rate": 0,
+    "strength": 503,
+    "defense": 428,
+    "spirit": 465,
+    "wisdom": 503,
+    "speed": 503,
+    "fire": 100,
+    "water": 100,
+    "ice": 100,
+    "wind": 60,
+    "thunder": 260,
+    "machine": 100,
+    "dark": 260,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElementChanceOfPoison",
+    "techniqueId": "none",
+    "memoryId": 397,
+    "groupId": 237
+  },
+  "664": {
+    "name": "Roachmon",
+    "level": 46,
+    "hp": 1224,
+    "species": "insect",
+    "rate": 0,
+    "strength": 442,
+    "defense": 520,
+    "spirit": 425,
+    "wisdom": 442,
+    "speed": 624,
+    "fire": 60,
+    "water": 113,
+    "ice": 113,
+    "wind": 60,
+    "thunder": 390,
+    "machine": 113,
+    "dark": 390,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 0,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "darkElement",
+    "techniqueId": "none",
+    "memoryId": 171,
+    "groupId": 237
+  },
+  "665": {
+    "name": "Brachiomon",
+    "level": 44,
+    "hp": 1176,
+    "species": "dino",
+    "rate": 0,
+    "strength": 486,
+    "defense": 413,
+    "spirit": 579,
+    "wisdom": 608,
+    "speed": 331,
+    "fire": 107,
+    "water": 335,
+    "ice": 60,
+    "wind": 107,
+    "thunder": 107,
+    "machine": 107,
+    "dark": 107,
+    "canPoison": true,
+    "poison": 0,
+    "canParalyze": true,
+    "paralyze": 0,
+    "canConfuse": true,
+    "confuse": 99,
+    "canSleep": true,
+    "sleep": 0,
+    "canKO": true,
+    "ko": 99,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "none",
+    "memoryId": 126,
+    "groupId": 238
+  },
+  "666": {
+    "name": "Deltamon",
+    "level": 45,
+    "hp": 1200,
+    "species": "dino",
+    "rate": 0,
+    "strength": 512,
+    "defense": 512,
+    "spirit": 487,
+    "wisdom": 512,
+    "speed": 410,
+    "fire": 335,
+    "water": 107,
+    "ice": 60,
+    "wind": 107,
+    "thunder": 107,
+    "machine": 107,
+    "dark": 107,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 0,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "none",
+    "memoryId": 138,
+    "groupId": 238
+  },
+  "667": {
+    "name": "Mammothmon",
+    "level": 45,
+    "hp": 1200,
+    "species": "beast",
+    "rate": 0,
+    "strength": 437,
+    "defense": 350,
+    "spirit": 325,
+    "wisdom": 350,
+    "speed": 238,
+    "fire": 60,
+    "water": 101,
+    "ice": 270,
+    "wind": 270,
+    "thunder": 101,
+    "machine": 101,
+    "dark": 60,
+    "canPoison": true,
+    "poison": 0,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "none",
+    "memoryId": 212,
+    "groupId": 238
+  },
+  "668": {
+    "name": "MarineDevimon",
+    "level": 45,
+    "hp": 1200,
+    "species": "fish",
+    "rate": 0,
+    "strength": 423,
+    "defense": 498,
+    "spirit": 403,
+    "wisdom": 423,
+    "speed": 498,
+    "fire": 340,
+    "water": 340,
+    "ice": 108,
+    "wind": 108,
+    "thunder": 60,
+    "machine": 108,
+    "dark": 108,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 99,
+    "canKO": true,
+    "ko": 99,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "waterElementHitsTwice",
+    "techniqueId": "none",
+    "memoryId": 224,
+    "groupId": 241
+  },
+  "669": {
+    "name": "Dragomon",
+    "level": 45,
+    "hp": 1224,
+    "species": "fish",
+    "rate": 0,
+    "strength": 423,
+    "defense": 498,
+    "spirit": 403,
+    "wisdom": 423,
+    "speed": 498,
+    "fire": 340,
+    "water": 340,
+    "ice": 108,
+    "wind": 108,
+    "thunder": 60,
+    "machine": 108,
+    "dark": 108,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 99,
+    "canKO": true,
+    "ko": 99,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "waterElement",
+    "techniqueId": "none",
+    "memoryId": 225,
+    "groupId": 241
+  },
+  "670": {
+    "name": "Kuwagamon(Green)",
+    "level": 44,
+    "hp": 1176,
+    "species": "insect",
+    "rate": 0,
+    "strength": 602,
+    "defense": 481,
+    "spirit": 385,
+    "wisdom": 481,
+    "speed": 385,
+    "fire": 104,
+    "water": 104,
+    "ice": 104,
+    "wind": 60,
+    "thunder": 305,
+    "machine": 104,
+    "dark": 305,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "none",
+    "memoryId": 395,
+    "groupId": 240
+  },
+  "671": {
+    "name": "Okuwamon",
+    "level": 45,
+    "hp": 1200,
+    "species": "insect",
+    "rate": 0,
+    "strength": 640,
+    "defense": 511,
+    "spirit": 412,
+    "wisdom": 511,
+    "speed": 409,
+    "fire": 106,
+    "water": 106,
+    "ice": 106,
+    "wind": 60,
+    "thunder": 325,
+    "machine": 106,
+    "dark": 325,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "none",
+    "memoryId": 226,
+    "groupId": 240
+  },
+  "672": {
+    "name": "H-Kabuterimon",
+    "level": 44,
+    "hp": 1224,
+    "species": "insect",
+    "rate": 0,
+    "strength": 841,
+    "defense": 572,
+    "spirit": 646,
+    "wisdom": 673,
+    "speed": 674,
+    "fire": 111,
+    "water": 111,
+    "ice": 111,
+    "wind": 60,
+    "thunder": 375,
+    "machine": 111,
+    "dark": 375,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 99,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "fireElement",
+    "techniqueId": "none",
+    "memoryId": 60,
+    "groupId": 240
+  },
+  "673": {
+    "name": "Cyclonemon(Pink)",
+    "level": 45,
+    "hp": 1200,
+    "species": "rare",
+    "rate": 0,
+    "strength": 510,
+    "defense": 510,
+    "spirit": 488,
+    "wisdom": 510,
+    "speed": 408,
+    "fire": 370,
+    "water": 60,
+    "ice": 370,
+    "wind": 60,
+    "thunder": 111,
+    "machine": 111,
+    "dark": 370,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 0,
+    "canKO": true,
+    "ko": 99,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "none",
+    "memoryId": 419,
+    "groupId": 242
+  },
+  "674": {
+    "name": "Megadramon",
+    "level": 46,
+    "hp": 1224,
+    "species": "dragon",
+    "rate": 0,
+    "strength": 510,
+    "defense": 510,
+    "spirit": 735,
+    "wisdom": 765,
+    "speed": 408,
+    "fire": 385,
+    "water": 112,
+    "ice": 112,
+    "wind": 112,
+    "thunder": 112,
+    "machine": 112,
+    "dark": 60,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 0,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "machineElement",
+    "techniqueId": "none",
+    "memoryId": 54,
+    "groupId": 242
+  },
+  "675": {
+    "name": "Thundermon",
+    "level": 52,
+    "hp": 1368,
+    "species": "machine",
+    "rate": 0,
+    "strength": 490,
+    "defense": 721,
+    "spirit": 670,
+    "wisdom": 577,
+    "speed": 577,
+    "fire": 101,
+    "water": 60,
+    "ice": 101,
+    "wind": 101,
+    "thunder": 270,
+    "machine": 270,
+    "dark": 101,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 0,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "thunderElement",
+    "techniqueId": "thunderGemini",
+    "memoryId": 176,
+    "groupId": 243
+  },
+  "676": {
+    "name": "Pukumon",
+    "level": 53,
+    "hp": 1392,
+    "species": "machine",
+    "rate": 0,
+    "strength": 726,
+    "defense": 872,
+    "spirit": 390,
+    "wisdom": 407,
+    "speed": 581,
+    "fire": 375,
+    "water": 60,
+    "ice": 375,
+    "wind": 111,
+    "thunder": 60,
+    "machine": 375,
+    "dark": 111,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 99,
+    "canSleep": true,
+    "sleep": 99,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "machineElement",
+    "techniqueId": "none",
+    "memoryId": 229,
+    "groupId": 243
+  },
+  "677": {
+    "name": "Giromon",
+    "level": 53,
+    "hp": 1392,
+    "species": "machine",
+    "rate": 0,
+    "strength": 605,
+    "defense": 605,
+    "spirit": 581,
+    "wisdom": 757,
+    "speed": 411,
+    "fire": 112,
+    "water": 60,
+    "ice": 385,
+    "wind": 112,
+    "thunder": 60,
+    "machine": 385,
+    "dark": 112,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 99,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "machineElementCounterPhysical",
+    "techniqueId": "none",
+    "memoryId": 41,
+    "groupId": 243
+  },
+  "678": {
+    "name": "Triceramon",
+    "level": 52,
+    "hp": 2052,
+    "species": "dino",
+    "rate": 0,
+    "strength": 715,
+    "defense": 570,
+    "spirit": 466,
+    "wisdom": 570,
+    "speed": 389,
+    "fire": 185,
+    "water": 92,
+    "ice": 60,
+    "wind": 92,
+    "thunder": 92,
+    "machine": 92,
+    "dark": 92,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 0,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "fireElement",
+    "techniqueId": "none",
+    "memoryId": 203,
+    "groupId": 244
+  },
+  "679": {
+    "name": "Tyrannomon",
+    "level": 52,
+    "hp": 1368,
+    "species": "dino",
+    "rate": 0,
+    "strength": 715,
+    "defense": 570,
+    "spirit": 466,
+    "wisdom": 570,
+    "speed": 389,
+    "fire": 185,
+    "water": 92,
+    "ice": 60,
+    "wind": 92,
+    "thunder": 92,
+    "machine": 92,
+    "dark": 92,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 0,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "fireElement",
+    "techniqueId": "none",
+    "memoryId": 8,
+    "groupId": 244
+  },
+  "680": {
+    "name": "Mammothmon(Silver)",
+    "level": 52,
+    "hp": 1416,
+    "species": "beast",
+    "rate": 0,
+    "strength": 650,
+    "defense": 520,
+    "spirit": 625,
+    "wisdom": 520,
+    "speed": 354,
+    "fire": 60,
+    "water": 113,
+    "ice": 390,
+    "wind": 390,
+    "thunder": 113,
+    "machine": 113,
+    "dark": 60,
+    "canPoison": true,
+    "poison": 0,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 99,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "iceRain",
+    "memoryId": 409,
+    "groupId": 244
+  },
+  "681": {
+    "name": "Crabmon",
+    "level": 52,
+    "hp": 1368,
+    "species": "fish",
+    "rate": 0,
+    "strength": 715,
+    "defense": 487,
+    "spirit": 414,
+    "wisdom": 487,
+    "speed": 650,
+    "fire": 91,
+    "water": 170,
+    "ice": 91,
+    "wind": 91,
+    "thunder": 60,
+    "machine": 91,
+    "dark": 91,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 0,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 99,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "waterElement",
+    "techniqueId": "none",
+    "memoryId": 197,
+    "groupId": 246
+  },
+  "682": {
+    "name": "Gizamon",
+    "level": 52,
+    "hp": 1368,
+    "species": "fish",
+    "rate": 0,
+    "strength": 80,
+    "defense": 80,
+    "spirit": 70,
+    "wisdom": 80,
+    "speed": 72,
+    "fire": 175,
+    "water": 175,
+    "ice": 60,
+    "wind": 91,
+    "thunder": 60,
+    "machine": 91,
+    "dark": 91,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 0,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "waterElement",
+    "techniqueId": "none",
+    "memoryId": 132,
+    "groupId": 246
+  },
+  "683": {
+    "name": "Gekomon",
+    "level": 53,
+    "hp": 1392,
+    "species": "fish",
+    "rate": 0,
+    "strength": 576,
+    "defense": 576,
+    "spirit": 612,
+    "wisdom": 718,
+    "speed": 461,
+    "fire": 93,
+    "water": 195,
+    "ice": 60,
+    "wind": 93,
+    "thunder": 60,
+    "machine": 93,
+    "dark": 93,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 0,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "confuseGas",
+    "memoryId": 110,
+    "groupId": 246
+  },
+  "684": {
+    "name": "Tapirmon",
+    "level": 52,
+    "hp": 1368,
+    "species": "beast",
+    "rate": 0,
+    "strength": 477,
+    "defense": 568,
+    "spirit": 455,
+    "wisdom": 568,
+    "speed": 546,
+    "fire": 60,
+    "water": 90,
+    "ice": 90,
+    "wind": 90,
+    "thunder": 90,
+    "machine": 90,
+    "dark": 160,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 0,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "none",
+    "memoryId": 206,
+    "groupId": 245
+  },
+  "685": {
+    "name": "Arukenimon",
+    "level": 52,
+    "hp": 1392,
+    "species": "insect",
+    "rate": 0,
+    "strength": 500,
+    "defense": 500,
+    "spirit": 480,
+    "wisdom": 500,
+    "speed": 400,
+    "fire": 112,
+    "water": 112,
+    "ice": 112,
+    "wind": 60,
+    "thunder": 380,
+    "machine": 112,
+    "dark": 380,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": false,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElementChanceOfPoison",
+    "techniqueId": "none",
+    "memoryId": 365,
+    "groupId": 245
+  },
+  "686": {
+    "name": "MarineDevimon",
+    "level": 52,
+    "hp": 1368,
+    "species": "fish",
+    "rate": 0,
+    "strength": 490,
+    "defense": 577,
+    "spirit": 467,
+    "wisdom": 490,
+    "speed": 577,
+    "fire": 340,
+    "water": 340,
+    "ice": 108,
+    "wind": 108,
+    "thunder": 60,
+    "machine": 108,
+    "dark": 108,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 99,
+    "canKO": true,
+    "ko": 99,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "waterElementHitsTwice",
+    "techniqueId": "none",
+    "memoryId": 224,
+    "groupId": 247
+  },
+  "687": {
+    "name": "Dragomon",
+    "level": 52,
+    "hp": 1368,
+    "species": "fish",
+    "rate": 0,
+    "strength": 581,
+    "defense": 726,
+    "spirit": 837,
+    "wisdom": 872,
+    "speed": 395,
+    "fire": 375,
+    "water": 375,
+    "ice": 111,
+    "wind": 111,
+    "thunder": 60,
+    "machine": 111,
+    "dark": 111,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 99,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 99,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "waterElement",
+    "techniqueId": "none",
+    "memoryId": 225,
+    "groupId": 247
+  },
+  "688": {
+    "name": "Tylomon",
+    "level": 53,
+    "hp": 1392,
+    "species": "fish",
+    "rate": 0,
+    "strength": 570,
+    "defense": 712,
+    "spirit": 464,
+    "wisdom": 484,
+    "speed": 570,
+    "fire": 370,
+    "water": 370,
+    "ice": 60,
+    "wind": 111,
+    "thunder": 60,
+    "machine": 111,
+    "dark": 111,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 99,
+    "canConfuse": true,
+    "confuse": 99,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 99,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "waterElement",
+    "techniqueId": "none",
+    "memoryId": 281,
+    "groupId": 247
+  },
+  "689": {
+    "name": "Okuwamon",
+    "level": 52,
+    "hp": 1368,
+    "species": "insect",
+    "rate": 0,
+    "strength": 701,
+    "defense": 560,
+    "spirit": 451,
+    "wisdom": 560,
+    "speed": 448,
+    "fire": 106,
+    "water": 106,
+    "ice": 106,
+    "wind": 60,
+    "thunder": 325,
+    "machine": 106,
+    "dark": 325,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "none",
+    "memoryId": 226,
+    "groupId": 248
+  },
+  "690": {
+    "name": "H-Kabuterimon",
+    "level": 52,
+    "hp": 1368,
+    "species": "insect",
+    "rate": 0,
+    "strength": 879,
+    "defense": 597,
+    "spirit": 675,
+    "wisdom": 704,
+    "speed": 704,
+    "fire": 111,
+    "water": 111,
+    "ice": 111,
+    "wind": 60,
+    "thunder": 375,
+    "machine": 111,
+    "dark": 375,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 99,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "fireElement",
+    "techniqueId": "none",
+    "memoryId": 60,
+    "groupId": 248
+  },
+  "691": {
+    "name": "Snimon(Orange)",
+    "level": 53,
+    "hp": 1392,
+    "species": "insect",
+    "rate": 0,
+    "strength": 744,
+    "defense": 506,
+    "spirit": 573,
+    "wisdom": 596,
+    "speed": 596,
+    "fire": 113,
+    "water": 113,
+    "ice": 113,
+    "wind": 60,
+    "thunder": 395,
+    "machine": 113,
+    "dark": 395,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 99,
+    "canDrain": true,
+    "canSteal": false,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "none",
+    "memoryId": 423,
+    "groupId": 248
+  },
+  "692": {
+    "name": "Hagurumon",
+    "level": 53,
+    "hp": 1392,
+    "species": "machine",
+    "rate": 0,
+    "strength": 866,
+    "defense": 577,
+    "spirit": 536,
+    "wisdom": 577,
+    "speed": 693,
+    "fire": 101,
+    "water": 60,
+    "ice": 270,
+    "wind": 101,
+    "thunder": 60,
+    "machine": 270,
+    "dark": 101,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 99,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "machineElement",
+    "techniqueId": "speedUp",
+    "memoryId": 122,
+    "groupId": 249
+  },
+  "693": {
+    "name": "Clockmon",
+    "level": 53,
+    "hp": 1392,
+    "species": "machine",
+    "rate": 0,
+    "strength": 580,
+    "defense": 580,
+    "spirit": 676,
+    "wisdom": 724,
+    "speed": 394,
+    "fire": 101,
+    "water": 60,
+    "ice": 275,
+    "wind": 101,
+    "thunder": 60,
+    "machine": 275,
+    "dark": 101,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 0,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 99,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "magicMissile",
+    "memoryId": 143,
+    "groupId": 249
+  },
+  "694": {
+    "name": "KingEtemon",
+    "level": 53,
+    "hp": 1416,
+    "species": "beast",
+    "rate": 0,
+    "strength": 500,
+    "defense": 500,
+    "spirit": 480,
+    "wisdom": 750,
+    "speed": 400,
+    "fire": 60,
+    "water": 112,
+    "ice": 380,
+    "wind": 380,
+    "thunder": 112,
+    "machine": 112,
+    "dark": 60,
+    "canPoison": true,
+    "poison": 0,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 99,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "fullHeal",
+    "memoryId": 250,
+    "groupId": 249
+  },
+  "695": {
+    "name": "Kokatorimon(Brown)",
+    "level": 57,
+    "hp": 1440,
+    "species": "bird",
+    "rate": 0,
+    "strength": 371,
+    "defense": 371,
+    "spirit": 292,
+    "wisdom": 371,
+    "speed": 446,
+    "fire": 100,
+    "water": 100,
+    "ice": 60,
+    "wind": 265,
+    "thunder": 60,
+    "machine": 100,
+    "dark": 100,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 0,
+    "canSleep": true,
+    "sleep": 99,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "none",
+    "memoryId": 405,
+    "groupId": 250
+  },
+  "696": {
+    "name": "Cherrymon(Red)",
+    "level": 57,
+    "hp": 1488,
+    "species": "plant",
+    "rate": 0,
+    "strength": 632,
+    "defense": 632,
+    "spirit": 605,
+    "wisdom": 632,
+    "speed": 506,
+    "fire": 60,
+    "water": 360,
+    "ice": 110,
+    "wind": 360,
+    "thunder": 110,
+    "machine": 60,
+    "dark": 110,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": false,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "none",
+    "memoryId": 425,
+    "groupId": 250
+  },
+  "697": {
+    "name": "Ebidramon(Pink)",
+    "level": 60,
+    "hp": 1560,
+    "species": "fish",
+    "rate": 0,
+    "strength": 662,
+    "defense": 662,
+    "spirit": 637,
+    "wisdom": 662,
+    "speed": 530,
+    "fire": 113,
+    "water": 395,
+    "ice": 113,
+    "wind": 113,
+    "thunder": 60,
+    "machine": 113,
+    "dark": 113,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": false,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "none",
+    "memoryId": 428,
+    "groupId": 250
+  },
+  "698": {
+    "name": "Vikemon(Blue)",
+    "level": 50,
+    "hp": 1980,
+    "species": "beast",
+    "rate": 0,
+    "strength": 690,
+    "defense": 469,
+    "spirit": 664,
+    "wisdom": 469,
+    "speed": 442,
+    "fire": 60,
+    "water": 113,
+    "ice": 390,
+    "wind": 390,
+    "thunder": 113,
+    "machine": 113,
+    "dark": 60,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "none",
+    "memoryId": 431,
+    "groupId": 27
+  },
+  "699": {
+    "name": "Antylamon(White)",
+    "level": 52,
+    "hp": 1368,
+    "species": "beast",
+    "rate": 0,
+    "strength": 573,
+    "defense": 573,
+    "spirit": 690,
+    "wisdom": 717,
+    "speed": 390,
+    "fire": 60,
+    "water": 114,
+    "ice": 400,
+    "wind": 400,
+    "thunder": 114,
+    "machine": 114,
+    "dark": 114,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 0,
+    "canConfuse": true,
+    "confuse": 99,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 0,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "gigaFreeze",
+    "memoryId": 434,
+    "groupId": 27
+  },
+  "700": {
+    "name": "Scorpiomon(Black)",
+    "level": 54,
+    "hp": 1416,
+    "species": "fish",
+    "rate": 0,
+    "strength": 590,
+    "defense": 590,
+    "spirit": 712,
+    "wisdom": 738,
+    "speed": 590,
+    "fire": 425,
+    "water": 425,
+    "ice": 425,
+    "wind": 116,
+    "thunder": 60,
+    "machine": 116,
+    "dark": 116,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": false,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "titanicWave",
+    "memoryId": 433,
+    "groupId": 27
+  },
+  "701": {
+    "name": "Lynxmon",
+    "level": 52,
+    "hp": 1368,
+    "species": "beast",
+    "rate": 0,
+    "strength": 573,
+    "defense": 573,
+    "spirit": 552,
+    "wisdom": 573,
+    "speed": 459,
+    "fire": 400,
+    "water": 60,
+    "ice": 400,
+    "wind": 114,
+    "thunder": 114,
+    "machine": 114,
+    "dark": 60,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "fireElement",
+    "techniqueId": "none",
+    "memoryId": 327,
+    "groupId": 28
+  },
+  "702": {
+    "name": "Creepymon",
+    "level": 55,
+    "hp": 1440,
+    "species": "evil",
+    "rate": 0,
+    "strength": 420,
+    "defense": 750,
+    "spirit": 870,
+    "wisdom": 750,
+    "speed": 480,
+    "fire": 430,
+    "water": 117,
+    "ice": 430,
+    "wind": 60,
+    "thunder": 117,
+    "machine": 117,
+    "dark": 430,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 99,
+    "canConfuse": true,
+    "confuse": 99,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "fireElement",
+    "techniqueId": "darknessChaos",
+    "memoryId": 247,
+    "groupId": 28
+  },
+  "703": {
+    "name": "Ghoulmon",
+    "level": 54,
+    "hp": 1133,
+    "species": "evil",
+    "rate": 0,
+    "strength": 573,
+    "defense": 860,
+    "spirit": 690,
+    "wisdom": 573,
+    "speed": 459,
+    "fire": 114,
+    "water": 114,
+    "ice": 400,
+    "wind": 60,
+    "thunder": 114,
+    "machine": 114,
+    "dark": 400,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 99,
+    "canConfuse": true,
+    "confuse": 99,
+    "canSleep": true,
+    "sleep": 99,
+    "canKO": true,
+    "ko": 99,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "darknessChaos",
+    "memoryId": 312,
+    "groupId": 29
+  },
+  "704": {
+    "name": "Piedmon",
+    "level": 56,
+    "hp": 1464,
+    "species": "rare",
+    "rate": 0,
+    "strength": 610,
+    "defense": 610,
+    "spirit": 502,
+    "wisdom": 762,
+    "speed": 732,
+    "fire": 117,
+    "water": 117,
+    "ice": 117,
+    "wind": 117,
+    "thunder": 117,
+    "machine": 117,
+    "dark": 435,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 0,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "darkElement",
+    "techniqueId": "none",
+    "memoryId": 228,
+    "groupId": 29
+  },
+  "705": {
+    "name": "Infermon",
+    "level": 58,
+    "hp": 1464,
+    "species": "insect",
+    "rate": 0,
+    "strength": 637,
+    "defense": 541,
+    "spirit": 770,
+    "wisdom": 637,
+    "speed": 637,
+    "fire": 117,
+    "water": 117,
+    "ice": 117,
+    "wind": 60,
+    "thunder": 430,
+    "machine": 117,
+    "dark": 430,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 99,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "darknessChaos",
+    "memoryId": 245,
+    "groupId": 29
+  },
+  "706": {
+    "name": "Kuwagamon",
+    "level": 57,
+    "hp": 1488,
+    "species": "insect",
+    "rate": 0,
+    "strength": 773,
+    "defense": 618,
+    "spirit": 433,
+    "wisdom": 618,
+    "speed": 577,
+    "fire": 90,
+    "water": 90,
+    "ice": 90,
+    "wind": 60,
+    "thunder": 165,
+    "machine": 90,
+    "dark": 165,
+    "canPoison": true,
+    "poison": 50,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 0,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "none",
+    "memoryId": 51,
+    "groupId": 224
+  },
+  "707": {
+    "name": "Yanmamon(Green)",
+    "level": 58,
+    "hp": 1512,
+    "species": "insect",
+    "rate": 0,
+    "strength": 633,
+    "defense": 536,
+    "spirit": 536,
+    "wisdom": 633,
+    "speed": 633,
+    "fire": 93,
+    "water": 93,
+    "ice": 93,
+    "wind": 60,
+    "thunder": 195,
+    "machine": 93,
+    "dark": 195,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 0,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "none",
+    "memoryId": 396,
+    "groupId": 224
+  },
+  "708": {
+    "name": "Kuwagamon(Green)",
+    "level": 60,
+    "hp": 1560,
+    "species": "insect",
+    "rate": 0,
+    "strength": 821,
+    "defense": 656,
+    "spirit": 525,
+    "wisdom": 656,
+    "speed": 525,
+    "fire": 104,
+    "water": 104,
+    "ice": 104,
+    "wind": 60,
+    "thunder": 305,
+    "machine": 104,
+    "dark": 305,
+    "canPoison": true,
+    "poison": 99,
+    "canParalyze": true,
+    "paralyze": 50,
+    "canConfuse": true,
+    "confuse": 50,
+    "canSleep": true,
+    "sleep": 50,
+    "canKO": true,
+    "ko": 50,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "Yes",
+    "defDown": "Yes",
+    "spdDown": "Yes",
+    "canEscape": false,
+    "regularAttackId": "noElement",
+    "techniqueId": "none",
+    "memoryId": 395,
+    "groupId": 224
   }
 }

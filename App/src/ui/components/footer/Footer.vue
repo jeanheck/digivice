@@ -4,6 +4,7 @@ import LanguageSelector from "@/ui/components/footer/LanguageSelector.vue";
 import DnaDigievolutionsButton from "@/ui/components/footer/DnaDigievolutionsButton.vue";
 import SeabedButton from "@/ui/components/footer/SeabedButton.vue";
 import MobiusDesertButton from "@/ui/components/footer/MobiusDesertButton.vue";
+import CircuitBoardButton from "@/ui/components/footer/CircuitBoardButton.vue";
 import BuyMeACoffeeButton from "@/ui/components/footer/BuyMeACoffeeButton.vue";
 import DescriptiveTooltip from "@/ui/components/tooltip/DescriptiveTooltip.vue";
 import Tooltip from "@/ui/components/tooltip/Tooltip.vue";
@@ -57,13 +58,13 @@ const groupPartyLevel = computed(() => {
 
 <template>
   <footer
-    class="dw3-frame [--dw3-frame-fill-color:#000a2b] w-full text-white p-2 flex items-center gap-12 px-6"
+    class="dw3-frame [--dw3-frame-fill-color:var(--color-surface)] w-full text-ink p-2 flex items-center gap-12 px-6"
   >
     <div class="font-bold text-ms flex items-baseline cursor-default">
-      <span class="opacity-80 text-[0.7rem] mr-2 font-normal text-blue-300 tracking-wider uppercase"
+      <span class="opacity-80 text-[0.7rem] mr-2 font-normal text-ink-muted tracking-wider uppercase"
         >{{ $t("player.bits") }}:</span
       >
-      <span class="text-white">{{ playerBits }}</span>
+      <span class="text-dw3-outlined">{{ playerBits }}</span>
     </div>
 
     <div
@@ -74,10 +75,10 @@ const groupPartyLevel = computed(() => {
       @mousemove="moveTooltip"
       @mouseleave="hideTooltip"
     >
-      <span class="opacity-80 text-[0.7rem] mr-2 font-normal text-blue-300 tracking-wider uppercase"
+      <span class="opacity-80 text-[0.7rem] mr-2 font-normal text-ink-muted tracking-wider uppercase"
         >{{ $t("party.groupCharisma") }}:</span
       >
-      <span class="text-white">{{ groupCharisma }}</span>
+      <span class="text-dw3-outlined">{{ groupCharisma }}</span>
     </div>
 
     <div
@@ -88,16 +89,16 @@ const groupPartyLevel = computed(() => {
       @mousemove="moveTooltip"
       @mouseleave="hideTooltip"
     >
-      <span class="opacity-80 text-[0.7rem] mr-2 font-normal text-blue-300 tracking-wider uppercase"
+      <span class="opacity-80 text-[0.7rem] mr-2 font-normal text-ink-muted tracking-wider uppercase"
         >{{ $t("party.groupLevel") }}:</span
       >
-      <span class="text-white">{{ groupPartyLevel }}</span>
+      <span class="text-dw3-outlined">{{ groupPartyLevel }}</span>
     </div>
 
     <div
       class="absolute right-4 top-1/2 -translate-y-1/2 flex items-center gap-3 text-sm opacity-80"
     >
-      <div class="flex items-center gap-3 border-r border-blue-900 pr-3">
+      <div class="flex items-center gap-3 border-r border-frame pr-3">
         <SeabedButton
           @show-tooltip="(event) => showTitleTooltip(event, t('seabed.title'))"
           @move-tooltip="moveTooltip"
@@ -108,9 +109,14 @@ const groupPartyLevel = computed(() => {
           @move-tooltip="moveTooltip"
           @hide-tooltip="hideTooltip"
         />
+        <CircuitBoardButton
+          @show-tooltip="(event) => showTitleTooltip(event, t('circuitBoard.title'))"
+          @move-tooltip="moveTooltip"
+          @hide-tooltip="hideTooltip"
+        />
       </div>
 
-      <div class="flex items-center gap-3 border-r border-blue-900 pr-3">
+      <div class="flex items-center gap-3 border-r border-frame pr-3">
         <DnaDigievolutionsButton
           @show-tooltip="(event) => showTitleTooltip(event, t('dnaDigievolution.title'))"
           @move-tooltip="moveTooltip"
@@ -118,7 +124,7 @@ const groupPartyLevel = computed(() => {
         />
       </div>
 
-      <div class="flex items-center gap-3 border-r border-blue-900 pr-3">
+      <div class="flex items-center gap-3 border-r border-frame pr-3">
         <LanguageSelector
           @show-tooltip="showTitleTooltip"
           @move-tooltip="moveTooltip"

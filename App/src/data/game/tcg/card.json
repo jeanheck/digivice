@@ -106,7 +106,8 @@
   },
   "1026": {
     "imageName": "Chaos Virus",
-    "type": "action"
+    "type": "action",
+    "price": 11000
   },
   "1027": {
     "imageName": "Vicious Hacking",
@@ -343,6 +344,7 @@
   "1072": {
     "imageName": "Kyukimon",
     "type": "white",
+    "price": 7700,
     "points": {
       "ap": 30,
       "hp": 30
@@ -359,6 +361,7 @@
   "1074": {
     "imageName": "Silphymon",
     "type": "white",
+    "price": 6600,
     "points": {
       "ap": 26,
       "hp": 28
@@ -682,6 +685,7 @@
   "1114": {
     "imageName": "Taomon",
     "type": "blue",
+    "price": 7700,
     "points": {
       "ap": 32,
       "hp": 30
@@ -731,6 +735,7 @@
   "1120": {
     "imageName": "WaruSeadramon",
     "type": "blue",
+    "price": 4000,
     "points": {
       "ap": 21,
       "hp": 21
@@ -1079,6 +1084,7 @@
   "1163": {
     "imageName": "Blossomon",
     "type": "green",
+    "price": 4000,
     "points": {
       "ap": 22,
       "hp": 20
@@ -1388,6 +1394,7 @@
   "1201": {
     "imageName": "Garudamon",
     "type": "red",
+    "price": 6600,
     "points": {
       "ap": 30,
       "hp": 25
@@ -1404,7 +1411,7 @@
   "1203": {
     "imageName": "MasterTyrannomon",
     "type": "red",
-    "price": 5600,
+    "price": 5500,
     "points": {
       "ap": 29,
       "hp": 26
@@ -1769,6 +1776,7 @@
   "1248": {
     "imageName": "LadyDevimon",
     "type": "black",
+    "price": 6600,
     "points": {
       "ap": 30,
       "hp": 28

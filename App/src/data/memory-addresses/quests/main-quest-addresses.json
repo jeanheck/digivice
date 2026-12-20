@@ -516,11 +516,6 @@
       "number": 102,
       "address": "0x0004B3B5",
       "bitMasks": ["0x04"]
-    },
-    {
-      "number": 103,
-      "address": "0x0004B3E6",
-      "bitMasks": ["0x10"]
     }
   ]
 }

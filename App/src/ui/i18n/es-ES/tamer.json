@@ -83,6 +83,87 @@
     },
     "mitaka": {
       "name": "Mitaka"
+    },
+    "patrolCentralParkAmaterasu": {
+      "name": "Patrullero"
+    },
+    "patrol1WestWireForestAmaterasu": {
+      "name": "1.er Patrullero"
+    },
+    "patrol2WestWireForestAmaterasu": {
+      "name": "2.º Patrullero"
+    },
+    "patrolWindPrairieAmaterasu": {
+      "name": "Patrullero"
+    },
+    "patrolKickingForestAmaterasu": {
+      "name": "Patrullero"
+    },
+    "patrolBulkSwampAmaterasu": {
+      "name": "Patrullero"
+    },
+    "patrolBulkBridgeAmaterasu": {
+      "name": "Patrullero"
+    },
+    "patrolTranquilSwampAmaterasu": {
+      "name": "Patrullero"
+    },
+    "patrol1ZhuQueCity": {
+      "name": "1.er Patrullero"
+    },
+    "patrol2ZhuQueCity": {
+      "name": "2.º Patrullero"
+    },
+    "patrolSouthBadlandAmaterasu": {
+      "name": "Patrullero"
+    },
+    "patrolNoiseDesertAmaterasu": {
+      "name": "Patrullero"
+    },
+    "patrolNorthBadlandWAmaterasu": {
+      "name": "Patrullero"
+    },
+    "patrolNorthBadlandEAmaterasu": {
+      "name": "Patrullero"
+    },
+    "patrolNoiseDesertSAmaterasu": {
+      "name": "Patrullero"
+    },
+    "heinrich": {
+      "name": "Heinrich"
+    },
+    "murdock": {
+      "name": "Murdock"
+    },
+    "takuya": {
+      "name": "Takuya"
+    },
+    "banch": {
+      "name": "Banch"
+    },
+    "patrol1BootMountainAmaterasu": {
+      "name": "1.er Patrullero"
+    },
+    "patrol2BootMountainAmaterasu": {
+      "name": "2.º Patrullero"
+    },
+    "patrol1SnowMountainAmaterasu": {
+      "name": "1.er Patrullero"
+    },
+    "patrol2SnowMountainAmaterasu": {
+      "name": "2.º Patrullero"
+    },
+    "patrol1FreezeMountainAmaterasu": {
+      "name": "1.er Patrullero"
+    },
+    "patrol2FreezeMountainAmaterasu": {
+      "name": "2.º Patrullero"
+    },
+    "mai": {
+      "name": "Mai"
+    },
+    "gon": {
+      "name": "Gon"
     }
   }
 }

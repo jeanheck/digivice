@@ -8,13 +8,13 @@ defineProps<{
 </script>
 
 <template>
-  <div class="dw3-panel dw3-beveled text-white">
+  <div class="dw3-panel dw3-beveled text-ink">
     <div class="dw3-panel-border dw3-beveled"></div>
     <div class="dw3-panel-inner dw3-beveled"></div>
 
     <div class="dw3-panel-content flex gap-4 w-full p-3">
       <div
-        class="w-28 h-28 shrink-0 bg-[#000a1a] border border-blue-900/50 rounded flex items-center justify-center overflow-hidden"
+        class="w-28 h-28 shrink-0 bg-surface-deep border border-frame/50 rounded flex items-center justify-center overflow-hidden"
       >
         <img
           v-if="dnaDigievolution.imageUrl"
@@ -22,7 +22,12 @@ defineProps<{
           :alt="dnaDigievolution.name"
           class="w-full h-full object-cover object-top"
         />
-        <span v-else class="text-cyan-500/50 text-2xl font-bold">?</span>
+        <span
+          v-else
+          class="text-accent/50 text-2xl font-bold"
+        >
+          ?
+        </span>
       </div>
 
       <div class="flex flex-1 min-w-0 flex-col gap-2">
@@ -30,7 +35,9 @@ defineProps<{
           <span class="text-dw3-dna shadow-text-dark font-bold tracking-wider truncate">
             {{ dnaDigievolution.name }}
           </span>
-          <span class="text-[10px] text-blue-300 tracking-wider whitespace-nowrap">
+          <span
+            class="text-[10px] text-accent tracking-wider whitespace-nowrap"
+          >
             {{ $t("digimon.mp") }}: {{ dnaDigievolution.mp }}
           </span>
         </div>
@@ -39,7 +46,7 @@ defineProps<{
           <template v-for="(fusion, fusionIndex) in dnaDigievolution.fusions" :key="fusionIndex">
             <span
               v-if="fusionIndex > 0"
-              class="text-[9px] text-white/60 uppercase tracking-widest text-center"
+              class="text-[9px] text-ink-muted/60 uppercase tracking-widest text-center"
             >
               {{ $t("dnaDigievolution.or") }}
             </span>
@@ -48,7 +55,7 @@ defineProps<{
         </div>
 
         <div
-          class="flex items-center gap-4 pt-2 border-t border-[#0066cc]/40 text-[12px] uppercase tracking-wider"
+          class="flex items-center gap-4 pt-2 border-t border-frame/50 text-[12px] uppercase tracking-wider text-ink"
         >
           <span class="flex items-center gap-1.5">
             <img
@@ -70,7 +77,10 @@ defineProps<{
           </span>
         </div>
 
-        <p v-if="dnaDigievolution.effectKey !== null" class="text-[10px] leading-tight text-white/85">
+        <p
+          v-if="dnaDigievolution.effectKey !== null"
+          class="text-[10px] leading-tight text-ink/85"
+        >
           {{ $t(dnaDigievolution.effectKey) }}
         </p>
       </div>

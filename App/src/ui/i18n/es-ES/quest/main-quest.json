@@ -431,12 +431,8 @@
         "locationTarget": "Caballero Oscuro"
       },
       "102": {
-        "description": "Habla con el Operador en la Emergency Room para volver al mundo real",
+        "description": "Habla con el Operador en la Emergency Room para volver al mundo real y detener al Juggernaut",
         "locationTarget": "Operador"
-      },
-      "103": {
-        "description": "Dentro de la base Magasta, busca una forma de detener al Juggernaut",
-        "locationTarget": "Soldado Mech"
       }
     }
   }

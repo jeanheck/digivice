@@ -14,6 +14,12 @@
     },
     "genbuCardShop": {
       "name": "Card Shop"
+    },
+    "qingLongCardShop": {
+      "name": "Card Shop"
+    },
+    "zhuQueCardShop": {
+      "name": "Card Shop"
     }
   },
   "equipmentShop": {
@@ -40,6 +46,15 @@
     },
     "suzakuPawnshop": {
       "name": "Suzaku Pawnshop"
+    },
+    "qingLongArsenal": {
+      "name": "Qing Long Arsenal"
+    },
+    "zhuQueArsenal": {
+      "name": "Zhu Que Arsenal"
+    },
+    "zhuQuePawnshop": {
+      "name": "Zhu Que Pawnshop"
     }
   },
   "itemShop": {
@@ -60,6 +75,12 @@
     },
     "genbuItemShop": {
       "name": "Genbu Items"
+    },
+    "qingLongItemShop": {
+      "name": "Qing Long Items"
+    },
+    "zhuQueItemShop": {
+      "name": "Zhu Que Items"
     }
   }
 }

@@ -61,25 +61,25 @@ const iconUrl = computed(() => {
 });
 
 const TechniqueElementColorClass: Record<string, string> = {
-  fire: "text-orange-400",
-  water: "text-blue-400",
-  ice: "text-cyan-300",
-  wind: "text-gray-300",
-  thunder: "text-yellow-300",
-  dark: "text-purple-400",
-  machine: "text-gray-400",
-  none: "text-white/60",
+  fire: "text-element-fire",
+  water: "text-element-water",
+  ice: "text-element-ice",
+  wind: "text-element-wind",
+  thunder: "text-element-thunder",
+  dark: "text-element-dark",
+  machine: "text-element-machine",
+  none: "text-ink-muted",
 };
 
 const UnlockedTechniqueElementColorClass: Record<string, string> = {
-  fire: "text-orange-300",
-  water: "text-blue-300",
-  ice: "text-cyan-200",
-  wind: "text-gray-200",
-  thunder: "text-yellow-200",
-  dark: "text-purple-300",
-  machine: "text-gray-300",
-  none: "text-white/40",
+  fire: "text-element-fire",
+  water: "text-element-water",
+  ice: "text-element-ice",
+  wind: "text-element-wind",
+  thunder: "text-element-thunder",
+  dark: "text-element-dark",
+  machine: "text-element-machine",
+  none: "text-ink-muted/70",
 };
 
 function getTechniqueElementColorClass(element: string): string {
@@ -88,9 +88,7 @@ function getTechniqueElementColorClass(element: string): string {
     ? UnlockedTechniqueElementColorClass
     : TechniqueElementColorClass;
 
-  return (
-    colorMap[normalizedElement] ?? (props.technique.isUnlocked ? "text-white/80" : "text-white/60")
-  );
+  return colorMap[normalizedElement] ?? (props.technique.isUnlocked ? "text-ink/80" : "text-ink-muted");
 }
 </script>
 
@@ -98,10 +96,10 @@ function getTechniqueElementColorClass(element: string): string {
   <div
     class="relative rounded px-3 py-2 flex items-start gap-3 border transition-all text-xs"
     :class="{
-      'bg-[#000e1f]/50 border-[#0033aa]/20 opacity-50': !technique.isUnlocked,
-      'bg-yellow-950/40 border-yellow-400/70 shadow-[0_0_10px_rgba(234,179,8,0.3)]':
+      'bg-surface-deep/50 border-frame/25 opacity-50': !technique.isUnlocked,
+      'bg-signature-surface border-signature/70 shadow-[0_0_10px_color-mix(in_srgb,var(--color-signature)_30%,transparent)]':
         technique.isSignature && technique.isUnlocked,
-      'bg-[#001a33]/80 border-[#0077ff]/55': !technique.isSignature && technique.isUnlocked,
+      'bg-panel/80 border-accent': !technique.isSignature && technique.isUnlocked,
     }"
   >
     <div class="absolute top-1 right-2 flex flex-col items-end gap-0.5 font-bold tracking-widest">
@@ -111,9 +109,10 @@ function getTechniqueElementColorClass(element: string): string {
         @mousemove="moveTooltip"
         @mouseleave="hideTooltip"
       >
-        <span class="text-orange-200 leading-none inline-flex text-[10px] translate-y-px">{{
-          technique.learnAt
-        }}</span>
+        <span
+          class="text-orange-200 leading-none inline-flex text-[10px] translate-y-px text-outline-black"
+          >{{ technique.learnAt }}</span
+        >
         <span class="font-emoji-color leading-none inline-flex text-[14px]">📜</span>
       </span>
 
@@ -124,9 +123,10 @@ function getTechniqueElementColorClass(element: string): string {
         @mousemove="moveTooltip"
         @mouseleave="hideTooltip"
       >
-        <span class="text-amber-300 leading-none inline-flex text-[10px] translate-y-px">{{
-          technique.loadAt
-        }}</span>
+        <span
+          class="text-amber-300 leading-none inline-flex text-[10px] translate-y-px text-outline-black"
+          >{{ technique.loadAt }}</span
+        >
         <span class="font-emoji-color leading-none inline-flex text-[14px]">⏳</span>
       </span>
 
@@ -161,11 +161,11 @@ function getTechniqueElementColorClass(element: string): string {
           :class="
             technique.isUnlocked
               ? technique.isSignature
-                ? 'text-yellow-200'
-                : 'text-white'
+                ? 'text-signature'
+                : 'text-ink'
               : technique.isSignature
-                ? 'text-yellow-300'
-                : 'text-white'
+                ? 'text-signature'
+                : 'text-ink-muted'
           "
         >
           {{ t(`technique.${technique.id}.name`) }}
@@ -176,14 +176,19 @@ function getTechniqueElementColorClass(element: string): string {
         <span :class="getTechniqueElementColorClass(technique.element)">
           {{ getElementLabel(technique.element) }}
         </span>
-        <span :class="technique.isUnlocked ? 'text-blue-300' : 'text-blue-300/70'"
+        <span
+          :class="
+            technique.isUnlocked ? 'text-accent-bright' : 'text-accent-bright/70'
+          "
           >{{ t("digievolution.mpCost") }}: {{ technique.mp }}</span
         >
       </div>
 
       <p
         class="text-[10px] leading-tight min-h-5.5"
-        :class="technique.isUnlocked ? 'text-white/85' : 'text-white/50'"
+        :class="
+          technique.isUnlocked ? 'text-ink/85' : 'text-ink-muted/55'
+        "
       >
         {{ t(`technique.${technique.id}.description`) }}
       </p>

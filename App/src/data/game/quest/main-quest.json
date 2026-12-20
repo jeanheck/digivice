@@ -30,7 +30,7 @@
     {
       "number": 6,
       "starts": 98,
-      "ends": 103
+      "ends": 102
     }
   ],
   "steps": {
@@ -942,23 +942,6 @@
           "coordinates": {
             "x": 13,
             "y": 19
-          }
-        }
-      ],
-      "requisites": []
-    },
-    "103": {
-      "location": "02DB",
-      "coordinates": {
-        "x": 88,
-        "y": 35
-      },
-      "innerLocation": [
-        {
-          "location": "02DA",
-          "coordinates": {
-            "x": 89,
-            "y": 56
           }
         }
       ],

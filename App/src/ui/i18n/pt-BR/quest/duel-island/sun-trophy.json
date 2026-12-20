@@ -1,0 +1,43 @@
+{
+  "sunTrophy": {
+    "title": "Amaterasu (Troféu Sol)",
+    "description": "Derrote os mestres na Ilha de Duelos de Amaterasu, os Black Agumons no Circuito e ganhe o Troféu Sol",
+    "requisites": {
+      "digiEggOfKnowledge": "Encontre o Digi-Ovo do Conhecimento"
+    },
+    "steps": {
+      "1": {
+        "description": "Derrote o Mestre Amaterasu Branco",
+        "locationTarget": "Mestre Branco"
+      },
+      "2": {
+        "description": "Derrote o Mestre Amaterasu Preto",
+        "locationTarget": "Mestre Preto"
+      },
+      "3": {
+        "description": "Derrote o Mestre Amaterasu Verde",
+        "locationTarget": "Mestre Verde"
+      },
+      "4": {
+        "description": "Derrote o primeiro Black Agumon no Circuito",
+        "locationTarget": "Black Agumon"
+      },
+      "5": {
+        "description": "Derrote o King Black Agumon no Circuito",
+        "locationTarget": "King Black Agumon"
+      },
+      "6": {
+        "description": "Derrote o Mestre Amaterasu Vermelho",
+        "locationTarget": "Mestre Vermelho"
+      },
+      "7": {
+        "description": "Derrote o Mestre Amaterasu Azul",
+        "locationTarget": "Mestre Azul"
+      },
+      "8": {
+        "description": "Derrote o Rei do Duelo Amaterasu",
+        "locationTarget": "Rei do Duelo"
+      }
+    }
+  }
+}

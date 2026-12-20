@@ -27,7 +27,7 @@ const onSelectStep = (step: StepViewModel) => {
   <div class="flex flex-col gap-2">
     <h3
       v-if="showTitle"
-      class="text-xs text-blue-500 font-bold uppercase tracking-wider mb-1 text-center"
+      class="text-xs text-accent font-bold uppercase tracking-wider mb-1 text-center"
     >
       {{ $t("journal.missionSteps") }}
     </h3>
@@ -38,10 +38,10 @@ const onSelectStep = (step: StepViewModel) => {
       class="flex items-start gap-3 p-2 rounded border transition-all cursor-pointer group"
       :class="
         stepViewModel.isDone
-          ? 'bg-green-900/10 border-green-800/30'
+          ? 'bg-success-surface border-success-muted/30'
           : selectedStepNumber === stepViewModel.number
-            ? 'bg-[#001a33] border-cyan-500 shadow-[0_0_10px_rgba(0,255,255,0.2)]'
-            : 'bg-white/5 border-white/10'
+            ? 'bg-highlight-surface border-highlight-border shadow-[0_0_10px_color-mix(in_srgb,var(--color-highlight)_20%,transparent)]'
+            : 'bg-accent/5 border-frame/30'
       "
       @click="onSelectStep(stepViewModel)"
     >
@@ -49,8 +49,8 @@ const onSelectStep = (step: StepViewModel) => {
         class="shrink-0 w-5 h-5 rounded border-2 flex items-center justify-center transition-colors shadow-inner"
         :class="
           stepViewModel.isDone
-            ? 'bg-green-500/20 border-green-500 text-green-400 shadow-[0_0_8px_rgba(0,255,0,0.3)]'
-            : 'bg-black/50 border-gray-600'
+            ? 'bg-success-surface border-success text-success'
+            : 'bg-surface-deep border-frame/50'
         "
       >
         <span v-if="stepViewModel.isDone" class="text-xs">✔</span>
@@ -61,8 +61,8 @@ const onSelectStep = (step: StepViewModel) => {
           class="relative top-px text-xs transition-colors"
           :class="
             stepViewModel.isDone
-              ? 'text-gray-400 line-through decoration-green-900'
-              : 'text-gray-200'
+              ? 'text-ink-muted line-through decoration-green-900'
+              : 'text-ink'
           "
         >
           {{ stepViewModel.number }} -

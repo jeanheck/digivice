@@ -24,6 +24,10 @@ const mapVariant = computed(() => {
   return gameState.value.player.mapVariant;
 });
 
+const previousMapId = computed(() => {
+  return gameState.value.player.previousMapId;
+});
+
 function onClick(): void {
   isMobiusDesertModalOpen.value = true;
 }
@@ -54,13 +58,14 @@ function onMouseLeave(): void {
     @mousemove="onMouseMove"
     @mouseleave="onMouseLeave"
   >
-    <span class="font-emoji-color leading-none">&#x1F335;</span>
+    <span class="font-emoji-color emoji-shadow leading-none">&#x1F335;</span>
   </button>
 
   <MobiusDesertModal
     :is-open="isMobiusDesertModalOpen"
     :location="locationViewModel"
     :map-variant="mapVariant"
+    :previous-map-id="previousMapId"
     @close="closeMobiusDesertModal"
   />
 </template>

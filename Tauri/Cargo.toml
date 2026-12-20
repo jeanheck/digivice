@@ -1,6 +1,6 @@
 [package]
 name = "digivice"
-version = "4.5.0"
+version = "5.5.0"
 description = "A fan Digimon World 2003 Companion App"
 authors = ["Jean Carlos Heck"]
 license = "MIT"

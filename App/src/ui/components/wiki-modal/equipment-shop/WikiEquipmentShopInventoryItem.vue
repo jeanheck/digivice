@@ -17,7 +17,7 @@ const handleSelect = (): void => {
 <template>
   <button
     type="button"
-    class="flex items-start gap-3 w-full px-3 py-2 rounded text-left transition-colors cursor-pointer bg-blue-900/30 hover:bg-blue-900/50 border border-blue-800/60"
+    class="flex items-start gap-3 w-full px-3 py-2 rounded text-left transition-colors cursor-pointer bg-accent/15 hover:bg-accent/25 border border-frame/50"
     @click="handleSelect"
   >
     <img
@@ -29,19 +29,19 @@ const handleSelect = (): void => {
     <span class="flex flex-col gap-1 flex-1 min-w-0">
       <span class="flex items-start justify-between gap-2">
         <span class="flex items-baseline gap-2 min-w-0">
-          <span class="text-xs font-bold text-white tracking-wide truncate">
+          <span class="text-xs font-bold text-ink tracking-wide truncate">
             {{ $t(`equipments.${item.equipmentId}.name`) }}
           </span>
-          <span class="shrink-0 text-[8px] font-bold uppercase tracking-wide text-blue-400">
+          <span class="shrink-0 text-[8px] font-bold uppercase tracking-wide text-accent">
             {{ $t(`equipmentType.${item.equipment.type}`) }}
           </span>
         </span>
         <span class="flex items-baseline gap-1 shrink-0 text-[10px] font-bold whitespace-nowrap">
-          <span class="text-amber-400">{{ item.price }}</span>
-          <span class="text-white">{{ $t("enemy.bits") }}</span>
+          <span class="text-price">{{ item.price }}</span>
+          <span class="text-ink">{{ $t("enemy.bits") }}</span>
         </span>
       </span>
-      <span class="text-[8px] text-blue-300/80 leading-tight line-clamp-2">
+      <span class="text-[8px] text-ink-muted leading-tight line-clamp-2">
         {{ $t(`equipments.${item.equipmentId}.note`) }}
       </span>
       <span class="grid grid-cols-2 gap-2 items-start">
@@ -57,19 +57,25 @@ const handleSelect = (): void => {
               :alt="$t(`stat.${attribute.attribute}`)"
               class="w-[25px] h-[27px] object-contain rendering-pixelated"
             />
-            <span :class="attribute.type === '+' ? 'text-green-400' : 'text-red-400'">
+            <span
+              :class="
+                attribute.type === '+'
+                  ? 'text-success'
+                  : 'text-danger'
+              "
+            >
               {{ attribute.type }}{{ attribute.value }}
             </span>
           </span>
         </span>
         <span class="flex flex-col items-center gap-1 text-[10px] leading-tight text-center">
-          <span class="text-blue-500 font-bold uppercase">{{ $t("digimon.equipableBy") }}:</span>
-          <span class="text-white">
+          <span class="text-accent font-bold uppercase">{{ $t("digimon.equipableBy") }}:</span>
+          <span class="text-ink">
             <template v-if="item.equipment.equipableDigimonIds.length === 0">
               {{ $t("digimon.states.none") }}
             </template>
             <template v-else-if="item.equipment.equipableDigimonIds.length === 8">
-              <span class="text-purple-300 font-bold uppercase">{{ $t("digimon.allDigimon") }}</span>
+              <span class="text-exclusive font-bold uppercase">{{ $t("digimon.allDigimon") }}</span>
             </template>
             <template v-else>
               {{ item.equipment.equipableDigimonNames.join(", ") }}

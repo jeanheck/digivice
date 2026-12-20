@@ -57,15 +57,15 @@ const localMapSlides = computed(() => {
 
 <template>
   <div
-    class="flex min-h-0 flex-[0.6] flex-col items-center gap-4 overflow-x-hidden overflow-y-auto custom-scroll [scrollbar-gutter:stable] border-l border-[#0055ff]/30 pl-6"
+    class="flex min-h-0 flex-[0.6] flex-col items-center gap-4 overflow-x-hidden overflow-y-auto custom-scroll [scrollbar-gutter:stable] border-l border-frame/40 pl-6"
     :style="{ minWidth: `${MapPanelMinWidthPx}px` }"
   >
     <div
       v-if="!selectedStep"
-      class="flex-1 flex flex-col items-center justify-center border border-cyan-900/40 bg-[#000a1a] rounded min-h-100"
+      class="flex-1 flex flex-col items-center justify-center border border-highlight-border/40 bg-highlight-surface/80 rounded min-h-100"
     >
       <span
-        class="text-cyan-500/50 text-sm tracking-widest text-center px-8 animate-pulse whitespace-pre-line"
+        class="text-highlight-bright/70 text-sm tracking-widest text-center px-8 animate-pulse whitespace-pre-line"
       >
         {{ $t("journal.clickStep") }}
       </span>

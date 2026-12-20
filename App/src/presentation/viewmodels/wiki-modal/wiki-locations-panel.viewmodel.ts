@@ -3,7 +3,7 @@ import type { WikiLocationEncounterLineViewModel } from "@/presentation/viewmode
 import type { WikiLocationMapMarkerViewModel } from "@/presentation/viewmodels/wiki-modal/wiki-location-map-marker.viewmodel";
 
 export interface WikiLocationsPanelViewModel {
-  asukaSlides: MapFrameSlideViewModel[];
+  worldSlides: MapFrameSlideViewModel[];
   localSlides: MapFrameSlideViewModel[];
   selectedLocationLabelKey: string | null;
   encounterLines: WikiLocationEncounterLineViewModel[];

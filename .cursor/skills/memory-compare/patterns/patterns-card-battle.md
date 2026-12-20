@@ -173,7 +173,7 @@ Not yet validated against a lose / reload.
 [`npc-addresses.json`](../../../../App/src/data/memory-addresses/npc-addresses.json)
 (battle id `first`) and through the Npcs pipeline / frontend sync.
 
-**North Sector main quest NPCs (suspected 2026-11-05):** `before/after-{ice-witch-99,fire-knight-100,dark-knight-101,robot-103}` + mid-battle snaps.
+**North Sector main quest NPCs (suspected 2026-11-05):** `before/after-{ice-witch-99,fire-knight-100,dark-knight-101}` + mid-battle snaps. `robot-103` snaps are the optional Mech Soldier (not an MQ step).
 Group ids < 200 (not BattledTamer). Each sets a bit on **battle start** and
 (except Robot) another on **win**; rewards measured with Kotemon fighting alone.
 
@@ -188,6 +188,25 @@ DVEXP gains fit `npc.json` `dvexp` = level of the **second** party enemy
 (= median: 46 / 47 / 48 / 44), same convention as the leaders. Wired as
 `type: "npc"` in `npc.json` (static only, like `gameMasterHeadquarters`; no
 `npc-addresses.json` entry — their win is a main quest step).
+
+**Amaterasu dungeon Masters (confirmed 2026-12-05):** snaps
+`before/after-{ice,fire,dark}-master.bin` + mid-battle per front enemy.
+Maps `02D2` / `02D3` / `02D4`. Group ids 27–29 (< 200, not BattledTamer).
+Progress byte **`0x4B3EE`** (sequential start/win bits). Coords same as Asuka
+Ice Witch / Fire Knight / Dark Knight (`021/65`, `045/74`, `019/23`).
+
+| Digivice `npcId` (proposed) | MapId | groupId | Start | Win | Party (`memoryId`) | EXP pool / Bits |
+|-----------------------------|-------|---------|-------|-----|--------------------|-----------------|
+| `iceMaster` | `02D2` | 27 | `0x04` | `0x08` | 431 Vikemon(Blue), 434 Antylamon(White), 433 Scorpiomon(Black) | 783 (solo) / 1515 |
+| `fireMaster` | `02D3` | 28 | `0x10` | `0x20` | 327 Lynxmon, 327 Lynxmon, 247 Creepymon | ~954 (2-way) / 1580 |
+| `darkMaster` | `02D4` | 29 | `0x40` | `0x80` | 312 Ghoulmon, 228 Piedmon, 245 Infermon | ~840 (3-way) / 1655 |
+
+Combat levels (live block): Vikemon 50, Lynxmon 52, Ghoulmon 54, Piedmon 56,
+Creepymon 55, Infermon 58, Scorpiomon 54; Antylamon White HP 1368 (attrs scaled
+from wild — combatant pair never captured). **Integrated (2026-12-05):**
+`npc.json` + `npc-addresses.json` win bits + `enemy.json` 698–705 (`groupId`
+27–29) + map markers; `starts: 97`. Dark after also set `0x48EF1`/`0x48F17`
+`0→1` (likely item drops, not win flags).
 
 **Natsumi card:** no duel flag in those snaps — only booster `0x48F19`.
 Map script does not SET a bit on `CardBattle#5`.
@@ -288,9 +307,36 @@ Same MapId `0x0700` / Prev `0x0200` in both series. Other deltas first→second:
 | `52` | alice | mid-battle |
 | `54` | nakano | mid-battle |
 | `55` | haruka | `haruka-card-battle-first.bin` (Prev `0x0261`, 2026-11-09) |
+| `71` | patrol2WestWireForestAmaterasu | `west-wire-forest-amaterasu-trooper-2-card-battle.bin` (Prev `0x0290`, 2026-12-02) |
+| `73` | patrol1WestWireForestAmaterasu | `west-wire-forest-amaterasu-trooper-1-card-battle.bin` (Prev `0x0290`, 2026-12-02) |
+| `87` | patrolWindPrairieAmaterasu | `wind-prairie-amaterasu-trooper-card-battle.bin` (Prev `0x0298`, 2026-12-02) |
+| `89` | patrolKickingForestAmaterasu | `kicking-forest-amaterasu-trooper-card-battle.bin` (Prev `0x0299`, 2026-12-02) |
+| `91` | patrolBulkSwampAmaterasu | `bulk-swamp-amaterasu-trooper-card-battle.bin` (Prev `0x02A1`, 2026-12-02) |
+| `93` | patrolBulkBridgeAmaterasu | `bulk-bridge-amaterasu-trooper-card-battle.bin` (Prev `0x02A2`, 2026-12-02) |
+| `95` | patrolTranquilSwampAmaterasu | `tranquil-swamp-amaterasu-trooper-card-battle.bin` (Prev `0x02A4`, 2026-12-02) |
+| `97` | patrol1ZhuQueCity | `zhu-que-city-amaterasu-trooper-1-card-battle.bin` (Prev `0x02AB`, 2026-12-02) |
+| `99` | patrol2ZhuQueCity | `zhu-que-city-amaterasu-trooper-2-card-battle.bin` (Prev `0x02AB`, 2026-12-02) |
+| `101` | patrolSouthBadlandAmaterasu | `south-badland-amaterasu-trooper-card-battle.bin` (Prev `0x02B1`, 2026-12-03) |
+| `103` | patrolNoiseDesertAmaterasu | `noise-desert-amaterasu-trooper-card-battle.bin` (Prev `0x02B2`, 2026-12-03) |
+| `105` | patrolNorthBadlandWAmaterasu | `north-badland-w-amaterasu-trooper-card-battle.bin` (Prev `0x02B4`, 2026-12-03) |
+| `107` | patrolNorthBadlandEAmaterasu | `north-badland-e-amaterasu-trooper-card-battle.bin` (Prev `0x02B5`, 2026-12-03) |
+| `109` | patrolNoiseDesertSAmaterasu | `noise-desert-s-amaterasu-trooper-card-battle.bin` (Prev `0x02C0`, 2026-12-03) |
+| `111` | heinrich | `mirage-tower-amaterasu-heinrich-card-battle.bin` (Prev `0x02C3`, 2026-12-03) |
+| `113` | takuya | `mirage-hall-amaterasu-takuya-card-battle.bin` (Prev `0x02C4`, 2026-12-03) |
+| `115` | murdock | `mirage-hall-amaterasu-murdock-card-battle.bin` (Prev `0x02C4`, 2026-12-03) |
+| `117` | banch | `mirage-hall-amaterasu-banch-card-battle.bin` (Prev `0x02C4`, 2026-12-03) |
+| `119` | patrol1BootMountainAmaterasu | `boot-mountain-amaterasu-trooper-1-card-battle.bin` (Prev `0x02C9`, 2026-12-03) |
+| `121` | patrol2BootMountainAmaterasu | `boot-mountain-amaterasu-trooper-2-card-battle.bin` (Prev `0x02C9`, 2026-12-03) |
+| `123` | patrol2SnowMountainAmaterasu | `snow-mountain-amaterasu-trooper-2-card-battle.bin` (Prev `0x02CA`, 2026-12-03) |
+| `125` | patrol1SnowMountainAmaterasu | `snow-mountain-amaterasu-trooper-1-card-battle.bin` (Prev `0x02CA`, 2026-12-03) |
+| `127` | patrol1FreezeMountainAmaterasu | `freeze-mountain-amaterasu-trooper-1-card-battle.bin` (Prev `0x02CC`, 2026-12-03) |
+| `129` | patrol2FreezeMountainAmaterasu | `freeze-mountain-amaterasu-trooper-2-card-battle.bin` (Prev `0x02CC`, 2026-12-03) |
+| `131` | mai | `legendary-gym-amaterasu-mai-card-battle.bin` (Prev `0x02CF`, 2026-12-03) |
+| `133` | gon | `legendary-gym-amaterasu-gon-card-battle.bin` (Prev `0x02CF`, 2026-12-03) |
 
-Sources: early card-battle / Duel Island / tamer mid-battle snaps (2026-08/09).
-All non-Genji `cardBattles.second.id` are **`null`** until re-snap.
+Sources: early card-battle / Duel Island / tamer mid-battle snaps (2026-08/09);
+Amaterasu troopers / Mirage / Legendary Gym (2026-12-02/03). All non-Genji
+`cardBattles.second.id` are **`null`** until re-snap.
 
 **Secondary field `0x4B420` (Int32):** varies by fight (Genji first `0`, second `13`;
 other series often `35`). Not the config id.

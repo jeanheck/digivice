@@ -17,6 +17,8 @@
     "iceElement": "Elemento Hielo",
     "machineElementCounterPhysical": "Elemento Máquina; contraataque (físico)",
     "thunderElementCounterPhysical": "Elemento Trueno; contraataque (físico)",
-    "machineElementHitsTwice": "Elemento Máquina (golpea dos veces)"
+    "machineElementHitsTwice": "Elemento Máquina (golpea dos veces)",
+    "physicalDecreasesDefense": "Physical (Decreases Defense)",
+    "fireElementChanceOfSleep": "Elemento Fuego (probabilidad de sueño)"
   }
 }

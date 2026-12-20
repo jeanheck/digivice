@@ -1,5 +1,6 @@
 import seabed from "./seabed.json";
 import mobiusDesert from "./mobius-desert.json";
+import circuitBoard from "./circuit-board.json";
 import buyMeACoffee from "./buy-me-a-coffee.json";
 import enemy from "./enemy/enemy.json";
 import species from "./enemy/specie.json";
@@ -44,6 +45,8 @@ import driAgentRenamon from "./quest/dri-agents/dri-agent-renamon.json";
 import driAgentPatamon from "./quest/dri-agents/dri-agent-patamon.json";
 import asukaTrophy from "./quest/duel-island/asuka-trophy.json";
 import asukaRematch from "./quest/duel-island/asuka-rematch.json";
+import sunTrophy from "./quest/duel-island/sun-trophy.json";
+import sunRematch from "./quest/duel-island/sun-rematch.json";
 import player from "./player.json";
 import party from "./party.json";
 import connection from "./connection.json";
@@ -56,6 +59,7 @@ import npcs from "./npcs.json";
 export default {
   ...seabed,
   ...mobiusDesert,
+  ...circuitBoard,
   ...buyMeACoffee,
   ...enemy,
   ...species,
@@ -100,6 +104,8 @@ export default {
   ...driAgentPatamon,
   ...asukaTrophy,
   ...asukaRematch,
+  ...sunTrophy,
+  ...sunRematch,
   ...player,
   ...party,
   ...connection,

@@ -18,4 +18,5 @@ export interface SearchItemViewModel {
   kind?: SearchItemKind;
   kindLabelKey?: string;
   kindLabelParams?: Record<string, string>;
+  searchTerms?: string[];
 }

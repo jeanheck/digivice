@@ -43,8 +43,8 @@ const nodeAvatarUrl = computed(() => {
       class="absolute inset-0 border-2 rounded-md overflow-hidden transition-all duration-300 shadow-[0_4px_10px_black]"
       :class="[
         isSelected
-          ? 'border-cyan-400 bg-cyan-900/40 shadow-[0_0_20px_rgba(0,255,255,0.5)] scale-105 z-10'
-          : 'border-[#1a1c35] bg-[#0c0d1a]/95 hover:border-cyan-700 hover:bg-cyan-950/20',
+          ? 'border-accent bg-accent/25 shadow-[0_0_20px_color-mix(in_srgb,var(--color-accent)_40%,transparent)] scale-105 z-10'
+          : 'border-frame bg-surface-deep/95 hover:border-accent hover:bg-accent/20',
         !isUnlocked ? 'grayscale-[0.4] opacity-80' : '',
       ]"
     >
@@ -76,7 +76,9 @@ const nodeAvatarUrl = computed(() => {
         <template v-for="(req, idx) in node.requirements.slice(0, 2)" :key="idx">
           <span
             class="text-[8px] font-bold tracking-tight truncate"
-            :class="isReqMet(req) ? 'text-emerald-400' : 'text-[#ddd]'"
+            :class="
+              isReqMet(req) ? 'text-req-met text-outline-black' : 'text-ink'
+            "
           >
             {{ NodePresenter.getRequirementText(digimonName, req, t) }}
           </span>

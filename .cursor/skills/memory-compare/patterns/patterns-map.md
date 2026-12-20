@@ -51,8 +51,22 @@ Wired as `player.seabedRoute` in the TS memory layer (`PlayerReader` / `PlayerAs
 |-----------|---------------------------|
 | `0x07` | Suzaku City (`023E`) ↔ Suzaku UG Lake (`0241`) |
 | `0x08` | Divermon's Lake (`0227`) ↔ Duel Island (`0228`) *(both directions)* |
+| `0x12` | Divermon's Lake Amaterasu (`0296`) ↔ Duel Island Amaterasu (`0297`) *(dive→Duel Island confirmed; reverse suspected)* |
+| `0x0B` | Central Park Amaterasu (`028C`) / Kicking Forest Amaterasu (`0299`) / Bulk Bridge Amaterasu (`02A2`) — mirror of Asuka route `0x01` *(on `02E5` after battle confirmed)* |
+| `0x0D` | Plug Cape Amaterasu (`028F`) ↔ North Badland E Amaterasu (`02B5`) — mirror of Asuka route `0x03` *(dive from `028F` confirmed)* |
+| `0x0E` | Shell Beach Amaterasu (`028E`) / Phoenix Bay Amaterasu (`02A8`) / Ether Jungle Amaterasu (`02A9`) — mirror of Asuka route `0x04` *(dive from `028E` confirmed)* |
+| `0x0F` | Lake of Ice Amaterasu (`02CE`) ↔ Pelche Oasis Amaterasu (`02B3`) — mirror of Asuka route `0x05` *(route id + Whamon(Blue) confirmed)* |
+| `0x10` | Lake of Ice Amaterasu (`02CE`) dead-end — mirror of Asuka route `0x06` *(user: lake-of-ice-2 ends in dead-end)* |
+| `0x11` | Zhu Que City (`02AB`) ↔ Zhu Que UG Lake (`02AE`) — mirror of Asuka Suzaku route `0x07` *(dive from `02AB` confirmed)* |
+| `0x13` | South Cape Amaterasu (`02AA`) ↔ South Badland Amaterasu (`02B1`) — mirror of Asuka route `0x09` *(dive from `02AA` confirmed)* |
 
 Table incomplete — more dive points not yet mapped.
+
+**Asuka vs Amaterasu same corridor (confirmed, 2026-05-07 snaps):** shared seabed
+segment path `02E2` → `02E0`, same `MapVariant` `0x01`, same addresses. Only
+`seabedRoute` and first-segment `PreviousMapId` differ (`0x08`/`0227` vs
+`0x12`/`0296`). Snaps: `seabed-1`/`seabed-2` (Amaterasu) +
+`seabed-1-asuka`/`seabed-2-asuka`.
 
 ### IsSubmerged / MapVariant — `0x48D7A` (confirmed, in `player-addresses.json`)
 
@@ -87,6 +101,36 @@ RAM scan found no other byte with that topology.
 
 Identity: `(MapId, 0x48D7A)` with `D7A ∈ 1..8`.
 
+**Amaterasu (confirmed A1–A3):** same addresses and same `D7A` / `D78`
+semantics. MapId pair is `02C1`/`02C2` (not `0258`/`0259`). A1 =
+`02C1`+`2`, A2 = `02C2`+`2`, A3 = `02C1`+`1` (prev `02C0`). Snaps:
+`mobius-desert-amaterasu-a{1,2,3}.bin`.
+
+### Circuit Board — route `0x48D78` + tile `(D78, MapId, D7A)` (partial)
+
+Full evidence:
+[circuit-board-routing-investigation.md](../../../docs/investigations/circuit-board-routing-investigation.md).
+
+**Domain (user):** every Circuit route is a graph (many entries/exits). A route
+may link Asuka ↔ Amaterasu — **confirmed** on route `0x08`.
+
+| `D78` | Path (`MapId`+`D7A`) |
+|-------|----------------------|
+| **`0x01`** | Wind Prairie `0229` → `02E9+1 → 02ED+2 → 02EE+1 → 02E9+2` → Ether Jungle `023C` |
+| **`0x02`** | Plug → Boot: `02E9+2 → 02ED+2 → 02EE+1 → 02EC+1 → 02E8+1 → 0261` |
+| **`0x02`** | Plug → Kicking: `02E9+2 → 02ED+2 → 02EE+1 → 02ED+1 → 02E9+1 → 022A` |
+| **`0x08`** | North Badland W `024A` (Asuka) → `02E9+1 → 02ED+1 → 02E8+1` → Noise Desert `02B2` (Amaterasu) |
+
+| Address | Behavior |
+|---------|----------|
+| `0x48D78` | Surface `0`; Circuit **route id** (`01` / `02` / `08`) |
+| `0x48D7A` | With **route + MapId**, labels logical tile |
+
+Full cell key: **`(D78, MapId, D7A)`**. Exit not in `D78` alone. Gate by
+`circuitBoard` MapId/theme (Seabed reuses numeric route ids, e.g. `08`).
+
+`map.json` missing Circuit labels for RAM MapIds `02E8` / `02EE`.
+
 ---
 
 ## Server Asuka vs Amaterasu — no global flag (2026-11-04)
@@ -101,7 +145,8 @@ Amaterasu ids ≥ `0x80`) and heap noise `0x145C5A`. Pair-only candidates
 
 Resolve the server from the MapId range, using `0x4B410` (field MapId) in
 battle. Shared maps (seabed `02E0`–`02E7`, Circuit `02E9`/`02ED`) remain
-ambiguous; no Asuka-side seabed snapshot was available to test them.
+ambiguous by MapId alone; on seabed use `seabedRoute` (`0x48D78`) — e.g.
+Divermon's↔Duel Island is `0x08` Asuka vs `0x12` Amaterasu (confirmed).
 
 ---
 

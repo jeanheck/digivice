@@ -57,7 +57,7 @@ describe("AddressesRepository", () => {
     it("should load every NPC with battles", () => {
       const npcsAddresses = AddressesRepository.getNpcsAddresses();
 
-      expect(Object.keys(npcsAddresses)).toHaveLength(35);
+      expect(Object.keys(npcsAddresses)).toHaveLength(64);
       for (const [name, npcAddresses] of Object.entries(npcsAddresses)) {
         expect(Object.keys(npcAddresses.battles).length, `${name} has no battles`).toBeGreaterThan(
           0,
@@ -83,7 +83,7 @@ describe("AddressesRepository", () => {
       expect(AddressesRepository.getAllSideQuests()).toHaveLength(3);
       expect(AddressesRepository.getAllLegendaryWeapons()).toHaveLength(5);
       expect(AddressesRepository.getAllDriAgents()).toHaveLength(8);
-      expect(AddressesRepository.getAllDuelIsland()).toHaveLength(2);
+      expect(AddressesRepository.getAllDuelIsland()).toHaveLength(4);
       for (const quest of folderQuests) {
         expect(quest.id).not.toBe("");
         expect(quest.steps).not.toHaveLength(0);
@@ -115,7 +115,12 @@ describe("AddressesRepository", () => {
         "driAgentRenamon",
         "driAgentVeemon",
       ]);
-      expect(ids(AddressesRepository.getAllDuelIsland())).toEqual(["asukaRematch", "asukaTrophy"]);
+      expect(ids(AddressesRepository.getAllDuelIsland())).toEqual([
+        "asukaRematch",
+        "asukaTrophy",
+        "sunRematch",
+        "sunTrophy",
+      ]);
     });
 
     it("should return the cached instance on subsequent calls", () => {

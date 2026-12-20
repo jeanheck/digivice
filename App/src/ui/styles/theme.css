@@ -1,0 +1,364 @@
+/* Map themes. Asuka values match the current UI hexes exactly (pixel-parity). */
+@theme {
+  --color-surface: #000a2b;
+  --color-surface-deep: #000e3f;
+  --color-panel: #000a1a;
+  --color-frame: #0033aa;
+  --color-accent: #0077ff;
+  --color-accent-bright: #00aaff;
+  --color-ink: #ffffff;
+  --color-ink-muted: #93c5fd;
+
+  --color-success: #4ade80;
+  --color-success-muted: #166534;
+  --color-success-surface: rgb(34 197 94 / 0.15);
+
+  --color-danger: #f87171;
+  --color-danger-muted: #881337;
+  --color-danger-surface: #1a0a0f;
+
+  --color-highlight: #22d3ee;
+  --color-highlight-bright: #22d3ee;
+  --color-highlight-surface: rgb(34 211 238 / 0.15);
+  --color-highlight-border: rgb(34 211 238 / 0.8);
+
+  --color-price: #fbbf24;
+  --color-exclusive: #d8b4fe;
+  --color-signature: #fde047;
+  --color-signature-surface: rgb(66 32 6 / 0.4);
+
+  --color-element-fire: #fb923c;
+  --color-element-water: #60a5fa;
+  --color-element-ice: #67e8f9;
+  --color-element-wind: #d1d5db;
+  --color-element-thunder: #fde047;
+  --color-element-dark: #c084fc;
+  --color-element-machine: #9ca3af;
+
+  --color-req-met: #34d399;
+
+  --color-journal-emerald: #38bdf8;
+  --color-journal-emerald-border: #075985;
+  --color-journal-emerald-hover: rgb(12 74 110 / 0.3);
+  --color-journal-cyan: #38bdf8;
+  --color-journal-cyan-border: #075985;
+  --color-journal-cyan-hover: rgb(12 74 110 / 0.3);
+  --color-journal-teal: #38bdf8;
+  --color-journal-teal-border: #075985;
+  --color-journal-teal-hover: rgb(12 74 110 / 0.3);
+  --color-journal-sky: #38bdf8;
+  --color-journal-sky-border: #075985;
+  --color-journal-sky-hover: rgb(12 74 110 / 0.3);
+
+  --pin-hover-filter: grayscale(1) sepia(1) hue-rotate(150deg) saturate(4) brightness(1.4);
+  --pin-active-filter: grayscale(1) sepia(1) hue-rotate(150deg) saturate(4) brightness(1.4)
+    drop-shadow(0 0 4px rgba(34, 211, 238, 0.6));
+  --auction-pulse-rgb: 34, 211, 238;
+
+  --color-stat-base: #ffffff;
+  --stat-base-outline: none;
+}
+
+[data-theme="asuka"] {
+  --color-surface: #000a2b;
+  --color-surface-deep: #000e3f;
+  --color-panel: #000a1a;
+  --color-frame: #0033aa;
+  --color-accent: #0077ff;
+  --color-accent-bright: #00aaff;
+  --color-ink: #ffffff;
+  --color-ink-muted: #93c5fd;
+
+  --color-success: #4ade80;
+  --color-success-muted: #166534;
+  --color-success-surface: rgb(34 197 94 / 0.15);
+
+  --color-danger: #f87171;
+  --color-danger-muted: #881337;
+  --color-danger-surface: #1a0a0f;
+
+  --color-highlight: #22d3ee;
+  --color-highlight-bright: #22d3ee;
+  --color-highlight-surface: rgb(34 211 238 / 0.15);
+  --color-highlight-border: rgb(34 211 238 / 0.8);
+
+  --color-price: #fbbf24;
+  --color-exclusive: #d8b4fe;
+  --color-signature: #fde047;
+  --color-signature-surface: rgb(66 32 6 / 0.4);
+
+  --color-element-fire: #fb923c;
+  --color-element-water: #60a5fa;
+  --color-element-ice: #67e8f9;
+  --color-element-wind: #d1d5db;
+  --color-element-thunder: #fde047;
+  --color-element-dark: #c084fc;
+  --color-element-machine: #9ca3af;
+
+  --color-req-met: #34d399;
+
+  --color-journal-emerald: #38bdf8;
+  --color-journal-emerald-border: #075985;
+  --color-journal-emerald-hover: rgb(12 74 110 / 0.3);
+  --color-journal-cyan: #38bdf8;
+  --color-journal-cyan-border: #075985;
+  --color-journal-cyan-hover: rgb(12 74 110 / 0.3);
+  --color-journal-teal: #38bdf8;
+  --color-journal-teal-border: #075985;
+  --color-journal-teal-hover: rgb(12 74 110 / 0.3);
+  --color-journal-sky: #38bdf8;
+  --color-journal-sky-border: #075985;
+  --color-journal-sky-hover: rgb(12 74 110 / 0.3);
+
+  --pin-hover-filter: grayscale(1) sepia(1) hue-rotate(150deg) saturate(4) brightness(1.4);
+  --pin-active-filter: grayscale(1) sepia(1) hue-rotate(150deg) saturate(4) brightness(1.4)
+    drop-shadow(0 0 4px rgba(34, 211, 238, 0.6));
+  --auction-pulse-rgb: 34, 211, 238;
+
+  --color-stat-base: #ffffff;
+  --stat-base-outline: none;
+}
+
+[data-theme="amaterasu"] {
+  --color-surface: #2b0018;
+  --color-surface-deep: #3f001e;
+  --color-panel: #4b0027;
+  --color-frame: #aa0055;
+  --color-accent: #ff66bb;
+  --color-accent-bright: #ff99d1;
+  --color-ink: #ffffff;
+  --color-ink-muted: #ff99d1;
+
+  --color-success: #4ade80;
+  --color-success-muted: #166534;
+  --color-success-surface: rgb(34 197 94 / 0.15);
+
+  --color-danger: #f87171;
+  --color-danger-muted: #881337;
+  --color-danger-surface: #1a0a0f;
+
+  --color-highlight: #ff99d1;
+  --color-highlight-bright: #ff99d1;
+  --color-highlight-surface: rgb(255 102 187 / 0.15);
+  --color-highlight-border: rgb(255 102 187 / 0.8);
+
+  --color-price: #fbbf24;
+  --color-exclusive: #d8b4fe;
+  --color-signature: #fde047;
+  --color-signature-surface: rgb(66 32 6 / 0.4);
+
+  --color-element-fire: #fb923c;
+  --color-element-water: #60a5fa;
+  --color-element-ice: #67e8f9;
+  --color-element-wind: #d1d5db;
+  --color-element-thunder: #fde047;
+  --color-element-dark: #c084fc;
+  --color-element-machine: #9ca3af;
+
+  --color-req-met: #34d399;
+
+  --color-journal-emerald: #ff99d1;
+  --color-journal-emerald-border: #aa0055;
+  --color-journal-emerald-hover: rgb(255 102 187 / 0.2);
+  --color-journal-cyan: #ff99d1;
+  --color-journal-cyan-border: #aa0055;
+  --color-journal-cyan-hover: rgb(255 102 187 / 0.2);
+  --color-journal-teal: #ff99d1;
+  --color-journal-teal-border: #aa0055;
+  --color-journal-teal-hover: rgb(255 102 187 / 0.2);
+  --color-journal-sky: #ff99d1;
+  --color-journal-sky-border: #aa0055;
+  --color-journal-sky-hover: rgb(255 102 187 / 0.2);
+
+  --pin-hover-filter: grayscale(1) sepia(1) hue-rotate(300deg) saturate(4) brightness(1.3);
+  --pin-active-filter: grayscale(1) sepia(1) hue-rotate(300deg) saturate(4) brightness(1.3)
+    drop-shadow(0 0 4px rgba(255, 102, 187, 0.6));
+  --auction-pulse-rgb: 255, 102, 187;
+
+  --color-stat-base: #ffffff;
+  --stat-base-outline: none;
+}
+
+[data-theme="seabed"] {
+  --color-surface: #e8e0d0;
+  --color-surface-deep: #c8bda8;
+  --color-panel: #c8bda8;
+  --color-frame: #4a6b63;
+  --color-accent: #5b84b1;
+  --color-accent-bright: #7aa0b8;
+  --color-ink: #302418;
+  --color-ink-muted: #0f766e;
+
+  --color-success: #047857;
+  --color-success-muted: #065f46;
+  --color-success-surface: rgb(5 150 105 / 0.08);
+
+  --color-danger: #b91c1c;
+  --color-danger-muted: #991b1b;
+  --color-danger-surface: rgb(69 10 10 / 0.15);
+
+  --color-highlight: #a16207;
+  --color-highlight-bright: #ca8a04;
+  --color-highlight-surface: #fefce8;
+  --color-highlight-border: rgb(234 179 8 / 0.8);
+
+  --color-price: #b45309;
+  --color-exclusive: #7e22ce;
+  --color-signature: #a16207;
+  --color-signature-surface: rgb(254 249 195 / 0.8);
+
+  --color-element-fire: #ea580c;
+  --color-element-water: #2563eb;
+  --color-element-ice: #0891b2;
+  --color-element-wind: #4b5563;
+  --color-element-thunder: #ca8a04;
+  --color-element-dark: #9333ea;
+  --color-element-machine: #4b5563;
+
+  --color-req-met: #ffffff;
+
+  --color-journal-emerald: #0f766e;
+  --color-journal-emerald-border: #0f766e;
+  --color-journal-emerald-hover: rgb(15 118 110 / 0.3);
+  --color-journal-cyan: #0f766e;
+  --color-journal-cyan-border: #0f766e;
+  --color-journal-cyan-hover: rgb(15 118 110 / 0.3);
+  --color-journal-teal: #0f766e;
+  --color-journal-teal-border: #0f766e;
+  --color-journal-teal-hover: rgb(15 118 110 / 0.3);
+  --color-journal-sky: #0f766e;
+  --color-journal-sky-border: #0f766e;
+  --color-journal-sky-hover: rgb(15 118 110 / 0.3);
+
+  --pin-hover-filter: grayscale(1) sepia(1) hue-rotate(175deg) saturate(3.2) brightness(0.95);
+  --pin-active-filter: grayscale(1) sepia(1) hue-rotate(175deg) saturate(3.2) brightness(0.95)
+    drop-shadow(0 0 4px rgba(91, 132, 177, 0.7));
+  --auction-pulse-rgb: 234, 179, 8;
+
+  --color-stat-base: #ffffff;
+  --stat-base-outline: none;
+}
+
+[data-theme="circuitBoard"] {
+  --color-surface: #f0f0f0;
+  --color-surface-deep: #d4d4d4;
+  --color-panel: #e4e4e4;
+  --color-frame: #555555;
+  --color-accent: #333333;
+  --color-accent-bright: #000000;
+  --color-ink: #000000;
+  --color-ink-muted: #555555;
+
+  --color-success: #1a6b1a;
+  --color-success-muted: #145214;
+  --color-success-surface: rgb(34 139 34 / 0.12);
+
+  --color-danger: #a8191d;
+  --color-danger-muted: #6b1018;
+  --color-danger-surface: rgb(168 25 29 / 0.12);
+
+  --color-highlight: #9d7d1e;
+  --color-highlight-bright: #7a6210;
+  --color-highlight-surface: rgb(157 125 30 / 0.15);
+  --color-highlight-border: rgb(122 98 16 / 0.8);
+
+  --color-price: #7a6210;
+  --color-exclusive: #1e5a7a;
+  --color-signature: #7a6210;
+  --color-signature-surface: rgb(157 125 30 / 0.2);
+
+  --color-element-fire: #a8191d;
+  --color-element-water: #1e5a7a;
+  --color-element-ice: #2d6fa3;
+  --color-element-wind: #555555;
+  --color-element-thunder: #7a6210;
+  --color-element-dark: #6b1018;
+  --color-element-machine: #333333;
+
+  --color-req-met: #1a6b1a;
+
+  --color-journal-emerald: #000000;
+  --color-journal-emerald-border: #555555;
+  --color-journal-emerald-hover: rgb(0 0 0 / 0.08);
+  --color-journal-cyan: #000000;
+  --color-journal-cyan-border: #555555;
+  --color-journal-cyan-hover: rgb(0 0 0 / 0.08);
+  --color-journal-teal: #000000;
+  --color-journal-teal-border: #555555;
+  --color-journal-teal-hover: rgb(0 0 0 / 0.08);
+  --color-journal-sky: #000000;
+  --color-journal-sky-border: #555555;
+  --color-journal-sky-hover: rgb(0 0 0 / 0.08);
+
+  --pin-hover-filter: grayscale(1) brightness(0.35);
+  --pin-active-filter: grayscale(1) brightness(0.25)
+    drop-shadow(0 0 4px rgba(0, 0, 0, 0.55));
+  --auction-pulse-rgb: 122, 98, 16;
+
+  --color-stat-base: #ffffff;
+  --stat-base-outline:
+    -1px -1px 0 #000,
+    1px -1px 0 #000,
+    -1px 1px 0 #000,
+    1px 1px 0 #000;
+}
+
+[data-theme="undefined"] {
+  --color-surface: #0a0a0a;
+  --color-surface-deep: #000000;
+  --color-panel: #141414;
+  --color-frame: #555555;
+  --color-accent: #999999;
+  --color-accent-bright: #ffffff;
+  --color-ink: #ffffff;
+  --color-ink-muted: #9ca3af;
+
+  --color-success: #4ade80;
+  --color-success-muted: #166534;
+  --color-success-surface: rgb(34 197 94 / 0.15);
+
+  --color-danger: #f87171;
+  --color-danger-muted: #881337;
+  --color-danger-surface: #1a0a0f;
+
+  --color-highlight: #ffffff;
+  --color-highlight-bright: #ffffff;
+  --color-highlight-surface: rgb(255 255 255 / 0.2);
+  --color-highlight-border: rgb(255 255 255 / 0.85);
+
+  --color-price: #bbbbbb;
+  --color-exclusive: #9ca3af;
+  --color-signature: #ffffff;
+  --color-signature-surface: rgb(255 255 255 / 0.12);
+
+  --color-element-fire: #e5e5e5;
+  --color-element-water: #d4d4d4;
+  --color-element-ice: #c4c4c4;
+  --color-element-wind: #a3a3a3;
+  --color-element-thunder: #d4d4d4;
+  --color-element-dark: #737373;
+  --color-element-machine: #9ca3af;
+
+  --color-req-met: #34d399;
+
+  --color-journal-emerald: #ffffff;
+  --color-journal-emerald-border: #555555;
+  --color-journal-emerald-hover: rgb(255 255 255 / 0.12);
+  --color-journal-cyan: #ffffff;
+  --color-journal-cyan-border: #555555;
+  --color-journal-cyan-hover: rgb(255 255 255 / 0.12);
+  --color-journal-teal: #ffffff;
+  --color-journal-teal-border: #555555;
+  --color-journal-teal-hover: rgb(255 255 255 / 0.12);
+  --color-journal-sky: #ffffff;
+  --color-journal-sky-border: #555555;
+  --color-journal-sky-hover: rgb(255 255 255 / 0.12);
+
+  --pin-hover-filter: grayscale(1) brightness(1.5);
+  --pin-active-filter: grayscale(1) brightness(1.5)
+    drop-shadow(0 0 4px rgba(200, 200, 200, 0.65));
+  --auction-pulse-rgb: 255, 255, 255;
+
+  --color-stat-base: #ffffff;
+  --stat-base-outline: none;
+}

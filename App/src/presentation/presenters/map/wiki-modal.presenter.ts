@@ -17,6 +17,7 @@ import {
 } from "@/presentation/presenters/helper/npc-battle-from-enemy.helper";
 import { SearchItemConverter } from "@/presentation/presenters/converter/search-item.converter";
 import { DropService } from "@/presentation/services/drop.service";
+import { MapService } from "@/presentation/services/map.service";
 import type { EnemyViewModel } from "@/presentation/viewmodels/enemy/enemy.viewmodel";
 import type { DropType } from "@/presentation/repositories/tables/raws/drop/drop-type";
 import type {
@@ -89,9 +90,20 @@ export class WikiModalPresenter {
 
   public static getLocationSearchItems(
     translateLocationName: (locationId: string) => string,
+    translateLabelKey: (labelKey: string) => string,
   ): SearchItemViewModel[] {
     return MapRepository.getMapIdsWithWorldLocation().map((locationId) => {
-      return SearchItemConverter.convertLocation(locationId, translateLocationName(locationId));
+      const sector = MapService.getSectorByMapId(locationId);
+      const sectorName =
+        sector !== null ? translateLabelKey(MapService.getSectorLabelKey(sector)) : null;
+      const serverName = translateLabelKey(MapService.getServerLabelKeyByMapId(locationId));
+
+      return SearchItemConverter.convertLocation(
+        locationId,
+        translateLocationName(locationId),
+        sectorName,
+        serverName,
+      );
     });
   }
 
@@ -172,7 +184,7 @@ export class WikiModalPresenter {
       ...this.getEnemySearchItems(translateLabelKey),
       ...this.getDropSearchItems(translateLabelKey),
       ...this.getCardSearchItems(translateCardName),
-      ...this.getLocationSearchItems(translateLocationName),
+      ...this.getLocationSearchItems(translateLocationName, translateLabelKey),
       ...this.getCardShopSearchItems(translateCardShopName, translateLocationName),
       ...this.getEquipmentShopSearchItems(translateEquipmentShopName),
       ...this.getItemShopSearchItems(translateItemShopName),

@@ -1,0 +1,49 @@
+{
+  "circuitBoard": {
+    "title": "Circuit Board",
+    "searchPlaceholder": "Search map or route",
+    "noResults": "No results",
+    "currentLocationTooltip": "View current location",
+    "pickHole": "CLICK A HOLE ON THE MAP TO SEE THE ROUTE",
+    "noEntryFromHere": "YOU CANNOT ENTER THE CIRCUIT BOARD FROM HERE",
+    "routeNotFound": "ROUTE NOT FOUND",
+    "selectSomething": "SELECT A MAP OR ROUTE",
+    "detailPlaceholder": "DETAILS",
+    "routeLabel": "Route {route}",
+    "route": {
+      "01": "Route 1",
+      "02": "Route 2",
+      "03": "Route 3",
+      "04": "Route 4",
+      "05": "Route 5",
+      "06": "Route 6",
+      "07": "Route 7",
+      "08": "Route 8",
+      "09": "Route 9",
+      "0A": "Route 10",
+      "0B": "Route 11",
+      "0C": "Route 12",
+      "0D": "Route 13",
+      "0E": "Route 14",
+      "0F": "Route 15",
+      "10": "Route 16",
+      "11": "Route 17",
+      "12": "Route 18",
+      "13": "Route 19",
+      "14": "Route 20",
+      "15": "Route 21",
+      "16": "Route 22",
+      "17": "Route 23",
+      "18": "Route 24",
+      "19": "Route 25",
+      "1A": "Route 26",
+      "1B": "Route 27",
+      "1C": "Route 28",
+      "1D": "Route 29",
+      "1E": "Route 30"
+    },
+    "searchKind": {
+      "route": ""
+    }
+  }
+}

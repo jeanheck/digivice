@@ -1,1 +1,1 @@
-export type MapRegion = "seabed" | "mobiusDesert" | "asukaServer";
+export type MapRegion = "seabed" | "mobiusDesert" | "circuitBoard" | "asukaServer";

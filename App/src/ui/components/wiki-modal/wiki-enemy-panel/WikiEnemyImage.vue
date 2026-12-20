@@ -7,10 +7,10 @@ defineProps<{
 
 <template>
   <div
-    class="h-full bg-[#000a1a] border border-blue-900/50 rounded flex items-center justify-center shadow-inner relative overflow-hidden"
+    class="h-full bg-panel border border-frame/50 rounded flex items-center justify-center shadow-inner relative overflow-hidden"
   >
     <div
-      class="absolute inset-0 opacity-10 bg-linear-to-br from-blue-500/20 to-transparent pointer-events-none"
+      class="absolute inset-0 opacity-10 bg-linear-to-br from-accent/25 to-transparent pointer-events-none"
     ></div>
     <img
       v-if="enemyImageUrl"

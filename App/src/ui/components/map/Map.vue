@@ -4,6 +4,7 @@ import DigimonBattle from "./digimon-battle/DigimonBattle.vue";
 import CardBattle from "./card-battle/CardBattle.vue";
 import SeabedMap from "./seabed-map/SeabedMap.vue";
 import MobiusDesertMap from "./mobius-desert-map/MobiusDesertMap.vue";
+import CircuitBoardMap from "./circuit-board-map/CircuitBoardMap.vue";
 import WikiModal from "@/ui/components/wiki-modal/WikiModal.vue";
 import { computed, ref } from "vue";
 import { useGameState } from "@/ui/composables/use-game-state";
@@ -91,6 +92,11 @@ const closeWikiModal = () => {
     />
     <MobiusDesertMap
       v-else-if="mapViewModel.locationRegion === 'mobiusDesert'"
+      @open-enemy-modal="openWikiModal"
+      @open-location-wiki="openWikiModalForLocation"
+    />
+    <CircuitBoardMap
+      v-else-if="mapViewModel.locationRegion === 'circuitBoard'"
       @open-enemy-modal="openWikiModal"
       @open-location-wiki="openWikiModalForLocation"
     />

@@ -1,18 +1,21 @@
 @import "tailwindcss";
+@import "./ui/styles/theme.css";
 
 @theme {
-  /* Resolution profiles; unprefixed classes target 1280x720 */
+  /* Tailwind default breakpoints are off; resolution profiles are the custom variants below */
   --breakpoint-*: initial;
-  --breakpoint-hd: 1366px;
-  --breakpoint-fhdscaled: 1536px;
-  --breakpoint-hdplus: 1600px;
-  --breakpoint-fhd: 1920px;
-  --breakpoint-qhd: 2560px;
 
   --font-emoji: "Noto Emoji", sans-serif;
   --font-emoji-color: "Noto Color Emoji", sans-serif;
   --font-chakra-petch: "Chakra Petch", sans-serif;
 }
+
+/* Resolution profiles; unprefixed classes target 1280x720. Each profile needs both width and height, in ascending order. */
+@custom-variant hd (@media (width >= 1366px) and (height >= 768px));
+@custom-variant fhdscaled (@media (width >= 1536px) and (height >= 864px));
+@custom-variant hdplus (@media (width >= 1600px) and (height >= 900px));
+@custom-variant fhd (@media (width >= 1920px) and (height >= 1080px));
+@custom-variant qhd (@media (width >= 2560px) and (height >= 1440px));
 
 html,
 body {
@@ -21,7 +24,7 @@ body {
   width: 100vw;
   height: 100vh;
   overflow: hidden;
-  color: white;
+  color: var(--color-ink);
   font-family: "Press Start 2P", cursive;
   image-rendering: pixelated;
 }
@@ -35,20 +38,20 @@ body {
   position: relative;
   overflow: hidden;
   width: 100%;
-  background-color: #000a2b;
+  background-color: var(--color-surface);
 }
 
 .dw3-panel-border {
   position: absolute;
   inset: 0;
-  background-color: #0077ff;
+  background-color: var(--color-accent);
   pointer-events: none;
 }
 
 .dw3-panel-inner {
   position: absolute;
   inset: 1.5px;
-  background-color: #000a2b;
+  background-color: var(--color-surface);
   pointer-events: none;
 }
 
@@ -62,7 +65,7 @@ body {
   position: relative;
   isolation: isolate;
   border: 2px solid transparent;
-  background-color: #0033aa;
+  background-color: var(--color-frame);
   clip-path: polygon(4px 0, 100% 0, 100% calc(100% - 4px), calc(100% - 4px) 100%, 0 100%, 0 4px);
 }
 
@@ -71,7 +74,7 @@ body {
   position: absolute;
   inset: 0;
   z-index: -1;
-  background-color: var(--dw3-frame-fill-color, #000e3f);
+  background-color: var(--dw3-frame-fill-color, var(--color-surface-deep));
   clip-path: polygon(4px 0, 100% 0, 100% calc(100% - 4px), calc(100% - 4px) 100%, 0 100%, 0 4px);
   pointer-events: none;
 }
@@ -80,12 +83,22 @@ body {
   text-shadow: 1px 1px 0 #000;
 }
 
+.emoji-shadow {
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.9));
+}
+
 .text-outline-black {
   text-shadow:
     -1px -1px 0 #000,
     1px -1px 0 #000,
     -1px 1px 0 #000,
     1px 1px 0 #000;
+}
+
+.drop-outline-black {
+  filter:
+    drop-shadow(-1px -1px 0 #000) drop-shadow(1px -1px 0 #000)
+    drop-shadow(-1px 1px 0 #000) drop-shadow(1px 1px 0 #000);
 }
 
 .text-outline-black-glow {
@@ -100,6 +113,22 @@ body {
 
 .shadow-text-dark {
   filter: drop-shadow(1px 1px 0 rgba(0, 0, 0, 0.8));
+}
+
+/* Theme-invariant pixel numbers/labels (white + black outline); do not use text-ink */
+.text-dw3-outlined {
+  color: #ffffff;
+  text-shadow:
+    -1px -1px 0 #000,
+    1px -1px 0 #000,
+    -1px 1px 0 #000,
+    1px 1px 0 #000;
+}
+
+/* StatsTooltip digimon base — white; outline only when theme sets --stat-base-outline */
+.text-stat-base {
+  color: var(--color-stat-base);
+  text-shadow: var(--stat-base-outline);
 }
 
 .text-dw3-gold {
@@ -138,8 +167,8 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  border-bottom: 1px solid rgb(0 51 170 / 0.5);
-  background-color: #000e3f;
+  border-bottom: 1px solid color-mix(in srgb, var(--color-frame) 50%, transparent);
+  background-color: var(--color-surface-deep);
   position: sticky;
   top: 0;
   padding-top: 0.5rem;
@@ -150,7 +179,7 @@ body {
 .dw3-aside-title {
   font-weight: 700;
   letter-spacing: 0.1em;
-  color: #0077ff;
+  color: var(--color-accent);
   text-transform: uppercase;
   font-size: 0.8rem;
 }
@@ -160,12 +189,12 @@ body {
   width: 100%;
   height: 100%;
   overflow: auto;
-  background: #001122;
+  background: var(--color-surface);
   padding: 16px;
 }
 
 .family-separator {
-  border-bottom: 1px solid rgba(0, 102, 204, 0.3);
+  border-bottom: 1px solid color-mix(in srgb, var(--color-frame) 40%, transparent);
   margin: 12px 0;
 }
 
@@ -193,14 +222,13 @@ body {
 }
 
 .pin-icon:hover {
-  filter: grayscale(1) sepia(1) hue-rotate(150deg) saturate(4) brightness(1.4);
+  filter: var(--pin-hover-filter);
   opacity: 1;
 }
 
 .pin-icon-active,
 .pin-icon-active:hover {
-  filter: grayscale(1) sepia(1) hue-rotate(150deg) saturate(4) brightness(1.4)
-    drop-shadow(0 0 4px rgba(34, 211, 238, 0.6));
+  filter: var(--pin-active-filter);
   opacity: 1;
 }
 
@@ -242,7 +270,11 @@ body {
 .fork-line-bottom {
   position: relative;
   height: 2px;
-  background: linear-gradient(to right, rgba(0, 255, 255, 0.25), rgba(0, 255, 255, 0.45));
+  background: linear-gradient(
+    to right,
+    color-mix(in srgb, var(--color-accent-bright) 25%, transparent),
+    color-mix(in srgb, var(--color-accent-bright) 45%, transparent)
+  );
 }
 
 .connector-line {
@@ -283,7 +315,7 @@ body {
   top: calc(25% + 5px);
   bottom: calc(25% + 5px);
   width: 2px;
-  background: rgba(0, 255, 255, 0.3);
+  background: color-mix(in srgb, var(--color-accent-bright) 30%, transparent);
 }
 
 .connector-arrow,
@@ -295,7 +327,7 @@ body {
   transform: translateY(-50%);
   width: 0;
   height: 0;
-  border-left: 5px solid rgba(0, 255, 255, 0.45);
+  border-left: 5px solid color-mix(in srgb, var(--color-accent-bright) 45%, transparent);
   border-top: 3px solid transparent;
   border-bottom: 3px solid transparent;
 }
@@ -311,17 +343,17 @@ body {
 }
 
 .custom-scroll::-webkit-scrollbar-track {
-  background: rgba(0, 0, 0, 0.2);
+  background: color-mix(in srgb, var(--color-frame) 20%, transparent);
   border-radius: 10px;
 }
 
 .custom-scroll::-webkit-scrollbar-thumb {
-  background: #0033aa;
+  background: var(--color-frame);
   border-radius: 10px;
 }
 
 .custom-scroll::-webkit-scrollbar-thumb:hover {
-  background: #0077ff;
+  background: var(--color-accent);
 }
 
 /* Tooltip transition */
@@ -364,13 +396,13 @@ body {
 @keyframes auction-border-pulse {
   0%,
   100% {
-    border-color: rgba(34, 211, 238, 0.5);
-    box-shadow: 0 0 0 0 rgba(34, 211, 238, 0.2);
+    border-color: rgba(var(--auction-pulse-rgb), 0.5);
+    box-shadow: 0 0 0 0 rgba(var(--auction-pulse-rgb), 0.2);
   }
 
   50% {
-    border-color: rgba(34, 211, 238, 1);
-    box-shadow: 0 0 12px 2px rgba(34, 211, 238, 0.35);
+    border-color: rgba(var(--auction-pulse-rgb), 1);
+    box-shadow: 0 0 12px 2px rgba(var(--auction-pulse-rgb), 0.35);
   }
 }
 
@@ -475,8 +507,8 @@ body {
   width: 100%;
   max-width: 95%;
   padding: 0.5rem 0.75rem;
-  background-color: rgb(0 0 0 / 0.8);
-  border: 1px solid rgb(0 170 255 / 0.4);
+  background-color: color-mix(in srgb, var(--color-panel) 80%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-accent-bright) 40%, transparent);
   border-radius: 0.25rem;
   backdrop-filter: blur(4px);
 }
@@ -485,8 +517,8 @@ body {
   width: fit-content;
   max-width: 95%;
   padding: 0.5rem 0.75rem;
-  background-color: rgb(0 0 0 / 0.8);
-  border: 1px solid rgb(0 170 255 / 0.4);
+  background-color: color-mix(in srgb, var(--color-panel) 80%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-accent-bright) 40%, transparent);
   border-radius: 0.25rem;
   backdrop-filter: blur(4px);
 }
@@ -507,8 +539,8 @@ body {
 }
 
 .map-info-panel.map-info-panel-action:hover {
-  background-color: rgb(0 14 63 / 0.9);
-  border-color: rgb(0 170 255 / 0.6);
+  background-color: color-mix(in srgb, var(--color-surface-deep) 90%, transparent);
+  border-color: color-mix(in srgb, var(--color-accent-bright) 60%, transparent);
 }
 
 .map-info-panel-fit.map-info-panel-action {
@@ -519,6 +551,6 @@ body {
 }
 
 .map-info-panel-fit.map-info-panel-action:hover {
-  background-color: rgb(0 14 63 / 0.9);
-  border-color: rgb(0 170 255 / 0.6);
+  background-color: color-mix(in srgb, var(--color-surface-deep) 90%, transparent);
+  border-color: color-mix(in srgb, var(--color-accent-bright) 60%, transparent);
 }

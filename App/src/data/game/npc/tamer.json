@@ -149,7 +149,7 @@
         "boosterId": 522
       }
     },
-    "imageName": "Wong"
+    "imageName": "Man 6"
   },
   "steve": {
     "locationId": "0211",
@@ -172,7 +172,7 @@
         "boosterId": 521
       }
     },
-    "imageName": "Steve"
+    "imageName": "Man 1"
   },
   "gloria": {
     "locationId": "0211",
@@ -654,7 +654,7 @@
         "bit": 210
       }
     },
-    "imageName": "George"
+    "imageName": "Man 7"
   },
   "meiLin": {
     "locationId": "0234",
@@ -841,7 +841,7 @@
         "bit": 1305
       }
     },
-    "imageName": "Jessica"
+    "imageName": "Woman 6"
   },
   "nakano": {
     "locationId": "025B",
@@ -1190,5 +1190,1042 @@
       }
     },
     "imageName": "Man 4"
+  },
+  "patrolCentralParkAmaterasu": {
+    "locationId": "028C",
+    "cardBattles": {
+      "first": {
+        "id": 69,
+        "charismaRequired": {
+          "min": 1218,
+          "max": 1784
+        },
+        "folderId": "cardTakerFolder1",
+        "boosterId": 535
+      }
+    },
+    "digimonBattles": {
+      "first": {
+        "charismaRequired": {
+          "min": 1785
+        },
+        "trophyRequired": "sunTrophy",
+        "party": [
+          {
+            "enemyId": 51,
+            "groupId": 224
+          },
+          {
+            "enemyId": 396,
+            "groupId": 224
+          },
+          {
+            "enemyId": 395,
+            "groupId": 224
+          }
+        ],
+        "exp": 904,
+        "dvexp": 58,
+        "bit": 1730
+      }
+    },
+    "imageName": "Trooper"
+  },
+  "patrol1WestWireForestAmaterasu": {
+    "locationId": "0290",
+    "cardBattles": {
+      "first": {
+        "id": 73,
+        "charismaRequired": {
+          "min": 630,
+          "max": 989
+        },
+        "folderId": "completeAttackFolder1",
+        "boosterId": 527
+      },
+      "second": {
+        "id": 72,
+        "charismaRequired": {
+          "min": 1218
+        },
+        "trophyRequired": "sunTrophy",
+        "folderId": "completeAttackFolder2",
+        "boosterId": 527
+      }
+    },
+    "digimonBattles": {
+      "first": {
+        "charismaRequired": {
+          "min": 990
+        },
+        "party": [
+          {
+            "enemyId": 203,
+            "groupId": 225
+          },
+          {
+            "enemyId": 136,
+            "groupId": 225
+          },
+          {
+            "enemyId": 8,
+            "groupId": 225
+          }
+        ],
+        "exp": 641,
+        "dvexp": 42,
+        "bit": 1220
+      }
+    },
+    "imageName": "Trooper"
+  },
+  "patrol2WestWireForestAmaterasu": {
+    "locationId": "0290",
+    "cardBattles": {
+      "first": {
+        "id": 71,
+        "charismaRequired": {
+          "min": 630,
+          "max": 989
+        },
+        "folderId": "completeGuardFolder1",
+        "boosterId": 527
+      },
+      "second": {
+        "id": 74,
+        "charismaRequired": {
+          "min": 1218
+        },
+        "trophyRequired": "sunTrophy",
+        "folderId": "completeGuardFolder2",
+        "boosterId": 527
+      }
+    },
+    "digimonBattles": {
+      "first": {
+        "charismaRequired": {
+          "min": 990
+        },
+        "party": [
+          {
+            "enemyId": 166,
+            "groupId": 226
+          },
+          {
+            "enemyId": 397,
+            "groupId": 226
+          },
+          {
+            "enemyId": 39,
+            "groupId": 226
+          }
+        ],
+        "exp": 638,
+        "dvexp": 42,
+        "bit": 1145
+      }
+    },
+    "imageName": "Trooper"
+  },
+  "patrolWindPrairieAmaterasu": {
+    "locationId": "0298",
+    "cardBattles": {
+      "first": {
+        "id": 87,
+        "charismaRequired": {
+          "min": 630,
+          "max": 989
+        },
+        "folderId": "criticalHitFolder1",
+        "boosterId": 528
+      }
+    },
+    "digimonBattles": {
+      "first": {
+        "charismaRequired": {
+          "min": 990
+        },
+        "party": [
+          {
+            "enemyId": 210,
+            "groupId": 227
+          },
+          {
+            "enemyId": 14,
+            "groupId": 227
+          }
+        ],
+        "exp": 342,
+        "dvexp": 34,
+        "bit": 725
+      }
+    },
+    "imageName": "Trooper"
+  },
+  "patrolKickingForestAmaterasu": {
+    "locationId": "0299",
+    "cardBattles": {
+      "first": {
+        "id": 89,
+        "charismaRequired": {
+          "min": 630,
+          "max": 989
+        },
+        "folderId": "allOutAttackFolder1",
+        "boosterId": 528
+      }
+    },
+    "digimonBattles": {
+      "first": {
+        "charismaRequired": {
+          "min": 990
+        },
+        "party": [
+          {
+            "enemyId": 35,
+            "groupId": 228
+          },
+          {
+            "enemyId": 241,
+            "groupId": 228
+          },
+          {
+            "enemyId": 165,
+            "groupId": 228
+          }
+        ],
+        "exp": 524,
+        "dvexp": 35,
+        "bit": 990
+      }
+    },
+    "imageName": "Trooper"
+  },
+  "patrolBulkSwampAmaterasu": {
+    "locationId": "02A1",
+    "cardBattles": {
+      "first": {
+        "id": 91,
+        "charismaRequired": {
+          "min": 492,
+          "max": 989
+        },
+        "folderId": "crueltyFolder1",
+        "boosterId": 529
+      }
+    },
+    "digimonBattles": {
+      "first": {
+        "charismaRequired": {
+          "min": 990
+        },
+        "party": [
+          {
+            "enemyId": 37,
+            "groupId": 229
+          },
+          {
+            "enemyId": 223,
+            "groupId": 229
+          },
+          {
+            "enemyId": 364,
+            "groupId": 229
+          }
+        ],
+        "exp": 533,
+        "dvexp": 35,
+        "bit": 1110
+      }
+    },
+    "imageName": "Trooper"
+  },
+  "patrolBulkBridgeAmaterasu": {
+    "locationId": "02A2",
+    "cardBattles": {
+      "first": {
+        "id": 93,
+        "charismaRequired": {
+          "min": 492,
+          "max": 989
+        },
+        "folderId": "brownFolder1",
+        "boosterId": 529
+      }
+    },
+    "digimonBattles": {
+      "first": {
+        "charismaRequired": {
+          "min": 990
+        },
+        "party": [
+          {
+            "enemyId": 122,
+            "groupId": 230
+          },
+          {
+            "enemyId": 143,
+            "groupId": 230
+          }
+        ],
+        "exp": 357,
+        "dvexp": 35,
+        "bit": 715
+      }
+    },
+    "imageName": "Trooper"
+  },
+  "patrolTranquilSwampAmaterasu": {
+    "locationId": "02A4",
+    "cardBattles": {
+      "first": {
+        "id": 95,
+        "charismaRequired": {
+          "min": 492,
+          "max": 989
+        },
+        "folderId": "powerUpFolder1",
+        "boosterId": 530
+      }
+    },
+    "digimonBattles": {
+      "first": {
+        "charismaRequired": {
+          "min": 990
+        },
+        "party": [
+          {
+            "enemyId": 61,
+            "groupId": 231
+          },
+          {
+            "enemyId": 408,
+            "groupId": 231
+          },
+          {
+            "enemyId": 121,
+            "groupId": 231
+          }
+        ],
+        "exp": 523,
+        "dvexp": 35,
+        "bit": 1050
+      }
+    },
+    "imageName": "Trooper"
+  },
+  "patrol1ZhuQueCity": {
+    "locationId": "02AB",
+    "cardBattles": {
+      "first": {
+        "id": 97,
+        "charismaRequired": {
+          "min": 492,
+          "max": 989
+        },
+        "folderId": "digimonParadeFolder1",
+        "boosterId": 526
+      },
+      "second": {
+        "id": 100,
+        "charismaRequired": {
+          "min": 492
+        },
+        "trophyRequired": "sunTrophy",
+        "folderId": "digimonParadeFolder2",
+        "boosterId": 526
+      }
+    },
+    "digimonBattles": {
+      "first": {
+        "charismaRequired": {
+          "min": 990
+        },
+        "party": [
+          {
+            "enemyId": 220,
+            "groupId": 232
+          },
+          {
+            "enemyId": 221,
+            "groupId": 232
+          }
+        ],
+        "exp": 361,
+        "dvexp": 36,
+        "bit": 680
+      }
+    },
+    "imageName": "Trooper"
+  },
+  "patrol2ZhuQueCity": {
+    "locationId": "02AB",
+    "cardBattles": {
+      "first": {
+        "id": 99,
+        "charismaRequired": {
+          "min": 492,
+          "max": 989
+        },
+        "folderId": "wingedHopeFolder1",
+        "boosterId": 530
+      },
+      "second": {
+        "id": 98,
+        "charismaRequired": {
+          "min": 492
+        },
+        "trophyRequired": "sunTrophy",
+        "folderId": "wingedHopeFolder2",
+        "boosterId": 530
+      }
+    },
+    "digimonBattles": {
+      "first": {
+        "charismaRequired": {
+          "min": 990
+        },
+        "party": [
+          {
+            "enemyId": 126,
+            "groupId": 233
+          },
+          {
+            "enemyId": 8,
+            "groupId": 233
+          },
+          {
+            "enemyId": 140,
+            "groupId": 233
+          }
+        ],
+        "exp": 35,
+        "dvexp": 544,
+        "bit": 1110
+      }
+    },
+    "imageName": "Trooper"
+  },
+  "patrolSouthBadlandAmaterasu": {
+    "locationId": "02B1",
+    "cardBattles": {
+      "first": {
+        "id": 101,
+        "charismaRequired": {
+          "min": 795,
+          "max": 1217
+        },
+        "folderId": "deckDestroyerFolder1",
+        "boosterId": 526
+      }
+    },
+    "digimonBattles": {
+      "first": {
+        "charismaRequired": {
+          "min": 1218
+        },
+        "party": [
+          {
+            "enemyId": 170,
+            "groupId": 234
+          },
+          {
+            "enemyId": 223,
+            "groupId": 234
+          },
+          {
+            "enemyId": 404,
+            "groupId": 234
+          }
+        ],
+        "exp": 665,
+        "dvexp": 44,
+        "bit": 1330
+      }
+    },
+    "imageName": "Trooper"
+  },
+  "patrolNoiseDesertAmaterasu": {
+    "locationId": "02B2",
+    "cardBattles": {
+      "first": {
+        "id": 103,
+        "charismaRequired": {
+          "min": 795,
+          "max": 1217
+        },
+        "folderId": "programOnlyFolder1",
+        "boosterId": 525
+      }
+    },
+    "digimonBattles": {
+      "first": {
+        "charismaRequired": {
+          "min": 1218
+        },
+        "party": [
+          {
+            "enemyId": 4,
+            "groupId": 235
+          },
+          {
+            "enemyId": 198,
+            "groupId": 235
+          },
+          {
+            "enemyId": 424,
+            "groupId": 235
+          }
+        ],
+        "exp": 664,
+        "dvexp": 44,
+        "bit": 1510
+      }
+    },
+    "imageName": "Trooper"
+  },
+  "patrolNorthBadlandWAmaterasu": {
+    "locationId": "02B4",
+    "cardBattles": {
+      "first": {
+        "id": 105,
+        "charismaRequired": {
+          "min": 795,
+          "max": 1217
+        },
+        "folderId": "punishmentFolder1",
+        "boosterId": 532
+      }
+    },
+    "digimonBattles": {
+      "first": {
+        "charismaRequired": {
+          "min": 1218
+        },
+        "party": [
+          {
+            "enemyId": 210,
+            "groupId": 236
+          },
+          {
+            "enemyId": 14,
+            "groupId": 236
+          },
+          {
+            "enemyId": 269,
+            "groupId": 236
+          }
+        ],
+        "exp": 656,
+        "dvexp": 44,
+        "bit": 1375
+      }
+    },
+    "imageName": "Trooper"
+  },
+  "patrolNorthBadlandEAmaterasu": {
+    "locationId": "02B5",
+    "cardBattles": {
+      "first": {
+        "id": 107,
+        "charismaRequired": {
+          "min": 795,
+          "max": 1217
+        },
+        "folderId": "badBoyFolder1",
+        "boosterId": 527
+      }
+    },
+    "digimonBattles": {
+      "first": {
+        "charismaRequired": {
+          "min": 1218
+        },
+        "party": [
+          {
+            "enemyId": 397,
+            "groupId": 237
+          },
+          {
+            "enemyId": 171,
+            "groupId": 237
+          }
+        ],
+        "exp": 454,
+        "dvexp": 45,
+        "bit": 545
+      }
+    },
+    "imageName": "Trooper"
+  },
+  "patrolNoiseDesertSAmaterasu": {
+    "locationId": "02C0",
+    "cardBattles": {
+      "first": {
+        "id": 109,
+        "charismaRequired": {
+          "min": 795,
+          "max": 1217
+        },
+        "folderId": "greatSummonFolder1",
+        "boosterId": 532
+      }
+    },
+    "digimonBattles": {
+      "first": {
+        "charismaRequired": {
+          "min": 1218
+        },
+        "party": [
+          {
+            "enemyId": 126,
+            "groupId": 238
+          },
+          {
+            "enemyId": 138,
+            "groupId": 238
+          },
+          {
+            "enemyId": 212,
+            "groupId": 238
+          }
+        ],
+        "exp": 671,
+        "dvexp": 44,
+        "bit": 1320
+      }
+    },
+    "imageName": "Trooper"
+  },
+  "heinrich": {
+    "locationId": "02C3",
+    "cardBattles": {
+      "first": {
+        "id": 111,
+        "charismaRequired": {
+          "min": 795
+        },
+        "folderId": "strangeFolder1",
+        "boosterId": 533
+      }
+    },
+    "imageName": "Man 7"
+  },
+  "murdock": {
+    "locationId": "02C4",
+    "cardBattles": {
+      "first": {
+        "id": 115,
+        "charismaRequired": {
+          "min": 795,
+          "max": 1217
+        },
+        "folderId": "oceanEvilFolder1",
+        "boosterId": 533
+      }
+    },
+    "digimonBattles": {
+      "first": {
+        "charismaRequired": {
+          "min": 1218
+        },
+        "party": [
+          {
+            "enemyId": 224,
+            "groupId": 241
+          },
+          {
+            "enemyId": 225,
+            "groupId": 241
+          }
+        ],
+        "exp": 456,
+        "dvexp": 45,
+        "bit": 910
+      }
+    },
+    "imageName": "Man 6"
+  },
+  "takuya": {
+    "locationId": "02C4",
+    "cardBattles": {
+      "first": {
+        "id": 113,
+        "charismaRequired": {
+          "min": 795,
+          "max": 1217
+        },
+        "folderId": "kuwagamonFolder1",
+        "boosterId": 531
+      }
+    },
+    "digimonBattles": {
+      "first": {
+        "charismaRequired": {
+          "min": 1218
+        },
+        "party": [
+          {
+            "enemyId": 395,
+            "groupId": 240
+          },
+          {
+            "enemyId": 226,
+            "groupId": 240
+          },
+          {
+            "enemyId": 60,
+            "groupId": 240
+          }
+        ],
+        "exp": 680,
+        "dvexp": 45,
+        "bit": 1485
+      }
+    },
+    "imageName": "Man 1"
+  },
+  "banch": {
+    "locationId": "02C4",
+    "cardBattles": {
+      "first": {
+        "id": 117,
+        "charismaRequired": {
+          "min": 795,
+          "max": 1217
+        },
+        "folderId": "perfectGuardFolder1",
+        "boosterId": 534
+      }
+    },
+    "digimonBattles": {
+      "first": {
+        "charismaRequired": {
+          "min": 1218
+        },
+        "party": [
+          {
+            "enemyId": 419,
+            "groupId": 242
+          },
+          {
+            "enemyId": 54,
+            "groupId": 242
+          }
+        ],
+        "exp": 458,
+        "dvexp": 45,
+        "bit": 900
+      }
+    },
+    "imageName": "Man 8"
+  },
+  "patrol1BootMountainAmaterasu": {
+    "locationId": "02C9",
+    "cardBattles": {
+      "first": {
+        "id": 119,
+        "charismaRequired": {
+          "min": 990,
+          "max": 1481
+        },
+        "folderId": "blazingFolder1",
+        "boosterId": 530
+      }
+    },
+    "digimonBattles": {
+      "first": {
+        "charismaRequired": {
+          "min": 1482
+        },
+        "party": [
+          {
+            "enemyId": 176,
+            "groupId": 243
+          },
+          {
+            "enemyId": 229,
+            "groupId": 243
+          },
+          {
+            "enemyId": 41,
+            "groupId": 243
+          }
+        ],
+        "exp": 791,
+        "dvexp": 52,
+        "bit": 1625
+      }
+    },
+    "imageName": "Trooper"
+  },
+  "patrol2BootMountainAmaterasu": {
+    "locationId": "02C9",
+    "cardBattles": {
+      "first": {
+        "id": 121,
+        "charismaRequired": {
+          "min": 990,
+          "max": 1481
+        },
+        "folderId": "fewDigimonFolder1",
+        "boosterId": 534
+      }
+    },
+    "digimonBattles": {
+      "first": {
+        "charismaRequired": {
+          "min": 1482
+        },
+        "party": [
+          {
+            "enemyId": 203,
+            "groupId": 244
+          },
+          {
+            "enemyId": 8,
+            "groupId": 244
+          },
+          {
+            "enemyId": 409,
+            "groupId": 244
+          }
+        ],
+        "exp": 800,
+        "dvexp": 52,
+        "bit": 1565
+      }
+    },
+    "imageName": "Trooper"
+  },
+  "patrol1SnowMountainAmaterasu": {
+    "locationId": "02CA",
+    "cardBattles": {
+      "first": {
+        "id": 125,
+        "charismaRequired": {
+          "min": 990,
+          "max": 1481
+        },
+        "folderId": "monsterForceFolder1",
+        "boosterId": 534
+      }
+    },
+    "digimonBattles": {
+      "first": {
+        "charismaRequired": {
+          "min": 1482
+        },
+        "party": [
+          {
+            "enemyId": 197,
+            "groupId": 246
+          },
+          {
+            "enemyId": 132,
+            "groupId": 246
+          },
+          {
+            "enemyId": 110,
+            "groupId": 246
+          }
+        ],
+        "exp": 814,
+        "dvexp": 52,
+        "bit": 1600
+      }
+    },
+    "imageName": "Trooper"
+  },
+  "patrol2SnowMountainAmaterasu": {
+    "locationId": "02CA",
+    "cardBattles": {
+      "first": {
+        "id": 123,
+        "charismaRequired": {
+          "min": 990,
+          "max": 1481
+        },
+        "folderId": "angelForceFolder1",
+        "boosterId": 528
+      }
+    },
+    "digimonBattles": {
+      "first": {
+        "charismaRequired": {
+          "min": 1482
+        },
+        "party": [
+          {
+            "enemyId": 206,
+            "groupId": 245
+          },
+          {
+            "enemyId": 365,
+            "groupId": 245
+          }
+        ],
+        "exp": 525,
+        "dvexp": 52,
+        "bit": 1570
+      }
+    },
+    "imageName": "Trooper"
+  },
+  "patrol1FreezeMountainAmaterasu": {
+    "locationId": "02CC",
+    "cardBattles": {
+      "first": {
+        "id": 127,
+        "charismaRequired": {
+          "min": 990,
+          "max": 1481
+        },
+        "folderId": "confuseFolder1",
+        "boosterId": 531
+      }
+    },
+    "digimonBattles": {
+      "first": {
+        "charismaRequired": {
+          "min": 1482
+        },
+        "party": [
+          {
+            "enemyId": 224,
+            "groupId": 247
+          },
+          {
+            "enemyId": 225,
+            "groupId": 247
+          },
+          {
+            "enemyId": 281,
+            "groupId": 247
+          }
+        ],
+        "exp": 786,
+        "dvexp": 52,
+        "bit": 1570
+      }
+    },
+    "imageName": "Trooper"
+  },
+  "patrol2FreezeMountainAmaterasu": {
+    "locationId": "02CC",
+    "cardBattles": {
+      "first": {
+        "id": 129,
+        "charismaRequired": {
+          "min": 990,
+          "max": 1481
+        },
+        "folderId": "chainAttackFolder1",
+        "boosterId": 528
+      }
+    },
+    "digimonBattles": {
+      "first": {
+        "charismaRequired": {
+          "min": 1482
+        },
+        "party": [
+          {
+            "enemyId": 226,
+            "groupId": 248
+          },
+          {
+            "enemyId": 60,
+            "groupId": 248
+          },
+          {
+            "enemyId": 423,
+            "groupId": 248
+          }
+        ],
+        "exp": 791,
+        "dvexp": 52,
+        "bit": 1740
+      }
+    },
+    "imageName": "Trooper"
+  },
+  "mai": {
+    "locationId": "02CF",
+    "cardBattles": {
+      "first": {
+        "id": 131,
+        "charismaRequired": {
+          "min": 990,
+          "max": 1481
+        },
+        "folderId": "machineFolder1",
+        "boosterId": 535
+      }
+    },
+    "digimonBattles": {
+      "first": {
+        "charismaRequired": {
+          "min": 1482
+        },
+        "party": [
+          {
+            "enemyId": 122,
+            "groupId": 249
+          },
+          {
+            "enemyId": 143,
+            "groupId": 249
+          },
+          {
+            "enemyId": 250,
+            "groupId": 249
+          }
+        ],
+        "exp": 813,
+        "dvexp": 53,
+        "bit": 1680
+      }
+    },
+    "imageName": "Woman 5"
+  },
+  "gon": {
+    "locationId": "02CF",
+    "cardBattles": {
+      "first": {
+        "id": 133,
+        "charismaRequired": {
+          "min": 990,
+          "max": 1481
+        },
+        "folderId": "muscleFolder1",
+        "boosterId": 535
+      }
+    },
+    "digimonBattles": {
+      "first": {
+        "charismaRequired": {
+          "min": 1482
+        },
+        "party": [
+          {
+            "enemyId": 405,
+            "groupId": 250
+          },
+          {
+            "enemyId": 425,
+            "groupId": 250
+          },
+          {
+            "enemyId": 428,
+            "groupId": 250
+          }
+        ],
+        "exp": 977,
+        "dvexp": 57,
+        "bit": 1920
+      }
+    },
+    "imageName": "Man 3"
   }
 }

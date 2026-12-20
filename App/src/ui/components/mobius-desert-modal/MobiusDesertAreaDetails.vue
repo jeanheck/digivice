@@ -8,10 +8,11 @@ import type { MapFrameSlideViewModel } from "@/presentation/viewmodels/map-frame
 
 const props = defineProps<{
   selectedArea: DesertAreaViewModel | null;
+  locationId: string;
 }>();
 
 const areaDetails = computed(() => {
-  return MobiusDesertAreaDetailsPresenter.getAreaDetails(props.selectedArea);
+  return MobiusDesertAreaDetailsPresenter.getAreaDetails(props.selectedArea, props.locationId);
 });
 
 const selectedImageUrl = computed(() => {
@@ -61,7 +62,9 @@ const areaSlides = computed((): MapFrameSlideViewModel[] => {
       class="flex flex-col items-center justify-center gap-3 px-8"
       :style="{ width: `${MapFrameWidthPx}px` }"
     >
-      <span class="text-cyan-500/50 text-sm tracking-widest text-center animate-pulse">
+      <span
+        class="text-accent/60 text-sm tracking-widest text-center animate-pulse"
+      >
         {{ $t("mobiusDesert.hint") }}
       </span>
     </div>

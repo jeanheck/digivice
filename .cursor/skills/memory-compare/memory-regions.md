@@ -22,8 +22,8 @@ each investigation. Append new entries; do not remove without strong evidence.
 | 0x0004B41C | Card deck level (Int32, suspected) | genji mid-battle — `4` (matches RA deck-level note); not config id |
 | 0x0004B410 | Field MapId (Int16) — mirrors MapId on field, keeps the field map during battle (`0600`) | seabed-routing investigation; server scan 2026-11-04 |
 | 0x0004B420 | Card battle context id (Int32) | card-battle-natsumi — `0x23` (35) in card battle vs `0x03` in digimon battle; Genji card battle `0` |
-| 0x00048D78 | SeabedRoute | player-addresses.json — seabed corridor / dock pair; **Mobius: constant `0x01`** (not cell id) |
-| 0x00048D7A | MapVariant | player-addresses.json — seabed: `0x01` underwater; **Mobius: cell-pair `0x01`–`0x08`** (with MapId `0258`/`0259`) |
+| 0x00048D78 | SeabedRoute | player-addresses.json — seabed corridor; Mobius constant `0x01`; **Circuit route id** (`0x01` / `0x02` / `0x08` Asuka→Amaterasu; `0` on surface) |
+| 0x00048D7A | MapVariant | player-addresses.json — seabed submerged; Mobius cell-pair `1`–`8`; **Circuit: tile variant — key `(D78, MapId, D7A)`** |
 
 See also **Map / location** for seabed routing fields (including investigation-only mirrors).
 
@@ -37,8 +37,8 @@ See also **Map / location** for seabed routing fields (including investigation-o
 | 0x0004B410 | Field MapId (Int16) — mirrors MapId on field, keeps the field map during battle (`0600`) | seabed-routing investigation; server scan 2026-11-04 |
 | 0x0004B420 | Card battle context id (Int32) | card-battle snapshots — Natsumi `0x23` in card battle; role TBD |
 | 0x00048D68 | PreviousMapId mirror (player block) | seabed-routing investigation — mirrors `0x4B400` |
-| 0x00048D78 | SeabedRoute (corridor / dock pair) | player-addresses.json — set on dive, persists underwater; same from either entry; Mobius always `0x01` |
-| 0x00048D7A | MapVariant / Mobius cell-pair | player-addresses.json — seabed submerged `0`/`1`; Mobius pair index `1`–`8` (see mobius-desert-investigation.md) |
+| 0x00048D78 | SeabedRoute (corridor / dock pair) | player-addresses.json — set on dive; Mobius always `0x01`; Circuit route id `0x01`/`0x02`/`0x08`/… (`0` surface) |
+| 0x00048D7A | MapVariant / Mobius cell-pair | player-addresses.json — seabed submerged `0`/`1`; Mobius pair `1`–`8`; Circuit tile in key `(D78, MapId, D7A)` |
 | 0x0000E2E0 | Player facing / direction (0–3) | map-subzones — discarded as area index; all forward-facing snaps = 1 |
 | 0x0004DE30 | Zone resource pointer (suspected) | map-subzones — PSX `0x801Fxxxx`; companions `0x4DE34`/`38` fixed |
 | 0x00048D82 | Room / sub-area byte (suspected) | map-subzones — volatile; not stable named-area enum |
@@ -48,6 +48,7 @@ See also **Map / location** for seabed routing fields (including investigation-o
 
 Details: [seabed-routing-investigation.md](../../docs/investigations/seabed-routing-investigation.md),
 [mobius-desert-investigation.md](../../docs/investigations/mobius-desert-investigation.md),
+[circuit-board-routing-investigation.md](../../docs/investigations/circuit-board-routing-investigation.md),
 [map-subzones-investigation.md](../../docs/investigations/map-subzones-investigation.md).
 
 ## Party
@@ -79,9 +80,11 @@ Definitions root: `App/src/data/memory-addresses/quests/`
 | 0x0004B370 (value) | Story counter continues in Amaterasu arc (`0x18`→`0x1F` over current MQ 89–98); exact values `0x19` / `0x1A` used as bitmasks for MQ 89 (prison) / 90 (Patamon) | Amaterasu arc snapshots (old numbering 89–100) — counter, not a flag |
 | 0x0004B3E8 | Amaterasu arc battle flags (`0x02` Bulbmon, `0x04` Zhu Que Leader) | Amaterasu arc snapshots — current MQ steps 92, 96 |
 | 0x0004B3F2 / 0x0004B3F3 | Story flags (`0x4B3F2` `0x08`+`0x80` Qing Long Leader; `0x4B3F3` `0x01` Phoenix Bay soldier, alternative) | MQ 89–99 snapshots |
-| 0x0004B3E6 | North Sector story byte — sequential bits: `0x01` Fire Knight win, `0x02` Dark Knight battle start, `0x04` Dark Knight win, `0x08` entering `02DB`, `0x10` Robot battle start, `0x20` set while exploring `02DB` after Robot (not the win) | MQ 99–103 snapshots 2026-11-05 — **integrated** as MQ steps 100 (`0x01`), 101 (`0x04`), 103 (`0x10`) |
-| 0x0004B3DB | Map visited flags (suspected) — `0x04` `02DA`, `0x08` `02DB` | MQ 99–103 snapshots 2026-11-05 |
-| 0x0004B380 / 0x0004B381 | Chest-like flags (suspected) — gain bits alongside item-like `0x48E7B` / `0x48E90` `0→1` on `02DB` | MQ 99–103 snapshots 2026-11-05 |
+| 0x0004B3E6 | North Sector story byte — sequential bits: `0x01` Fire Knight win, `0x02` Dark Knight battle start, `0x04` Dark Knight win, `0x08` entering `02DB`, `0x10` Robot/Mech Soldier battle start (optional), `0x20` set while exploring `02DB` after Robot (not the win) | North Sector snapshots 2026-11-05 — **integrated** as MQ steps 100 (`0x01`), 101 (`0x04`); `0x10` is optional NPC battle, not an MQ step |
+| 0x0004B3EE | Amaterasu dungeon Masters — sequential bits: Ice Master start `0x04` / win `0x08`, Fire Master start `0x10` / win `0x20`, Dark Master start `0x40` / win `0x80` | Amaterasu Masters snaps 2026-12-05 — **integrated** as `iceMaster` / `fireMaster` / `darkMaster` win bits in `npc-addresses.json` |
+| 0x00042B2C | Rockmon wild encounter `groupId` **71** (memoryId 108) on Circuit Board `02E9` | `rockmon.bin` 2026-12-05 — **integrated** on enemy `108` + `map.json` `02E9` |
+| 0x0004B3DB | Map visited flags (suspected) — `0x04` `02DA`, `0x08` `02DB` | North Sector snapshots 2026-11-05 |
+| 0x0004B380 / 0x0004B381 | Chest-like flags (suspected) — gain bits alongside item-like `0x48E7B` / `0x48E90` `0→1` on `02DB` | North Sector snapshots 2026-11-05 |
 | 0x0004B3D1 – 0x0004B3D5, 0x0004B3DC | Map visited flags (suspected) — gain bits on entering Amaterasu maps, between quest snapshots | MQ 89–99 snapshots |
 | 0x00048DC1 / 0x00048DC6 / 0x00048DC7 / 0x00048F3C | Important-item-like possession `0→1` (Digi-Egg; Qing Long Leader; Zhu Que Leader; Kenny) | MQ 89–99 snapshots — not in `important-items-addresses.json` |
 | 0x00048DBC | Genbu Leader battle won `0→1` (suspected) — next to leader flags `0x48DB9` Seiryu / `0x48DBA` Suzaku / `0x48DBB` Byakko (`npc-addresses.json`) | MQ 100 snapshots — only save-RAM change; no `0x4B3xx` bit. **Integrated** as main quest step 98 (was 100 before 2026-11-05 renumbering); not yet in `npc-addresses.json` |

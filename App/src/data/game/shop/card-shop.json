@@ -20,7 +20,7 @@
       {
         "mainQuestAvailabilityWindow": {
           "starts": 27,
-          "ends": 88
+          "ends": 94
         },
         "inventory": [
           "1009",
@@ -33,14 +33,14 @@
       },
       {
         "mainQuestAvailabilityWindow": {
-          "starts": 88
+          "starts": 94
         },
         "inventory": [
-          "1208",
-          "1166",
-          "1081",
-          "1127",
-          "1029",
+          "1074",
+          "1201",
+          "1163",
+          "1120",
+          "1026",
           "1058"
         ]
       }
@@ -146,6 +146,44 @@
           "1156",
           "1152",
           "1283"
+        ]
+      }
+    ]
+  },
+  "qingLongCardShop": {
+    "locationId": "029D",
+    "imageName": "Divermon",
+    "phases": [
+      {
+        "mainQuestAvailabilityWindow": {
+          "starts": 0
+        },
+        "inventory": [
+          "1029",
+          "1074",
+          "1201",
+          "1163",
+          "1120",
+          "1026"
+        ]
+      }
+    ]
+  },
+  "zhuQueCardShop": {
+    "locationId": "02AB",
+    "imageName": "Divermon",
+    "phases": [
+      {
+        "mainQuestAvailabilityWindow": {
+          "starts": 0
+        },
+        "inventory": [
+          "1114",
+          "1156",
+          "1072",
+          "1203",
+          "1248",
+          "1029"
         ]
       }
     ]

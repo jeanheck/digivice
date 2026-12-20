@@ -3,6 +3,7 @@ import { computed } from "vue";
 import { useI18n } from "vue-i18n";
 import { DesertNeighborHelper } from "@/presentation/presenters/helper/desert-neighbor.helper";
 import type { MobiusDesertAreaType } from "@/shared/types/mobius-desert-area-type.type";
+import type { MobiusDesertSpecialAreaTheme } from "@/shared/types/mobius-desert-special-area-theme.type";
 
 const props = defineProps<{
   hasRightConnection: boolean;
@@ -10,10 +11,9 @@ const props = defineProps<{
   label: string;
   type: MobiusDesertAreaType;
   note?: string;
-  rightNeighborType: MobiusDesertAreaType | null;
-  bottomNeighborType: MobiusDesertAreaType | null;
   clickable: boolean;
   isPlayerLocation: boolean;
+  specialAreaTheme: MobiusDesertSpecialAreaTheme;
 }>();
 
 const emit = defineEmits<{
@@ -30,44 +30,41 @@ function onClick(): void {
   emit("click");
 }
 
-const backgroundClassByType: Record<MobiusDesertAreaType, string> = {
-  noiseDesertS: "bg-green-300",
-  mirageTower: "bg-cyan-300",
-  normal: "bg-[#e0db8e]",
+const specialAreaBackgroundClassByTheme: Record<MobiusDesertSpecialAreaTheme, string> = {
+  asuka: "bg-cyan-300",
+  amaterasu: "bg-rose-200",
+  other: "bg-[#e0db8e]",
+};
+
+const backgroundClassByType: Record<"normal" | "border", string> = {
+  normal: "bg-gray-400",
   border: "bg-gray-700",
 };
 
 const textClassByType: Record<MobiusDesertAreaType, string> = {
-  noiseDesertS: "text-[11px] text-blue-800",
-  mirageTower: "text-[11px] text-blue-800",
-  normal: "text-[20px] text-blue-800",
+  noiseDesertS: "text-[11px] text-gray-800",
+  mirageTower: "text-[11px] text-gray-800",
+  normal: "text-[20px] text-gray-800",
   border: "text-[20px] text-gray-500",
 };
 
 const translatedLabelKeys = new Set(["noiseDesertS", "mirageTower"]);
 
-function getConnectionColorClasse(
-  sourceType: MobiusDesertAreaType,
-  targetType: MobiusDesertAreaType | null,
-): string {
-  if (sourceType === "border" || targetType === "border") {
-    return "bg-gray-500";
-  }
+const connectionColorClass = "bg-gray-500";
 
-  if (sourceType === "noiseDesertS" || targetType === "noiseDesertS") {
-    return "bg-green-500";
-  }
-
-  if (sourceType === "mirageTower" || targetType === "mirageTower") {
-    return "bg-cyan-400";
-  }
-
-  return "bg-cyan-500";
+function isSpecialAreaType(
+  areaType: MobiusDesertAreaType,
+): areaType is "noiseDesertS" | "mirageTower" {
+  return areaType === "noiseDesertS" || areaType === "mirageTower";
 }
 
 const backgroundClass = computed(() => {
   if (props.isPlayerLocation) {
-    return "bg-rose-200";
+    return "bg-green-300";
+  }
+
+  if (isSpecialAreaType(props.type)) {
+    return specialAreaBackgroundClassByTheme[props.specialAreaTheme];
   }
 
   return backgroundClassByType[props.type];
@@ -75,7 +72,7 @@ const backgroundClass = computed(() => {
 
 const textClass = computed(() => {
   if (props.isPlayerLocation) {
-    return "text-[20px] text-rose-400";
+    return "text-[20px] text-green-800";
   }
 
   if (props.type === "border" && translatedLabelKeys.has(props.label)) {
@@ -83,6 +80,14 @@ const textClass = computed(() => {
   }
 
   return textClassByType[props.type];
+});
+
+const noteClass = computed(() => {
+  if (props.isPlayerLocation) {
+    return "text-green-800";
+  }
+
+  return "text-gray-800";
 });
 
 const displayLabel = computed(() => {
@@ -93,14 +98,6 @@ const displayLabel = computed(() => {
   }
 
   return neighborName.value;
-});
-
-const rightConnectionClass = computed(() => {
-  return getConnectionColorClasse(props.type, props.rightNeighborType);
-});
-
-const bottomConnectionClass = computed(() => {
-  return getConnectionColorClasse(props.type, props.bottomNeighborType);
 });
 </script>
 
@@ -119,19 +116,20 @@ const bottomConnectionClass = computed(() => {
     </span>
     <span
       v-if="note"
-      class="absolute bottom-0 z-10 w-full px-0.5 text-center font-['Exo_2'] text-[14px] font-bold leading-tight text-blue-800"
+      class="absolute bottom-0 z-10 w-full px-0.5 text-center font-['Exo_2'] text-[14px] font-bold leading-tight"
+      :class="noteClass"
     >
       {{ note }}
     </span>
     <span
       v-if="hasRightConnection"
       class="absolute left-full top-1/2 h-0.75 w-8.75 -translate-y-1/2"
-      :class="rightConnectionClass"
+      :class="connectionColorClass"
     />
     <span
       v-if="hasBottomConnection"
       class="absolute left-1/2 top-full h-8.75 w-0.75 -translate-x-1/2"
-      :class="bottomConnectionClass"
+      :class="connectionColorClass"
     />
   </div>
 </template>

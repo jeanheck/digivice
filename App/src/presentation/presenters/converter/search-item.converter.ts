@@ -71,12 +71,32 @@ export class SearchItemConverter {
     };
   }
 
-  public static convertLocation(id: string, name: string): SearchItemViewModel {
-    return {
+  public static convertLocation(
+    id: string,
+    name: string,
+    sectorName: string | null,
+    serverName: string,
+  ): SearchItemViewModel {
+    const searchItem: SearchItemViewModel = {
       id,
       name,
       kind: "location",
     };
+
+    if (sectorName !== null) {
+      searchItem.kindLabelKey = "enemy.searchContext.locationWithSector";
+      searchItem.kindLabelParams = {
+        sector: sectorName,
+        server: serverName,
+      };
+      return searchItem;
+    }
+
+    searchItem.kindLabelKey = "enemy.searchContext.locationWithServer";
+    searchItem.kindLabelParams = {
+      server: serverName,
+    };
+    return searchItem;
   }
 
   public static convertCardShop(
