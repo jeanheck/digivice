@@ -321,12 +321,13 @@ export class CircuitBoardModalPresenter {
     holes: CircuitBoardHoleViewModel[],
     selectedEntryId: string | null,
   ): string | null {
-    if (holes.length === 0) {
+    const firstHole = holes[0];
+    if (firstHole === undefined) {
       return null;
     }
 
     if (holes.length === 1) {
-      return holes[0].entryId;
+      return firstHole.entryId;
     }
 
     if (
