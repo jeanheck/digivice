@@ -438,48 +438,48 @@
         "locationTarget": "Operator"
       },
       "103": {
-        "description": "Talk to Lisa in the Master Room",
+        "description": "Report to Lisa everything that happened at the Magasta Military Base",
         "locationTarget": "Lisa"
       },
       "104": {
-        "description": "Find the Resistance in the Mirage Room",
-        "locationTarget": "Resistance"
+        "description": "Look for the Resistance in the Amaterasu sector to get help and enter Amaterasu City",
+        "locationTarget": "Chuck Leader"
       },
       "105": {
-        "description": "Report what you found to Lisa in the Master Room",
+        "description": "Go back and tell Lisa about the conversation you had with Chuck",
         "locationTarget": "Lisa"
       },
       "106": {
-        "description": "Defeat the Bai Hu Chief at Bai Hu Dome",
+        "description": "Defeat the Bai Hu Chief to get the next ID Pass",
         "locationTarget": "Bai Hu Chief"
       },
       "107": {
-        "description": "Defeat the Xuan Wu Chief at the Battle Gate",
+        "description": "Defeat the Xuan Wu Chief to get the last ID Pass",
         "locationTarget": "Xuan Wu Chief"
       },
       "108": {
-        "description": "Go to the Amaterasu Bridge",
+        "description": "From Central Park, head toward the Amaterasu Bridge to enter the city",
         "locationTarget": "Amaterasu Bridge"
       },
       "109": {
-        "description": "Defeat the invaders in the Main Lobby",
-        "locationTarget": "MAGAMI Invaders"
+        "description": "Defeat the A.o.A members blocking the entrance to the Admin Center",
+        "locationTarget": "Terrorist"
       },
       "110": {
-        "description": "Defeat the soldiers at Admin Center 1F",
-        "locationTarget": "MAGAMI Soldiers"
+        "description": "Defeat the Terrorist inside Admin Center 1F",
+        "locationTarget": "Terrorist"
       },
       "111": {
-        "description": "Defeat the soldier at Admin Center 2F",
-        "locationTarget": "MAGAMI Soldier"
+        "description": "Defeat the Soldier inside Admin Center 2F",
+        "locationTarget": "Soldier"
       },
       "112": {
-        "description": "Defeat the second soldier at Admin Center 2F",
-        "locationTarget": "MAGAMI Soldier"
+        "description": "Defeat the second Soldier to keep advancing through Admin Center 2F",
+        "locationTarget": "Soldier"
       },
       "113": {
-        "description": "Defeat the attacker at Admin Center 2F",
-        "locationTarget": "MAGAMI Attacker"
+        "description": "Defeat the Terrorist to enter the Master Room",
+        "locationTarget": "Terrorist"
       },
       "114": {
         "description": "Defeat the Royal Guards at A.o.A Headquarters",

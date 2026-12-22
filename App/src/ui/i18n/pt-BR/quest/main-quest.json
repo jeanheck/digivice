@@ -438,48 +438,48 @@
         "locationTarget": "Operador"
       },
       "103": {
-        "description": "Fale com Lisa na Sala Mestre",
+        "description": "Reporte para a Lisa tudo que aconteceu na Base Militar Magasta",
         "locationTarget": "Lisa"
       },
       "104": {
-        "description": "Encontre a Resistência no Quarto Miragem",
-        "locationTarget": "Resistência"
+        "description": "Procure pela Resistência no setor Amaterasu para conseguir ajuda e entrar na Cidade Amaterasu",
+        "locationTarget": "Líder Chuck"
       },
       "105": {
-        "description": "Relate o que descobriu à Lisa na Sala Mestre",
+        "description": "Volte e conte a Lisa sobre a conversa que teve com o Chuck",
         "locationTarget": "Lisa"
       },
       "106": {
-        "description": "Derrote o Chefe Bai Hu na Cúpula Bai Hu",
+        "description": "Derrote o Chefe Bai Hu para conseguir o próximo Passe ID",
         "locationTarget": "Chefe Bai Hu"
       },
       "107": {
-        "description": "Derrote o Chefe Xuan Wu no Portão de Batalha",
+        "description": "Derrote o Chefe Xuan Wu para conseguir o último Passe ID",
         "locationTarget": "Chefe Xuan Wu"
       },
       "108": {
-        "description": "Vá até a Ponte Amaterasu",
+        "description": "A partir do Central Park, siga em direção a Ponte Amaterasu para entrar na cidade",
         "locationTarget": "Ponte Amaterasu"
       },
       "109": {
-        "description": "Derrote os invasores no Salão Principal",
-        "locationTarget": "Invasores MAGAMI"
+        "description": "Derrote os membros da A.o.A que estão bloqueando a entrada do Centro Administrativo",
+        "locationTarget": "Terrorista"
       },
       "110": {
-        "description": "Derrote os soldados no Centro Administrativo, Andar 1",
-        "locationTarget": "Soldados MAGAMI"
+        "description": "Derrote o Terrorista dentro do Centro Administrativo Andar 1",
+        "locationTarget": "Terrorista"
       },
       "111": {
-        "description": "Derrote o soldado no Centro Administrativo, Andar 2",
-        "locationTarget": "Soldado MAGAMI"
+        "description": "Derrote o Soldado dentro do Centro Administrativo Andar 2",
+        "locationTarget": "Soldado"
       },
       "112": {
-        "description": "Derrote o segundo soldado no Centro Administrativo, Andar 2",
-        "locationTarget": "Soldado MAGAMI"
+        "description": "Derrote o segundo Soldado para continuar avançando no Centro Administrativo Andar 2",
+        "locationTarget": "Soldado"
       },
       "113": {
-        "description": "Derrote o atacante no Centro Administrativo, Andar 2",
-        "locationTarget": "Atacante MAGAMI"
+        "description": "Derrote o Terrorista para poder entrar na Sala Mestre",
+        "locationTarget": "Terrorista"
       },
       "114": {
         "description": "Derrote os Guardas Reais no Quartel General A.o.A",

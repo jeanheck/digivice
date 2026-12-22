@@ -438,48 +438,48 @@
         "locationTarget": "Operador"
       },
       "103": {
-        "description": "Habla con Lisa en la Sala Maestra",
+        "description": "Infórmale a Lisa todo lo que ocurrió en la Base Militar Magasta",
         "locationTarget": "Lisa"
       },
       "104": {
-        "description": "Encuentra a la Resistencia en la Sala Mirage",
-        "locationTarget": "Resistencia"
+        "description": "Busca a la Resistencia en el sector Amaterasu para conseguir ayuda y entrar en la Ciudad Amaterasu",
+        "locationTarget": "Líder Chuck"
       },
       "105": {
-        "description": "Informa a Lisa en la Sala Maestra de lo que descubriste",
+        "description": "Vuelve y cuéntale a Lisa la conversación que tuviste con Chuck",
         "locationTarget": "Lisa"
       },
       "106": {
-        "description": "Derrota al Jefe Bai Hu en Bai Hu Dome",
+        "description": "Derrota al Jefe Bai Hu para conseguir el siguiente pase ID",
         "locationTarget": "Jefe Bai Hu"
       },
       "107": {
-        "description": "Derrota al Jefe Xuan Wu en la Puerta de Batalla",
+        "description": "Derrota al Jefe Xuan Wu para conseguir el último pase ID",
         "locationTarget": "Jefe Xuan Wu"
       },
       "108": {
-        "description": "Ve al Puente Amaterasu",
+        "description": "Desde el Central Park, dirígete hacia el Puente Amaterasu para entrar en la ciudad",
         "locationTarget": "Puente Amaterasu"
       },
       "109": {
-        "description": "Derrota a los invasores en el Vestíbulo Principal",
-        "locationTarget": "Invasores MAGAMI"
+        "description": "Derrota a los miembros de A.o.A que están bloqueando la entrada del Centro Administrativo",
+        "locationTarget": "Terrorista"
       },
       "110": {
-        "description": "Derrota a los soldados en el Centro Administrativo 1P",
-        "locationTarget": "Soldados MAGAMI"
+        "description": "Derrota al Terrorista dentro del Centro Administrativo 1P",
+        "locationTarget": "Terrorista"
       },
       "111": {
-        "description": "Derrota al soldado en el Centro Administrativo 2P",
-        "locationTarget": "Soldado MAGAMI"
+        "description": "Derrota al Soldado dentro del Centro Administrativo 2P",
+        "locationTarget": "Soldado"
       },
       "112": {
-        "description": "Derrota al segundo soldado en el Centro Administrativo 2P",
-        "locationTarget": "Soldado MAGAMI"
+        "description": "Derrota al segundo Soldado para seguir avanzando en el Centro Administrativo 2P",
+        "locationTarget": "Soldado"
       },
       "113": {
-        "description": "Derrota al atacante en el Centro Administrativo 2P",
-        "locationTarget": "Atacante MAGAMI"
+        "description": "Derrota al Terrorista para poder entrar en la Sala Maestra",
+        "locationTarget": "Terrorista"
       },
       "114": {
         "description": "Derrota a los Guardias Reales en el Cuartel General A.o.A",

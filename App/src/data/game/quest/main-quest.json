@@ -955,88 +955,88 @@
     "103": {
       "location": "0218",
       "coordinates": {
-        "x": 50,
-        "y": 50
+        "x": 53,
+        "y": 53
       },
       "requisites": []
     },
     "104": {
       "location": "02C5",
       "coordinates": {
-        "x": 50,
-        "y": 50
+        "x": 65.5,
+        "y": 19.5
       },
       "requisites": []
     },
     "105": {
       "location": "0218",
       "coordinates": {
-        "x": 50,
-        "y": 50
+        "x": 53,
+        "y": 53
       },
       "requisites": []
     },
     "106": {
       "location": "02C7",
       "coordinates": {
-        "x": 50,
-        "y": 50
+        "x": 40,
+        "y": 26.5
       },
       "requisites": []
     },
     "107": {
       "location": "02D5",
       "coordinates": {
-        "x": 50,
-        "y": 50
+        "x": 83,
+        "y": 15
       },
       "requisites": []
     },
     "108": {
-      "location": "0272",
+      "location": "028C",
       "coordinates": {
-        "x": 50,
-        "y": 50
+        "x": 77,
+        "y": 32
       },
       "requisites": []
     },
     "109": {
       "location": "0273",
       "coordinates": {
-        "x": 50,
-        "y": 50
+        "x": 32.5,
+        "y": 35
       },
       "requisites": []
     },
     "110": {
       "location": "0283",
       "coordinates": {
-        "x": 50,
-        "y": 50
+        "x": 36,
+        "y": 65
       },
       "requisites": []
     },
     "111": {
       "location": "0286",
       "coordinates": {
-        "x": 50,
-        "y": 50
+        "x": 66,
+        "y": 74
       },
       "requisites": []
     },
     "112": {
       "location": "0286",
       "coordinates": {
-        "x": 50,
-        "y": 50
+        "x": 81,
+        "y": 41
       },
       "requisites": []
     },
     "113": {
       "location": "0286",
       "coordinates": {
-        "x": 50,
-        "y": 50
+        "x": 71,
+        "y": 44
       },
       "requisites": []
     },

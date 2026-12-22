@@ -515,7 +515,30 @@
     "worldLocation": {
       "x": 50.5,
       "y": 43
-    }
+    },
+    "innerLocation": [
+      {
+        "location": "0200",
+        "coordinates": {
+          "x": 79.5,
+          "y": 23.5
+        }
+      },
+      {
+        "location": "0214",
+        "coordinates": {
+          "x": 39,
+          "y": 18
+        }
+      },
+      {
+        "location": "0217",
+        "coordinates": {
+          "x": 67,
+          "y": 26.5
+        }
+      }
+    ]
   },
   "0219": {
     "imageName": "A.o.A Headquarters",
@@ -3297,7 +3320,7 @@
     ]
   },
   "0286": {
-    "imageName": "Admin Center 2F",
+    "imageName": "Admin Center 2F Amaterasu",
     "theme": "amaterasu",
     "worldLocation": {
       "x": 50.5,
@@ -5138,6 +5161,22 @@
       "x": 12.5,
       "y": 84.5
     },
+    "innerLocation": [
+      {
+        "location": "02C3",
+        "coordinates": {
+          "x": 66,
+          "y": 32
+        }
+      },
+      {
+        "location": "02C4",
+        "coordinates": {
+          "x": 40,
+          "y": 16
+        }
+      }
+    ],
     "sector": "west"
   },
   "02C6": {
@@ -5376,8 +5415,8 @@
       {
         "id": "xuanWuChief",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 83,
+          "y": 15
         },
         "labelPlacement": "below"
       }

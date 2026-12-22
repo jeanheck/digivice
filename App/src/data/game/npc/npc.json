@@ -849,7 +849,7 @@
   "baiHuChief": {
     "type": "leader",
     "locationId": "02C7",
-    "imageName": "Bai Hu Chief",
+    "imageName": "AoA Leader",
     "mainQuestAvailabilityWindow": {
       "starts": 105,
       "ends": 106
@@ -875,7 +875,7 @@
   "xuanWuChief": {
     "type": "leader",
     "locationId": "02D5",
-    "imageName": "Xuan Wu Chief",
+    "imageName": "AoA Leader",
     "mainQuestAvailabilityWindow": {
       "starts": 106,
       "ends": 107
