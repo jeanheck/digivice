@@ -2964,6 +2964,55 @@
     "theme": "seabed",
     "region": "seabed"
   },
+  "0270": {
+    "imageName": "Amaterasu City",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 50.5,
+      "y": 43
+    },
+    "tamers": [
+      {
+        "id": "genji",
+        "coordinates": {
+          "x": 84,
+          "y": 30
+        },
+        "labelPlacement": "below"
+      }
+    ]
+  },
+  "0271": {
+    "imageName": "Amaterasu City 2",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 50.5,
+      "y": 43
+    },
+    "innerLocation": [
+      {
+        "location": "0270",
+        "coordinates": {
+          "x": 51,
+          "y": 39
+        }
+      },
+      {
+        "location": "0279",
+        "coordinates": {
+          "x": 50,
+          "y": 91
+        }
+      },
+      {
+        "location": "027A",
+        "coordinates": {
+          "x": 22,
+          "y": 83
+        }
+      }
+    ]
+  },
   "0272": {
     "imageName": "Amaterasu Bridge",
     "theme": "amaterasu",
@@ -2972,6 +3021,218 @@
       "y": 43
     },
     "dock": true
+  },
+  "0273": {
+    "imageName": "Main Lobby Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 50.5,
+      "y": 43
+    },
+    "innerLocation": [
+      {
+        "location": "0270",
+        "coordinates": {
+          "x": 79.5,
+          "y": 23.5
+        }
+      }
+    ]
+  },
+  "0275": {
+    "imageName": "Digimon Lab Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 50.5,
+      "y": 43
+    }
+  },
+  "0276": {
+    "imageName": "Login Room Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 50.5,
+      "y": 43
+    }
+  },
+  "0277": {
+    "imageName": "Arena Front Desk Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 50.5,
+      "y": 43
+    }
+  },
+  "0279": {
+    "imageName": "Amaterasu City - Inn 1F",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 50.5,
+      "y": 43
+    }
+  },
+  "027A": {
+    "imageName": "Underground Path Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 50.5,
+      "y": 43
+    },
+    "innerLocation": [
+      {
+        "location": "0270",
+        "coordinates": {
+          "x": 51,
+          "y": 39
+        }
+      },
+      {
+        "location": "0279",
+        "coordinates": {
+          "x": 50,
+          "y": 91
+        }
+      }
+    ]
+  },
+  "027B": {
+    "imageName": "Amaterasu City - Inn 2F",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 50.5,
+      "y": 43
+    },
+    "innerLocation": [
+      {
+        "location": "0270",
+        "coordinates": {
+          "x": 51,
+          "y": 39
+        }
+      },
+      {
+        "location": "0279",
+        "coordinates": {
+          "x": 61,
+          "y": 16
+        }
+      }
+    ]
+  },
+  "027E": {
+    "imageName": "Lamb Chop Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 50.5,
+      "y": 43
+    },
+    "innerLocation": [
+      {
+        "location": "0270",
+        "coordinates": {
+          "x": 23,
+          "y": 58
+        }
+      }
+    ]
+  },
+  "027F": {
+    "imageName": "Cargo Tower Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 50.5,
+      "y": 43
+    }
+  },
+  "0280": {
+    "imageName": "Yellow Cruiser Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 50.5,
+      "y": 43
+    },
+    "innerLocation": [
+      {
+        "location": "0200",
+        "coordinates": {
+          "x": 51,
+          "y": 39
+        }
+      },
+      {
+        "location": "020A",
+        "coordinates": {
+          "x": 50,
+          "y": 91
+        }
+      },
+      {
+        "location": "020B",
+        "coordinates": {
+          "x": 22,
+          "y": 83
+        }
+      },
+      {
+        "location": "0201",
+        "coordinates": {
+          "x": 47,
+          "y": 26
+        }
+      }
+    ],
+    "tamers": [
+      {
+        "id": "nacky",
+        "coordinates": {
+          "x": 44,
+          "y": 60
+        },
+        "labelPlacement": "right"
+      },
+      {
+        "id": "wong",
+        "coordinates": {
+          "x": 33,
+          "y": 67
+        },
+        "labelPlacement": "below"
+      },
+      {
+        "id": "steve",
+        "coordinates": {
+          "x": 32,
+          "y": 48
+        },
+        "labelPlacement": "above"
+      },
+      {
+        "id": "gloria",
+        "coordinates": {
+          "x": 20,
+          "y": 57
+        },
+        "labelPlacement": "left"
+      }
+    ],
+    "cardShops": [
+      {
+        "id": "asYellowCruiser",
+        "coordinates": {
+          "x": 60,
+          "y": 37
+        },
+        "labelPlacement": "below"
+      }
+    ]
+  },
+  "0282": {
+    "imageName": "El Dorado Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 50.5,
+      "y": 43
+    }
   },
   "028C": {
     "imageName": "Central Park Amaterasu",
@@ -3006,6 +3267,111 @@
     },
     "dock": true,
     "sector": "east"
+  },
+  "0283": {
+    "imageName": "Admin Center 1F Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 50.5,
+      "y": 43
+    },
+    "npcs": [
+      {
+        "id": "trooper1AdminFloor1",
+        "coordinates": {
+          "x": 81,
+          "y": 91
+        },
+        "labelPlacement": "below"
+      },
+      {
+        "id": "trooper2AdminFloor1",
+        "coordinates": {
+          "x": 36.5,
+          "y": 65
+        },
+        "labelPlacement": "below"
+      },
+      {
+        "id": "optionalTrooperAdminFloor1",
+        "coordinates": {
+          "x": 43,
+          "y": 27
+        },
+        "labelPlacement": "below"
+      }
+    ]
+  },
+  "0287": {
+    "imageName": "Master Room Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 50.5,
+      "y": 43
+    }
+  },
+  "0288": {
+    "imageName": "A.o.A Headquarters Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 50.5,
+      "y": 43
+    },
+    "npcs": [
+      {
+        "id": "guardsHeadquarters",
+        "coordinates": {
+          "x": 26,
+          "y": 73
+        },
+        "labelPlacement": "below"
+      },
+      {
+        "id": "gameMasterHeadquarters",
+        "coordinates": {
+          "x": 74.5,
+          "y": 36
+        },
+        "labelPlacement": "below"
+      }
+    ]
+  },
+  "028A": {
+    "imageName": "Amaterasu Sewers",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 50.5,
+      "y": 43
+    },
+    "innerLocation": [
+      {
+        "location": "0270",
+        "coordinates": {
+          "x": 51,
+          "y": 39
+        }
+      },
+      {
+        "location": "0279",
+        "coordinates": {
+          "x": 50,
+          "y": 91
+        }
+      },
+      {
+        "location": "027A",
+        "coordinates": {
+          "x": 94,
+          "y": 86
+        }
+      }
+    ],
+    "enemies": {
+      "walking": [
+        "122",
+        "123"
+      ]
+    }
   },
   "028D": {
     "imageName": "Wire Forest Entrance Amaterasu",
@@ -4737,6 +5103,98 @@
     },
     "sector": "west"
   },
+  "02C6": {
+    "imageName": "Bai Hu City",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 15,
+      "y": 68
+    },
+    "equipmentShops": [
+      {
+        "id": "baiHuArsenal",
+        "coordinates": {
+          "x": 44,
+          "y": 43
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "itemShops": [
+      {
+        "id": "baiHuItemShop",
+        "coordinates": {
+          "x": 54,
+          "y": 36
+        },
+        "labelPlacement": "above"
+      }
+    ],
+    "sector": "west"
+  },
+  "02C7": {
+    "imageName": "Bai Hu Dome",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 15,
+      "y": 68
+    },
+    "innerLocation": [
+      {
+        "location": "02C6",
+        "coordinates": {
+          "x": 75,
+          "y": 12
+        }
+      }
+    ],
+    "npcs": [
+      {
+        "id": "fakeByakkoLeader",
+        "coordinates": {
+          "x": 40,
+          "y": 26
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "cardShops": [
+      {
+        "id": "baiHuCardShop",
+        "coordinates": {
+          "x": 57,
+          "y": 88
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "sector": "west"
+  },
+  "02C8": {
+    "imageName": "Underground Cave Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 15,
+      "y": 68
+    },
+    "innerLocation": [
+      {
+        "location": "02C6",
+        "coordinates": {
+          "x": 75,
+          "y": 12
+        }
+      },
+      {
+        "location": "02C7",
+        "coordinates": {
+          "x": 75,
+          "y": 73
+        }
+      }
+    ],
+    "sector": "west"
+  },
   "02C9": {
     "imageName": "Boot Mountain Amaterasu",
     "theme": "amaterasu",
@@ -4860,6 +5318,45 @@
       "x": 56.5,
       "y": 19.5
     },
+    "sector": "north"
+  },
+  "02D6": {
+    "imageName": "Xuan Wu City",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 56.5,
+      "y": 19.5
+    },
+    "equipmentShops": [
+      {
+        "id": "xuamWuArsenal",
+        "coordinates": {
+          "x": 45,
+          "y": 49
+        },
+        "labelPlacement": "above"
+      }
+    ],
+    "itemShops": [
+      {
+        "id": "xuamWuItemShop",
+        "coordinates": {
+          "x": 50,
+          "y": 58
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "cardShops": [
+      {
+        "id": "xuamWuCardShop",
+        "coordinates": {
+          "x": 73,
+          "y": 64
+        },
+        "labelPlacement": "below"
+      }
+    ],
     "sector": "north"
   },
   "02CD": {
