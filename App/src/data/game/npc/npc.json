@@ -845,5 +845,219 @@
     "exp": 842,
     "dvexp": 56,
     "bit": 1655
+  },
+  "baiHuChief": {
+    "type": "leader",
+    "locationId": "02C7",
+    "imageName": "Bai Hu Chief",
+    "mainQuestAvailabilityWindow": {
+      "starts": 105,
+      "ends": 106
+    },
+    "party": [
+      {
+        "enemyId": 108,
+        "groupId": 25
+      },
+      {
+        "enemyId": 193,
+        "groupId": 25
+      },
+      {
+        "enemyId": 428,
+        "groupId": 25
+      }
+    ],
+    "exp": 757,
+    "dvexp": 50,
+    "bit": 1450
+  },
+  "xuanWuChief": {
+    "type": "leader",
+    "locationId": "02D5",
+    "imageName": "Xuan Wu Chief",
+    "mainQuestAvailabilityWindow": {
+      "starts": 106,
+      "ends": 107
+    },
+    "party": [
+      {
+        "enemyId": 190,
+        "groupId": 26
+      },
+      {
+        "enemyId": 215,
+        "groupId": 26
+      },
+      {
+        "enemyId": 231,
+        "groupId": 26
+      }
+    ],
+    "exp": 788,
+    "dvexp": 52,
+    "bit": 1560
+  },
+  "magamiLobby": {
+    "type": "npc",
+    "locationId": "0273",
+    "imageName": "A.o.A Attacker",
+    "mainQuestAvailabilityWindow": {
+      "starts": 108,
+      "ends": 109
+    },
+    "party": [
+      {
+        "enemyId": 427,
+        "groupId": 195
+      },
+      {
+        "enemyId": 411,
+        "groupId": 195
+      }
+    ],
+    "exp": 493,
+    "dvexp": 50,
+    "bit": 990
+  },
+  "magamiAdminFloor1": {
+    "type": "npc",
+    "locationId": "0283",
+    "imageName": "Soldier",
+    "mainQuestAvailabilityWindow": {
+      "starts": 109,
+      "ends": 110
+    },
+    "party": [
+      {
+        "enemyId": 231,
+        "groupId": 197
+      },
+      {
+        "enemyId": 228,
+        "groupId": 197
+      },
+      {
+        "enemyId": 247,
+        "groupId": 197
+      }
+    ],
+    "exp": 768,
+    "dvexp": 51,
+    "bit": 1500
+  },
+  "magamiAdminFloor2Soldier": {
+    "type": "npc",
+    "locationId": "0286",
+    "imageName": "Soldier",
+    "mainQuestAvailabilityWindow": {
+      "starts": 110,
+      "ends": 111
+    },
+    "party": [
+      {
+        "enemyId": 411,
+        "groupId": 196
+      },
+      {
+        "enemyId": 412,
+        "groupId": 196
+      }
+    ],
+    "exp": 503,
+    "dvexp": 50,
+    "bit": 1000
+  },
+  "magamiAdminFloor2Soldier2": {
+    "type": "npc",
+    "locationId": "0286",
+    "imageName": "Soldier",
+    "mainQuestAvailabilityWindow": {
+      "starts": 111,
+      "ends": 112
+    },
+    "party": [
+      {
+        "enemyId": 411,
+        "groupId": 196
+      },
+      {
+        "enemyId": 412,
+        "groupId": 196
+      }
+    ],
+    "exp": 503,
+    "dvexp": 50,
+    "bit": 1000
+  },
+  "magamiAdminFloor2Attacker": {
+    "type": "npc",
+    "locationId": "0286",
+    "imageName": "A.o.A Attacker",
+    "mainQuestAvailabilityWindow": {
+      "starts": 112,
+      "ends": 113
+    },
+    "party": [
+      {
+        "enemyId": 231,
+        "groupId": 197
+      },
+      {
+        "enemyId": 228,
+        "groupId": 197
+      },
+      {
+        "enemyId": 247,
+        "groupId": 197
+      }
+    ],
+    "exp": 770,
+    "dvexp": 51,
+    "bit": 1500
+  },
+  "royalGuardsHeadquarters": {
+    "type": "npc",
+    "locationId": "0288",
+    "imageName": "Guard",
+    "mainQuestAvailabilityWindow": {
+      "starts": 113,
+      "ends": 114
+    },
+    "party": [
+      {
+        "enemyId": 178,
+        "groupId": 198
+      }
+    ],
+    "exp": 530,
+    "dvexp": 53,
+    "bit": 1060
+  },
+  "magamiPresident": {
+    "type": "npc",
+    "locationId": "0288",
+    "imageName": "Game Master",
+    "mainQuestAvailabilityWindow": {
+      "starts": 114,
+      "ends": 115
+    },
+    "party": [
+      {
+        "enemyId": 432,
+        "groupId": 32
+      },
+      {
+        "enemyId": 236,
+        "groupId": 32
+      },
+      {
+        "enemyId": 438,
+        "groupId": 32
+      }
+    ],
+    "exp": 900,
+    "dvexp": 57,
+    "bit": 1800
   }
 }

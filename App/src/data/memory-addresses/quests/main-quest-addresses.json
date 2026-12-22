@@ -516,6 +516,71 @@
       "number": 102,
       "address": "0x0004B3B5",
       "bitMasks": ["0x04"]
+    },
+    {
+      "number": 103,
+      "address": "0x0004B3E9",
+      "bitMasks": ["0x01", "0x02"]
+    },
+    {
+      "number": 104,
+      "address": "0x0004B3B2",
+      "bitMasks": ["0x10"]
+    },
+    {
+      "number": 105,
+      "address": "0x0004B370",
+      "bitMasks": ["0x02", "0x20"]
+    },
+    {
+      "number": 106,
+      "address": "0x00048DC8",
+      "bitMasks": []
+    },
+    {
+      "number": 107,
+      "address": "0x00048DC9",
+      "bitMasks": []
+    },
+    {
+      "number": 108,
+      "address": "0x0004B3E9",
+      "bitMasks": ["0x10"]
+    },
+    {
+      "number": 109,
+      "address": "0x0004B396",
+      "bitMasks": ["0x08"]
+    },
+    {
+      "number": 110,
+      "address": "0x0004B396",
+      "bitMasks": ["0x80"]
+    },
+    {
+      "number": 111,
+      "address": "0x0004B397",
+      "bitMasks": ["0x10"]
+    },
+    {
+      "number": 112,
+      "address": "0x0004B397",
+      "bitMasks": ["0x08"]
+    },
+    {
+      "number": 113,
+      "address": "0x0004B398",
+      "bitMasks": ["0x01"]
+    },
+    {
+      "number": 114,
+      "address": "0x0004B398",
+      "bitMasks": ["0x08"]
+    },
+    {
+      "number": 115,
+      "address": "0x0004B3EA",
+      "bitMasks": ["0x80"]
     }
   ]
 }

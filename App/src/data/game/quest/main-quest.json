@@ -31,6 +31,11 @@
       "number": 6,
       "starts": 98,
       "ends": 102
+    },
+    {
+      "number": 7,
+      "starts": 103,
+      "ends": 115
     }
   ],
   "steps": {
@@ -945,6 +950,110 @@
           }
         }
       ],
+      "requisites": []
+    },
+    "103": {
+      "location": "0218",
+      "coordinates": {
+        "x": 50,
+        "y": 50
+      },
+      "requisites": []
+    },
+    "104": {
+      "location": "02C5",
+      "coordinates": {
+        "x": 50,
+        "y": 50
+      },
+      "requisites": []
+    },
+    "105": {
+      "location": "0218",
+      "coordinates": {
+        "x": 50,
+        "y": 50
+      },
+      "requisites": []
+    },
+    "106": {
+      "location": "02C7",
+      "coordinates": {
+        "x": 50,
+        "y": 50
+      },
+      "requisites": []
+    },
+    "107": {
+      "location": "02D5",
+      "coordinates": {
+        "x": 50,
+        "y": 50
+      },
+      "requisites": []
+    },
+    "108": {
+      "location": "0272",
+      "coordinates": {
+        "x": 50,
+        "y": 50
+      },
+      "requisites": []
+    },
+    "109": {
+      "location": "0273",
+      "coordinates": {
+        "x": 50,
+        "y": 50
+      },
+      "requisites": []
+    },
+    "110": {
+      "location": "0283",
+      "coordinates": {
+        "x": 50,
+        "y": 50
+      },
+      "requisites": []
+    },
+    "111": {
+      "location": "0286",
+      "coordinates": {
+        "x": 50,
+        "y": 50
+      },
+      "requisites": []
+    },
+    "112": {
+      "location": "0286",
+      "coordinates": {
+        "x": 50,
+        "y": 50
+      },
+      "requisites": []
+    },
+    "113": {
+      "location": "0286",
+      "coordinates": {
+        "x": 50,
+        "y": 50
+      },
+      "requisites": []
+    },
+    "114": {
+      "location": "0288",
+      "coordinates": {
+        "x": 50,
+        "y": 50
+      },
+      "requisites": []
+    },
+    "115": {
+      "location": "0288",
+      "coordinates": {
+        "x": 50,
+        "y": 50
+      },
       "requisites": []
     }
   }

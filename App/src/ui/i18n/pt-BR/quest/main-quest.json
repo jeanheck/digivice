@@ -20,6 +20,9 @@
       },
       "6": {
         "name": "O Setor Norte!"
+      },
+      "7": {
+        "name": "Os ID Passes e a MAGAMI"
       }
     },
     "steps": {
@@ -433,6 +436,58 @@
       "102": {
         "description": "Fale com o Operador na Câmara para voltar ao mundo real e parar o Juggernaut",
         "locationTarget": "Operador"
+      },
+      "103": {
+        "description": "Fale com Lisa na Sala Mestre",
+        "locationTarget": "Lisa"
+      },
+      "104": {
+        "description": "Encontre a Resistência no Quarto Miragem",
+        "locationTarget": "Resistência"
+      },
+      "105": {
+        "description": "Relate o que descobriu à Lisa na Sala Mestre",
+        "locationTarget": "Lisa"
+      },
+      "106": {
+        "description": "Derrote o Chefe Bai Hu na Cúpula Bai Hu",
+        "locationTarget": "Chefe Bai Hu"
+      },
+      "107": {
+        "description": "Derrote o Chefe Xuan Wu no Portão de Batalha",
+        "locationTarget": "Chefe Xuan Wu"
+      },
+      "108": {
+        "description": "Vá até a Ponte Amaterasu",
+        "locationTarget": "Ponte Amaterasu"
+      },
+      "109": {
+        "description": "Derrote os invasores no Salão Principal",
+        "locationTarget": "Invasores MAGAMI"
+      },
+      "110": {
+        "description": "Derrote os soldados no Centro Administrativo, Andar 1",
+        "locationTarget": "Soldados MAGAMI"
+      },
+      "111": {
+        "description": "Derrote o soldado no Centro Administrativo, Andar 2",
+        "locationTarget": "Soldado MAGAMI"
+      },
+      "112": {
+        "description": "Derrote o segundo soldado no Centro Administrativo, Andar 2",
+        "locationTarget": "Soldado MAGAMI"
+      },
+      "113": {
+        "description": "Derrote o atacante no Centro Administrativo, Andar 2",
+        "locationTarget": "Atacante MAGAMI"
+      },
+      "114": {
+        "description": "Derrote os Guardas Reais no Quartel General A.o.A",
+        "locationTarget": "Guardas Reais"
+      },
+      "115": {
+        "description": "Derrote o Presidente da MAGAMI no Quartel General A.o.A",
+        "locationTarget": "Presidente MAGAMI"
       }
     }
   }

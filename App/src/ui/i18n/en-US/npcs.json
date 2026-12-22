@@ -107,6 +107,33 @@
     },
     "darkMaster": {
       "name": "Dark Master"
+    },
+    "baiHuChief": {
+      "name": "Bai Hu Chief"
+    },
+    "xuanWuChief": {
+      "name": "Xuan Wu Chief"
+    },
+    "magamiLobby": {
+      "name": "MAGAMI Invaders"
+    },
+    "magamiAdminFloor1": {
+      "name": "MAGAMI Soldiers"
+    },
+    "magamiAdminFloor2Soldier": {
+      "name": "MAGAMI Soldier"
+    },
+    "magamiAdminFloor2Soldier2": {
+      "name": "MAGAMI Soldier"
+    },
+    "magamiAdminFloor2Attacker": {
+      "name": "MAGAMI Attacker"
+    },
+    "royalGuardsHeadquarters": {
+      "name": "Royal Guards"
+    },
+    "magamiPresident": {
+      "name": "MAGAMI President"
     }
   }
 }

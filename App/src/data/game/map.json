@@ -3037,6 +3037,16 @@
           "y": 23.5
         }
       }
+    ],
+    "npcs": [
+      {
+        "id": "magamiLobby",
+        "coordinates": {
+          "x": 50,
+          "y": 50
+        },
+        "labelPlacement": "below"
+      }
     ]
   },
   "0275": {
@@ -3277,26 +3287,53 @@
     },
     "npcs": [
       {
-        "id": "trooper1AdminFloor1",
+        "id": "magamiAdminFloor1",
         "coordinates": {
-          "x": 81,
-          "y": 91
+          "x": 50,
+          "y": 50
+        },
+        "labelPlacement": "below"
+      }
+    ]
+  },
+  "0286": {
+    "imageName": "Admin Center 2F",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 50.5,
+      "y": 43
+    },
+    "innerLocation": [
+      {
+        "location": "0283",
+        "coordinates": {
+          "x": 39,
+          "y": 18
+        }
+      }
+    ],
+    "npcs": [
+      {
+        "id": "magamiAdminFloor2Soldier",
+        "coordinates": {
+          "x": 50,
+          "y": 50
         },
         "labelPlacement": "below"
       },
       {
-        "id": "trooper2AdminFloor1",
+        "id": "magamiAdminFloor2Soldier2",
         "coordinates": {
-          "x": 36.5,
-          "y": 65
+          "x": 50,
+          "y": 50
         },
         "labelPlacement": "below"
       },
       {
-        "id": "optionalTrooperAdminFloor1",
+        "id": "magamiAdminFloor2Attacker",
         "coordinates": {
-          "x": 43,
-          "y": 27
+          "x": 50,
+          "y": 50
         },
         "labelPlacement": "below"
       }
@@ -3319,18 +3356,18 @@
     },
     "npcs": [
       {
-        "id": "guardsHeadquarters",
+        "id": "royalGuardsHeadquarters",
         "coordinates": {
-          "x": 26,
-          "y": 73
+          "x": 50,
+          "y": 50
         },
         "labelPlacement": "below"
       },
       {
-        "id": "gameMasterHeadquarters",
+        "id": "magamiPresident",
         "coordinates": {
-          "x": 74.5,
-          "y": 36
+          "x": 50,
+          "y": 50
         },
         "labelPlacement": "below"
       }
@@ -5156,6 +5193,14 @@
           "y": 26
         },
         "labelPlacement": "below"
+      },
+      {
+        "id": "baiHuChief",
+        "coordinates": {
+          "x": 50,
+          "y": 50
+        },
+        "labelPlacement": "below"
       }
     ],
     "cardShops": [
@@ -5318,6 +5363,25 @@
       "x": 56.5,
       "y": 19.5
     },
+    "innerLocation": [
+      {
+        "location": "02D6",
+        "coordinates": {
+          "x": 7,
+          "y": 54
+        }
+      }
+    ],
+    "npcs": [
+      {
+        "id": "xuanWuChief",
+        "coordinates": {
+          "x": 50,
+          "y": 50
+        },
+        "labelPlacement": "below"
+      }
+    ],
     "sector": "north"
   },
   "02D6": {

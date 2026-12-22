@@ -130,6 +130,48 @@ Group ids < 200 → not in the BattledTamer bitfield `0x4B39A+`.
 
 ---
 
+## Main quest 103–115 — ID Passes / MAGAMI (confirmed, 2026-12-22)
+
+Snapshots: `Tools/MemoryScanner/Snapshots/{before,after}-*-{103..116}.bin`
+(`before-103-a` / `before-103-b`), mid-battle leader/soldier/president dumps,
+`before-117.bin` (no after — battle lost). Integrated as chapter 7 steps 103–115.
+Full log: [main-quest-chapter-7-investigation.md](../../docs/investigations/main-quest-chapter-7-investigation.md).
+
+`before-103-a` (Admin Center 2F `0217`) and `before-103-b` (Master Room `0218`)
+are identical on quest flags; either before is valid.
+
+Tamer bosses in this arc set the **`0x4B3E9` story bit on battle start**.
+Win-only writes are the ID Pass bytes (`0x48DC8` / `0x48DC9`) and the story
+counter. MAGAMI soldier / Royal Guard bits on `0x4B396`–`0x4B398` also set
+**on battle start**; start bits are the journal flags because a loss is game over.
+
+| Step | Event | MapId | Address | BitMask | Alternative / notes |
+|------|-------|-------|---------|---------|---------------------|
+| 103 | Report to Lisa (Master Room; auto Game Master scene) | `0218` | `0x4B3E9` | `0x01` + `0x02` | also `0x4B3E8` `0x80`, `0x4B3BC` `0x02`; `0x4B3C2` `0x40` looks like door/map |
+| 104 | Resistance leader (Mirage Room) | `02C5` | `0x4B3B2` | `0x10` | only save-RAM flag in the compare |
+| 105 | Report back to Lisa | `0218` | `0x4B370` | `0x02` + `0x20` (value `0x22`) | counter `0x21`→`0x22`; no `0x4B3xx` bit. `0x02` clears at `0x24` — cascade from later steps |
+| 106 | Bai Hu Chief (battle, group 25) | `02C7` | `0x48DC8` | raw `!= 0` | start `0x4B3E9` `0x04`; counter `0x22`→`0x23` |
+| 107 | Xuan Wu Chief (battle, group 26) | `02D5` | `0x48DC9` | raw `!= 0` | start `0x4B3E9` `0x08`; counter `0x23`→`0x24` |
+| 108 | Go to Amaterasu Bridge | `0272` | `0x4B3E9` | `0x10` | merges old 108/109; `after-108` == `before-109` on quest flags. Counter `0x25` (`0x4B370`) is the city-entry follow-up, not a separate step |
+| 109 | Main Lobby attackers (group 195) | `0273` | `0x4B396` | `0x08` | start also `0x4B3F2` `0x10`; win-only `0x4B3D0` `0x08` |
+| 110 | Admin Center 1F attackers (group 197) | `0283` | `0x4B396` | `0x80` | start=after; `0x4B396` `0x20` later between 110 and 111 (optional fight, not a step) |
+| 111 | Admin Center 2F soldier (group 196) | `0286` | `0x4B397` | `0x10` | start=after |
+| 112 | Admin Center 2F soldier 2 (group 196) | `0286` | `0x4B397` | `0x08` | start=after |
+| 113 | Admin Center 2F attacker (group 197) | `0286` | `0x4B398` | `0x01` | start=after |
+| 114 | Royal Guards / Knightmon (group 198) | `0288` | `0x4B398` | `0x08` | start also `0x4B3E9` `0x40`; start=after |
+| 115 | MAGAMI President (group 32) | `0288` | `0x4B3EA` | `0x80` | **start bit** — no after snapshot |
+
+Omitted: Master Room auto-scene into A.o.A HQ (old 115) — only map-like `0x4B3D0` `0x80` / `0x4B3D1` `0x01`, no story bit.
+
+ID Pass bytes continue the chapter-5 pair: `0x48DC6` Qing Long / `0x48DC7` Zhu
+Que already `1` at `before-103`; `0x48DC8` Bai Hu; `0x48DC9` Xuan Wu.
+
+`0x4B370` in this arc: `0x21` (103–104) → `0x22` (105) → `0x23` (106) → `0x24`
+(107–108) → `0x25` (109–115). Same “exact value as bitmasks” approach as steps
+89–90.
+
+---
+
 ## Raw byte step (confirmed)
 
 Empty `bitMasks: []` → step complete when `byte != 0`.

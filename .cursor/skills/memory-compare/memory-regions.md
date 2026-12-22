@@ -90,6 +90,12 @@ Definitions root: `App/src/data/memory-addresses/quests/`
 | 0x00048DBC | Genbu Leader battle won `0→1` (suspected) — next to leader flags `0x48DB9` Seiryu / `0x48DBA` Suzaku / `0x48DBB` Byakko (`npc-addresses.json`) | MQ 100 snapshots — only save-RAM change; no `0x4B3xx` bit. **Integrated** as main quest step 98 (was 100 before 2026-11-05 renumbering); not yet in `npc-addresses.json` |
 | 0x00049528 / 0x0004952A | Kotemon block `+0x8C` / `+0x8E` (`0→0x1B`, `0→1`) after Genbu Leader battle — digimon field, not quest | MQ 100 snapshots — discard for quests |
 | 0x0004AFC0 (Int16) | `1206→1` after Genbu Leader battle — unknown counter, not a flag | MQ 100 snapshots — discard |
+| 0x0004B3E9 | Chapter 7 story byte — `0x01`+`0x02` Lisa/Master Room (MQ 103), `0x04` Bai Hu start, `0x08` Xuan Wu start, `0x10` Amaterasu Bridge (MQ 108), `0x40` Royal Guard start | MQ 103–115 snapshots 2026-12-22 — **integrated** |
+| 0x0004B3EA | MAGAMI President battle start `0x80` (`0x64`→`0xE4`) | **integrated** as MQ 115; no win snap (battle lost) |
+| 0x0004B396 – 0x0004B398 | MAGAMI soldier / Royal Guard bits (set on battle start): `0x4B396` `0x08` lobby (MQ 109) / `0x80` 1F (MQ 110) / `0x20` optional; `0x4B397` `0x10` / `0x08` 2F soldiers (MQ 111–112); `0x4B398` `0x01` 2F attacker (MQ 113) / `0x08` Knightmon (MQ 114) | MQ chapter 7 snapshots 2026-12-22 — **integrated** |
+| 0x00048DC6 – 0x00048DC9 | ID Pass possession `0→1`: Qing Long `C6`, Zhu Que `C7` (already 1 at step 103), Bai Hu `C8` (MQ 106), Xuan Wu `C9` (MQ 107) | MQ chapter 7 snapshots 2026-12-22 — **integrated** as steps 106–107 |
+| 0x0004B370 (value) | Story counter continues `0x21`→`0x25` over MQ 103–108 | Chapter 7 snapshots — `0x22` **integrated** as step 105; `0x25` is city entry after the bridge, not a step |
+| 0x0004B3CE / 0x0004B3CF / 0x0004B3F7 | Map-like bits on entering Amaterasu Bridge / City (`0x4B3CE` later fills to `0xEF` while walking) | MQ 108–110 snapshots — discard as quest steps |
 
 ## DRI agents
 
