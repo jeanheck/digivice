@@ -208,6 +208,8 @@ from wild — combatant pair never captured). **Integrated (2026-12-05):**
 27–29) + map markers; `starts: 97`. Dark after also set `0x48EF1`/`0x48F17`
 `0→1` (likely item drops, not win flags).
 
+**MAGAMI President (confirmed 2026-12-22):** `venonmiotysmon-2.bin` (in battle) vs `after-magami-president.bin` (HQ `0288`, previous Reward Screen `1400`). Group 32. Journal flag is the battle-start bit `0x4B3EA` `0x80` (MQ 116); after win the byte stays `0xE4`. Solo Kotemon lv35→36: EXP +1224, bits +2515, Kyukimon DVEXP +10 (tier 2, still in the 10-regime). Fits `npc.json` `exp` 1224 / `dvexp` 57 / `bit` 2515. Story counter `0x4B370` stayed `0x25`; no new quest bit.
+
 **Natsumi card:** no duel flag in those snaps — only booster `0x48F19`.
 Map script does not SET a bit on `CardBattle#5`.
 

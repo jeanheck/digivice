@@ -35,7 +35,7 @@
     {
       "number": 7,
       "starts": 103,
-      "ends": 115
+      "ends": 116
     }
   ],
   "steps": {
@@ -1041,18 +1041,26 @@
       "requisites": []
     },
     "114": {
-      "location": "0288",
+      "location": "0287",
       "coordinates": {
-        "x": 50,
-        "y": 50
+        "x": 53,
+        "y": 53
       },
       "requisites": []
     },
     "115": {
       "location": "0288",
       "coordinates": {
-        "x": 50,
-        "y": 50
+        "x": 26,
+        "y": 73
+      },
+      "requisites": []
+    },
+    "116": {
+      "location": "0288",
+      "coordinates": {
+        "x": 60,
+        "y": 45
       },
       "requisites": []
     }

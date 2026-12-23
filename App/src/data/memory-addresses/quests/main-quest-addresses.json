@@ -574,11 +574,16 @@
     },
     {
       "number": 114,
+      "address": "0x0004B3D0",
+      "bitMasks": ["0x80"]
+    },
+    {
+      "number": 115,
       "address": "0x0004B398",
       "bitMasks": ["0x08"]
     },
     {
-      "number": 115,
+      "number": 116,
       "address": "0x0004B3EA",
       "bitMasks": ["0x80"]
     }

@@ -304,6 +304,10 @@ Below are the links to where the Digimon images were taken from, as well as the 
 - **Yanmamon** *by ShikaSS* [Digimon Wiki](https://digitalmonster.fandom.com/pt/wiki/Yanmamon?file=Yanmamon_b.jpg)
 - **Yanmamon(Green)** *by me (using the Yanmamon image as base, only changing the colors to green tones)*
 - **Zanbamon** *by Kamirisu JxS* [Digimon Wiki](https://digitalmonster.fandom.com/pt/wiki/Zanbamon?file=Zanbamon_b.jpg)
+- **Puppetmon** *by KrytenKoro* [Digimon Wiki](https://digimon.fandom.com/wiki/Puppetmon?file=Puppetmon_b.jpg)
+- **Knightmon** *by ShikaSS* [Digimon Wiki](https://digitalmonster.fandom.com/pt/wiki/Knightmon?file=Knightmon_b.jpg)
+- **VenomMyotismon** *by KrytenKoro* [Digimon Wiki](https://digimon.fandom.com/wiki/VenomMyotismon?file=VenomMyotismon_b.jpg)
+- **Raidenmon** *by ShikaSS* [Digimon Wiki](https://digitalmonster.fandom.com/pt/wiki/Raidenmon?file=Raidenmon_b.jpg)
 
 ### Digievolutions
 

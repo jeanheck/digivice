@@ -1021,8 +1021,8 @@
     "locationId": "0288",
     "imageName": "Guard",
     "mainQuestAvailabilityWindow": {
-      "starts": 113,
-      "ends": 114
+      "starts": 114,
+      "ends": 115
     },
     "party": [
       {
@@ -1039,8 +1039,8 @@
     "locationId": "0288",
     "imageName": "Game Master",
     "mainQuestAvailabilityWindow": {
-      "starts": 114,
-      "ends": 115
+      "starts": 115,
+      "ends": 116
     },
     "party": [
       {
@@ -1056,8 +1056,8 @@
         "groupId": 32
       }
     ],
-    "exp": 900,
+    "exp": 1224,
     "dvexp": 57,
-    "bit": 1800
+    "bit": 2515
   }
 }

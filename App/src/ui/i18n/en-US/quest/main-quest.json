@@ -16,13 +16,13 @@
         "name": "The battle against the A.o.A!"
       },
       "5": {
-        "name": "The Digi-Egg of Knowledge"
+        "name": "The Digi-Egg of Knowledge!"
       },
       "6": {
         "name": "The North Sector!"
       },
       "7": {
-        "name": "The ID Passes and MAGAMI"
+        "name": "Stop Destromon!"
       }
     },
     "steps": {
@@ -482,11 +482,15 @@
         "locationTarget": "Terrorist"
       },
       "114": {
-        "description": "Defeat the Royal Guards at A.o.A Headquarters",
-        "locationTarget": "Royal Guards"
+        "description": "Enter the Master Room",
+        "locationTarget": "Master Room"
       },
       "115": {
-        "description": "Defeat the MAGAMI President at A.o.A Headquarters",
+        "description": "Defeat the Royal Guards at A.o.A Headquarters",
+        "locationTarget": "Royal Guard"
+      },
+      "116": {
+        "description": "Defeat the MAGAMI President to stop Destromon",
         "locationTarget": "MAGAMI President"
       }
     }

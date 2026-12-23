@@ -77,6 +77,8 @@ Definitions paths are relative to `App/src/data/memory-addresses/`.
 - 2026-11-05 — chapter 6 completed with steps 99–102 (Ice Witch `0x4B3E1`/`0x02`, Fire Knight `0x4B3E6`/`0x01`, Dark Knight `0x4B3E6`/`0x04`, Operator `0x4B3B5`/`0x04`); Robot/Mech Soldier (`0x4B3E6`/`0x10` battle-start) is optional, not an MQ step; NPC names drafted (Bruxa do Gelo, Cavaleiro de Fogo, Cavaleiro das Trevas, Operador, Soldado Mech)
 - 2026-12-05 — removed former MQ step 103 (Robot); chapter 6 ends at 102; `mechSoldier` availability is `starts: 102` only
 - 2026-12-22 — chapter 7 "Os ID Passes e a MAGAMI" steps 103–115: Lisa `0x4B3E9` `0x01`+`0x02`, Resistance `0x4B3B2` `0x10`, report Lisa `0x4B370` `0x02`+`0x20`, Bai Hu `0x48DC8`, Xuan Wu `0x48DC9`, Bridge `0x4B3E9` `0x10`, lobby `0x4B396` `0x08`, Admin 1F `0x4B396` `0x80`, Admin 2F soldiers `0x4B397` `0x10`/`0x08`, Admin 2F attacker `0x4B398` `0x01`, Royal Guards `0x4B398` `0x08`, MAGAMI President `0x4B3EA` `0x80` (battle-start bit; lost fight has no after). Original 108/109 merged into the bridge step; original Master Room auto-scene omitted (no story flag). Provisional coords (50,50) on chapter 7 steps and MAGAMI NPC pins. Wiki: map `0286`, NPCs, enemy variants 709–725 including Raidenmon
+- 2026-12-22 — inserted MQ step 114 Enter Master Room (`0287`, `0x4B3D0` `0x80`); former 114–115 became 115–116; chapter 7 now ends at 116. Provisional coords (50,50) on step 114
+- 2026-12-22 — `after-magami-president.bin` confirms MQ 116 start=after on `0x4B3EA` `0x80` (no extra win bit); rewards EXP 1224 / DVEXP base 57 / bits 2515 already in `npc.json`
 
 ## Palette notes
 

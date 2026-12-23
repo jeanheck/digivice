@@ -130,11 +130,11 @@ Group ids < 200 → not in the BattledTamer bitfield `0x4B39A+`.
 
 ---
 
-## Main quest 103–115 — ID Passes / MAGAMI (confirmed, 2026-12-22)
+## Main quest 103–116 — ID Passes / MAGAMI (confirmed, 2026-12-22)
 
 Snapshots: `Tools/MemoryScanner/Snapshots/{before,after}-*-{103..116}.bin`
 (`before-103-a` / `before-103-b`), mid-battle leader/soldier/president dumps,
-`before-117.bin` (no after — battle lost). Integrated as chapter 7 steps 103–115.
+`before-117.bin` (no after — battle lost). Integrated as chapter 7 steps 103–116.
 Full log: [main-quest-chapter-7-investigation.md](../../docs/investigations/main-quest-chapter-7-investigation.md).
 
 `before-103-a` (Admin Center 2F `0217`) and `before-103-b` (Master Room `0218`)
@@ -158,16 +158,17 @@ counter. MAGAMI soldier / Royal Guard bits on `0x4B396`–`0x4B398` also set
 | 111 | Admin Center 2F soldier (group 196) | `0286` | `0x4B397` | `0x10` | start=after |
 | 112 | Admin Center 2F soldier 2 (group 196) | `0286` | `0x4B397` | `0x08` | start=after |
 | 113 | Admin Center 2F attacker (group 197) | `0286` | `0x4B398` | `0x01` | start=after |
-| 114 | Royal Guards / Knightmon (group 198) | `0288` | `0x4B398` | `0x08` | start also `0x4B3E9` `0x40`; start=after |
-| 115 | MAGAMI President (group 32) | `0288` | `0x4B3EA` | `0x80` | **start bit** — no after snapshot |
+| 114 | Enter Amaterasu Master Room | `0287` | `0x4B3D0` | `0x80` | `before/after-enter-master-room.bin`; sticky in later HQ snaps. Same byte also holds MAGAMI map-like bits `0x05`/`0x08`/`0x40` |
+| 115 | Royal Guards / Knightmon (group 198) | `0288` | `0x4B398` | `0x08` | start also `0x4B3E9` `0x40`; start=after |
+| 116 | MAGAMI President (group 32) | `0288` | `0x4B3EA` | `0x80` | start=after (`after-magami-president.bin`); no extra win bit. Solo Kotemon: EXP +1224, bits +2515, DVEXP +10 (base 57) |
 
-Omitted: Master Room auto-scene into A.o.A HQ (old 115) — only map-like `0x4B3D0` `0x80` / `0x4B3D1` `0x01`, no story bit.
+Omitted as its own step: Master Room auto-scene into A.o.A HQ — `0x4B3D1` `0x01` sets on HQ arrival (`after-115` in the original numbering), not on Master Room enter.
 
 ID Pass bytes continue the chapter-5 pair: `0x48DC6` Qing Long / `0x48DC7` Zhu
 Que already `1` at `before-103`; `0x48DC8` Bai Hu; `0x48DC9` Xuan Wu.
 
 `0x4B370` in this arc: `0x21` (103–104) → `0x22` (105) → `0x23` (106) → `0x24`
-(107–108) → `0x25` (109–115). Same “exact value as bitmasks” approach as steps
+(107–108) → `0x25` (109–116). Same “exact value as bitmasks” approach as steps
 89–90.
 
 ---

@@ -16,13 +16,13 @@
         "name": "¡La batalla contra A.o.A!"
       },
       "5": {
-        "name": "El Digi-Huevo del Conocimiento"
+        "name": "¡El Digi-Huevo del Conocimiento!"
       },
       "6": {
         "name": "¡El Sector Norte!"
       },
       "7": {
-        "name": "Los pases ID y MAGAMI"
+        "name": "¡Detén a Destromon!"
       }
     },
     "steps": {
@@ -482,11 +482,15 @@
         "locationTarget": "Terrorista"
       },
       "114": {
-        "description": "Derrota a los Guardias Reales en el Cuartel General A.o.A",
-        "locationTarget": "Guardias Reales"
+        "description": "Entra en la Sala Maestra",
+        "locationTarget": "Sala Maestra"
       },
       "115": {
-        "description": "Derrota al Presidente de MAGAMI en el Cuartel General A.o.A",
+        "description": "Derrota a los Guardias Reales en el Cuartel General A.o.A",
+        "locationTarget": "Guardia Real"
+      },
+      "116": {
+        "description": "Derrota al presidente de MAGAMI para detener a Destromon",
         "locationTarget": "Presidente MAGAMI"
       }
     }
