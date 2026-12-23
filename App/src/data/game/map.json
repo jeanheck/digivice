@@ -3063,10 +3063,10 @@
     ],
     "npcs": [
       {
-        "id": "magamiLobby",
+        "id": "mainLobbyTerrorist",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 32.5,
+          "y": 35
         },
         "labelPlacement": "below"
       }
@@ -3310,10 +3310,10 @@
     },
     "npcs": [
       {
-        "id": "magamiAdminFloor1",
+        "id": "adminFloor1Terrorist",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 36.5,
+          "y": 65
         },
         "labelPlacement": "below"
       }
@@ -3692,7 +3692,7 @@
     },
     "npcs": [
       {
-        "id": "qingLongLeader",
+        "id": "qingLongChief",
         "coordinates": {
           "x": 28,
           "y": 68
@@ -3868,7 +3868,7 @@
     ],
     "npcs": [
       {
-        "id": "zhuQueLeader",
+        "id": "zhuQueChief",
         "coordinates": {
           "x": 55,
           "y": 37
@@ -5236,8 +5236,8 @@
       {
         "id": "baiHuChief",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 40,
+          "y": 26
         },
         "labelPlacement": "below"
       }

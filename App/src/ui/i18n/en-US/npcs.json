@@ -78,10 +78,10 @@
     "gameMasterHeadquarters": {
       "name": "Game Master"
     },
-    "qingLongLeader": {
+    "qingLongChief": {
       "name": "Qing Long Leader"
     },
-    "zhuQueLeader": {
+    "zhuQueChief": {
       "name": "Zhu Que Leader"
     },
     "genbuLeader": {
@@ -114,11 +114,11 @@
     "xuanWuChief": {
       "name": "Xuan Wu Chief"
     },
-    "magamiLobby": {
-      "name": "MAGAMI Invaders"
+    "mainLobbyTerrorist": {
+      "name": "Terrorist"
     },
-    "magamiAdminFloor1": {
-      "name": "MAGAMI Soldiers"
+    "adminFloor1Terrorist": {
+      "name": "Terrorist"
     },
     "magamiAdminFloor2Soldier": {
       "name": "MAGAMI Soldier"

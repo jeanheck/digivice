@@ -990,6 +990,22 @@
         "x": 83,
         "y": 15
       },
+      "innerLocation": [
+        {
+          "location": "02D5",
+          "coordinates": {
+            "x": 64,
+            "y": 57
+          }
+        },
+        {
+          "location": "02D6",
+          "coordinates": {
+            "x": 7,
+            "y": 54
+          }
+        }
+      ],
       "requisites": []
     },
     "108": {

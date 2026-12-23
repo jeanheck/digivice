@@ -590,10 +590,10 @@
     "dvexp": 718,
     "bit": 1490
   },
-  "qingLongLeader": {
-    "type": "leader",
+  "qingLongChief": {
+    "type": "npc",
     "locationId": "029E",
-    "imageName": "AoA Leader",
+    "imageName": "AoA Chief",
     "mainQuestAvailabilityWindow": {
       "starts": 93,
       "ends": 94
@@ -616,10 +616,10 @@
     "dvexp": 41,
     "bit": 1220
   },
-  "zhuQueLeader": {
-    "type": "leader",
+  "zhuQueChief": {
+    "type": "npc",
     "locationId": "02AD",
-    "imageName": "AoA Leader",
+    "imageName": "AoA Chief",
     "mainQuestAvailabilityWindow": {
       "starts": 95,
       "ends": 96
@@ -847,9 +847,9 @@
     "bit": 1655
   },
   "baiHuChief": {
-    "type": "leader",
+    "type": "npc",
     "locationId": "02C7",
-    "imageName": "AoA Leader",
+    "imageName": "AoA Chief",
     "mainQuestAvailabilityWindow": {
       "starts": 105,
       "ends": 106
@@ -873,9 +873,9 @@
     "bit": 1450
   },
   "xuanWuChief": {
-    "type": "leader",
+    "type": "npc",
     "locationId": "02D5",
-    "imageName": "AoA Leader",
+    "imageName": "AoA Chief",
     "mainQuestAvailabilityWindow": {
       "starts": 106,
       "ends": 107
@@ -898,7 +898,7 @@
     "dvexp": 52,
     "bit": 1560
   },
-  "magamiLobby": {
+  "mainLobbyTerrorist": {
     "type": "npc",
     "locationId": "0273",
     "imageName": "A.o.A Attacker",
@@ -917,13 +917,13 @@
       }
     ],
     "exp": 493,
-    "dvexp": 50,
+    "dvexp": 49,
     "bit": 990
   },
-  "magamiAdminFloor1": {
+  "adminFloor1Terrorist": {
     "type": "npc",
     "locationId": "0283",
-    "imageName": "Soldier",
+    "imageName": "A.o.A Attacker",
     "mainQuestAvailabilityWindow": {
       "starts": 109,
       "ends": 110
