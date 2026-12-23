@@ -120,20 +120,56 @@
     "adminFloor1Terrorist": {
       "name": "Terrorist"
     },
-    "magamiAdminFloor2Soldier": {
-      "name": "MAGAMI Soldier"
+    "adminFloor2Soldier1": {
+      "name": "Soldier"
     },
-    "magamiAdminFloor2Soldier2": {
-      "name": "MAGAMI Soldier"
+    "adminFloor2Soldier2": {
+      "name": "Soldier"
     },
-    "magamiAdminFloor2Attacker": {
-      "name": "MAGAMI Attacker"
+    "adminFloor2Terrorist": {
+      "name": "Terrorist"
     },
     "royalGuardsHeadquarters": {
       "name": "Royal Guards"
     },
     "magamiPresident": {
       "name": "MAGAMI President"
+    },
+    "adminFloor1OptionalSoldier": {
+      "name": "Soldier"
+    },
+    "basementStairsOptionalSoldier1": {
+      "name": "Soldier"
+    },
+    "basementStairsOptionalSoldier2": {
+      "name": "Soldier"
+    },
+    "basementStairsOptionalSoldier3": {
+      "name": "Soldier"
+    },
+    "adminB1FOptionalSoldier1": {
+      "name": "Soldier"
+    },
+    "adminB1FOptionalSoldier2": {
+      "name": "Soldier"
+    },
+    "adminB1FOptionalSoldier3": {
+      "name": "Soldier"
+    },
+    "adminB1FOptionalTerrorist1": {
+      "name": "Terrorist"
+    },
+    "adminB1FOptionalTerrorist2": {
+      "name": "Terrorist"
+    },
+    "adminFloor2OptionalSoldier1": {
+      "name": "Soldier"
+    },
+    "adminFloor2OptionalTerrorist": {
+      "name": "Terrorist"
+    },
+    "adminFloor2OptionalSoldier2": {
+      "name": "Soldier"
     }
   }
 }

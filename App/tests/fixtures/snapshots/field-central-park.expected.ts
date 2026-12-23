@@ -245,6 +245,18 @@ export const FieldCentralParkExpected: State = {
     patrolSouthBadlandAmaterasu: npc(["first", false]),
     patrolTranquilSwampAmaterasu: npc(["first", false]),
     patrolWindPrairieAmaterasu: npc(["first", false]),
+    adminFloor1OptionalSoldier: npc(["first", false]),
+    basementStairsOptionalSoldier1: npc(["first", false]),
+    basementStairsOptionalSoldier2: npc(["first", false]),
+    basementStairsOptionalSoldier3: npc(["first", false]),
+    adminB1FOptionalSoldier1: npc(["first", false]),
+    adminB1FOptionalSoldier2: npc(["first", false]),
+    adminB1FOptionalSoldier3: npc(["first", false]),
+    adminB1FOptionalTerrorist1: npc(["first", false]),
+    adminB1FOptionalTerrorist2: npc(["first", false]),
+    adminFloor2OptionalSoldier1: npc(["first", false]),
+    adminFloor2OptionalTerrorist: npc(["first", false]),
+    adminFloor2OptionalSoldier2: npc(["first", false]),
   },
   journal: {
     // RAM has steps 6 and 21 unset; the main quest cascade marks them as done.

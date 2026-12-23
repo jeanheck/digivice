@@ -115,6 +115,10 @@
     "imageName": "Cutscene",
     "theme": "previousMap"
   },
+  "0E07": {
+    "imageName": "Cutscene",
+    "theme": "previousMap"
+  },
   "0F00": {
     "imageName": "In Store Screen",
     "theme": "previousMap"
@@ -3072,6 +3076,14 @@
       }
     ]
   },
+  "0274": {
+    "imageName": "Amaterasu City 3",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 50.5,
+      "y": 43
+    }
+  },
   "0275": {
     "imageName": "Digimon Lab Amaterasu",
     "theme": "amaterasu",
@@ -3316,8 +3328,58 @@
           "y": 65
         },
         "labelPlacement": "below"
+      },
+      {
+        "id": "adminFloor1OptionalSoldier",
+        "coordinates": {
+          "x": 50,
+          "y": 50
+        },
+        "labelPlacement": "below"
       }
     ]
+  },
+  "0284": {
+    "imageName": "Basement Stairs Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 50.5,
+      "y": 43
+    },
+    "npcs": [
+      {
+        "id": "basementStairsOptionalSoldier1",
+        "coordinates": {
+          "x": 50,
+          "y": 50
+        },
+        "labelPlacement": "below"
+      },
+      {
+        "id": "basementStairsOptionalSoldier2",
+        "coordinates": {
+          "x": 50,
+          "y": 50
+        },
+        "labelPlacement": "below"
+      },
+      {
+        "id": "basementStairsOptionalSoldier3",
+        "coordinates": {
+          "x": 50,
+          "y": 50
+        },
+        "labelPlacement": "below"
+      }
+    ]
+  },
+  "0285": {
+    "imageName": "Prison Tower Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 50.5,
+      "y": 43
+    }
   },
   "0286": {
     "imageName": "Admin Center 2F Amaterasu",
@@ -3337,7 +3399,31 @@
     ],
     "npcs": [
       {
-        "id": "magamiAdminFloor2Soldier",
+        "id": "adminFloor2Soldier1",
+        "coordinates": {
+          "x": 66,
+          "y": 74
+        },
+        "labelPlacement": "below"
+      },
+      {
+        "id": "adminFloor2Soldier2",
+        "coordinates": {
+          "x": 79,
+          "y": 44
+        },
+        "labelPlacement": "below"
+      },
+      {
+        "id": "adminFloor2Terrorist",
+        "coordinates": {
+          "x": 71,
+          "y": 44
+        },
+        "labelPlacement": "below"
+      },
+      {
+        "id": "adminFloor2OptionalSoldier1",
         "coordinates": {
           "x": 50,
           "y": 50
@@ -3345,7 +3431,7 @@
         "labelPlacement": "below"
       },
       {
-        "id": "magamiAdminFloor2Soldier2",
+        "id": "adminFloor2OptionalTerrorist",
         "coordinates": {
           "x": 50,
           "y": 50
@@ -3353,7 +3439,7 @@
         "labelPlacement": "below"
       },
       {
-        "id": "magamiAdminFloor2Attacker",
+        "id": "adminFloor2OptionalSoldier2",
         "coordinates": {
           "x": 50,
           "y": 50
@@ -3388,6 +3474,56 @@
       },
       {
         "id": "magamiPresident",
+        "coordinates": {
+          "x": 50,
+          "y": 50
+        },
+        "labelPlacement": "below"
+      }
+    ]
+  },
+  "0289": {
+    "imageName": "Admin Center B1F Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 50.5,
+      "y": 43
+    },
+    "npcs": [
+      {
+        "id": "adminB1FOptionalSoldier1",
+        "coordinates": {
+          "x": 50,
+          "y": 50
+        },
+        "labelPlacement": "below"
+      },
+      {
+        "id": "adminB1FOptionalSoldier2",
+        "coordinates": {
+          "x": 50,
+          "y": 50
+        },
+        "labelPlacement": "below"
+      },
+      {
+        "id": "adminB1FOptionalSoldier3",
+        "coordinates": {
+          "x": 50,
+          "y": 50
+        },
+        "labelPlacement": "below"
+      },
+      {
+        "id": "adminB1FOptionalTerrorist1",
+        "coordinates": {
+          "x": 50,
+          "y": 50
+        },
+        "labelPlacement": "below"
+      },
+      {
+        "id": "adminB1FOptionalTerrorist2",
         "coordinates": {
           "x": 50,
           "y": 50

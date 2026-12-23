@@ -514,5 +514,101 @@
         "bitMask": "0x80"
       }
     }
+  },
+  "adminFloor1OptionalSoldier": {
+    "battles": {
+      "first": {
+        "address": "0x0004B396",
+        "bitMask": "0x40"
+      }
+    }
+  },
+  "basementStairsOptionalSoldier1": {
+    "battles": {
+      "first": {
+        "address": "0x0004B397",
+        "bitMask": "0x01"
+      }
+    }
+  },
+  "basementStairsOptionalSoldier2": {
+    "battles": {
+      "first": {
+        "address": "0x0004B397",
+        "bitMask": "0x02"
+      }
+    }
+  },
+  "basementStairsOptionalSoldier3": {
+    "battles": {
+      "first": {
+        "address": "0x0004B397",
+        "bitMask": "0x04"
+      }
+    }
+  },
+  "adminB1FOptionalSoldier1": {
+    "battles": {
+      "first": {
+        "address": "0x0004B398",
+        "bitMask": "0x40"
+      }
+    }
+  },
+  "adminB1FOptionalSoldier2": {
+    "battles": {
+      "first": {
+        "address": "0x0004B398",
+        "bitMask": "0x20"
+      }
+    }
+  },
+  "adminB1FOptionalSoldier3": {
+    "battles": {
+      "first": {
+        "address": "0x0004B398",
+        "bitMask": "0x10"
+      }
+    }
+  },
+  "adminB1FOptionalTerrorist1": {
+    "battles": {
+      "first": {
+        "address": "0x0004B399",
+        "bitMask": "0x01"
+      }
+    }
+  },
+  "adminB1FOptionalTerrorist2": {
+    "battles": {
+      "first": {
+        "address": "0x0004B399",
+        "bitMask": "0x02"
+      }
+    }
+  },
+  "adminFloor2OptionalSoldier1": {
+    "battles": {
+      "first": {
+        "address": "0x0004B397",
+        "bitMask": "0x20"
+      }
+    }
+  },
+  "adminFloor2OptionalTerrorist": {
+    "battles": {
+      "first": {
+        "address": "0x0004B398",
+        "bitMask": "0x02"
+      }
+    }
+  },
+  "adminFloor2OptionalSoldier2": {
+    "battles": {
+      "first": {
+        "address": "0x0004B397",
+        "bitMask": "0x40"
+      }
+    }
   }
 }

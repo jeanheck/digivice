@@ -71,7 +71,7 @@ Integrated in `quests/main-quest-addresses.json`.
 | `0x4B618+` | entity pointer table |
 | `0x4B3E9` start bits `0x04`/`0x08`/`0x40` | battle start; win is the ID Pass / soldier bit |
 | `0x4B370` `0x25` | city entry after the bridge cutscene; not its own step |
-| `0x4B396` `0x20` | optional fight between Admin 1F and 2F |
+| `0x4B396` `0x20` | optional fight between Admin 1F and 2F — still unset after the 2026-12-23 optional Admin snaps; those 12 fights use other bits on `0x4B396`–`0x4B399` |
 | Master Room → HQ auto-scene | no story flag |
 | Enter Master Room `0287` | **integrated** as MQ 114 — `0x4B3D0` `0x80` (`0x48`→`0xC8`); sticky in later HQ snaps. `0x4B3D1` `0x01` only after HQ arrival |
 
