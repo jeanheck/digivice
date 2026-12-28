@@ -49,6 +49,8 @@
     "iceRain": "Ice Rain (Magic, Ice)",
     "gigaFreeze": "Giga Freeze (Magic, Ice)",
     "titanicWave": "Titanic Wave (Magic, Water)",
-    "electroBolt": "Electro Bolt (Magic, Thunder)"
+    "electroBolt": "Electro Bolt (Magic, Thunder)",
+    "gileadPlant": "Gilead Plant (Heals around half HP and powers up next blow)",
+    "bigChargeBomb": "Big Charge Bomb (Physical, Thunder, Counter attack)"
   }
 }

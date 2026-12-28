@@ -973,7 +973,7 @@
     "locationId": "0286",
     "imageName": "Soldier",
     "mainQuestAvailabilityWindow": {
-      "starts": 111,
+      "starts": 110,
       "ends": 112
     },
     "party": [
@@ -995,7 +995,7 @@
     "locationId": "0286",
     "imageName": "A.o.A Attacker",
     "mainQuestAvailabilityWindow": {
-      "starts": 112,
+      "starts": 110,
       "ends": 113
     },
     "party": [

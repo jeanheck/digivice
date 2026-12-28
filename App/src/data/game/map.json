@@ -3423,24 +3423,24 @@
       {
         "id": "adminFloor2OptionalSoldier1",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 87,
+          "y": 66
         },
         "labelPlacement": "below"
       },
       {
         "id": "adminFloor2OptionalTerrorist",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 54,
+          "y": 25
         },
         "labelPlacement": "below"
       },
       {
         "id": "adminFloor2OptionalSoldier2",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 22,
+          "y": 29
         },
         "labelPlacement": "below"
       }
@@ -3465,16 +3465,16 @@
       {
         "id": "royalGuardsHeadquarters",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 26,
+          "y": 73
         },
         "labelPlacement": "below"
       },
       {
         "id": "magamiPresident",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 58,
+          "y": 46
         },
         "labelPlacement": "below"
       }

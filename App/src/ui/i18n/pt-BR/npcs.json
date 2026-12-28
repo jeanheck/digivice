@@ -121,13 +121,13 @@
       "name": "Terrorista"
     },
     "adminFloor2Soldier1": {
-      "name": "Soldado"
+      "name": "1º Soldado"
     },
     "adminFloor2Soldier2": {
-      "name": "Soldado"
+      "name": "2º Soldado"
     },
     "adminFloor2Terrorist": {
-      "name": "Terrorista"
+      "name": "1º Terrorista"
     },
     "royalGuardsHeadquarters": {
       "name": "Guardas Reais"
@@ -166,13 +166,13 @@
       "name": "2º Terrorista"
     },
     "adminFloor2OptionalSoldier1": {
-      "name": "Soldado"
+      "name": "3º Soldado"
     },
     "adminFloor2OptionalTerrorist": {
-      "name": "Terrorista"
+      "name": "2º Terrorista"
     },
     "adminFloor2OptionalSoldier2": {
-      "name": "Soldado"
+      "name": "4º Soldado"
     }
   }
 }

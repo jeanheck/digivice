@@ -49,6 +49,8 @@
     "iceRain": "Chuva de Gelo (Mágico, Gelo)",
     "gigaFreeze": "Giga Congelar (Mágico, Gelo)",
     "titanicWave": "Onda Titânica (Mágico, Água)",
-    "electroBolt": "Trovão Elétrico (Mágico, Trovão)"
+    "electroBolt": "Trovão Elétrico (Mágico, Trovão)",
+    "gileadPlant": "Planta de Gileade (Cura aproximadamente metade da vida e fortalece o próximo ataque)",
+    "bigChargeBomb": "Bomba de Energia (Físico, Trovão, Contra ataque)"
   }
 }

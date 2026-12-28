@@ -9614,7 +9614,7 @@
     "exp": 271,
     "bits": 550,
     "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "techniqueId": "godBombard",
     "memoryId": 432,
     "groupId": null
   },
@@ -19407,7 +19407,7 @@
     "spdDown": "Yes",
     "canEscape": false,
     "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "techniqueId": "godBombard",
     "memoryId": 432,
     "groupId": 32
   },
@@ -19484,8 +19484,11 @@
     "defDown": "Yes",
     "spdDown": "Yes",
     "canEscape": false,
-    "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "regularAttackId": "machineElement",
+    "techniqueId": [
+      "gileadPlant",
+      "bigChargeBomb"
+    ],
     "memoryId": 438,
     "groupId": 32
   },
