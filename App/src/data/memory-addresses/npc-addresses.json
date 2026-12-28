@@ -515,11 +515,19 @@
       }
     }
   },
-  "adminFloor1OptionalSoldier": {
+  "adminFloor1OptionalSoldier1": {
     "battles": {
       "first": {
         "address": "0x0004B396",
         "bitMask": "0x40"
+      }
+    }
+  },
+  "adminFloor1OptionalSoldier2": {
+    "battles": {
+      "first": {
+        "address": "0x0004B396",
+        "bitMask": "0x20"
       }
     }
   },

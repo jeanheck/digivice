@@ -135,8 +135,11 @@
     "magamiPresident": {
       "name": "Presidente da MAGAMI"
     },
-    "adminFloor1OptionalSoldier": {
-      "name": "Soldado"
+    "adminFloor1OptionalSoldier1": {
+      "name": "1º Soldado"
+    },
+    "adminFloor1OptionalSoldier2": {
+      "name": "2º Soldado"
     },
     "basementStairsOptionalSoldier1": {
       "name": "1º Soldado"

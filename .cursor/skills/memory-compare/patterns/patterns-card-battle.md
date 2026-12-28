@@ -213,6 +213,7 @@ from wild — combatant pair never captured). **Integrated (2026-12-05):**
 | Map | Group | Win bits | EXP / Bits |
 |-----|-------|----------|------------|
 | `0283` 1F soldier | 196 | `0x4B396` `0x40` | 503 / 1000 |
+| `0283` second 1F soldier (confirmed 2026-12-28) | 196 | `0x4B396` `0x20` | 503 / 1000 |
 | `0284` stairs soldiers ×3 | 196 | `0x4B397` `0x01` `0x02` `0x04` | 503 / 1000 |
 | `0289` B1F soldiers ×3 | 195 | `0x4B398` `0x40` `0x20` `0x10` | 493 / 990 |
 | `0289` B1F terrorists ×2 | 199 | `0x4B399` `0x01` `0x02` | 508 / 990 |

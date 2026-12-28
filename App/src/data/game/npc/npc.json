@@ -1060,12 +1060,33 @@
     "dvexp": 57,
     "bit": 2515
   },
-  "adminFloor1OptionalSoldier": {
+  "adminFloor1OptionalSoldier1": {
     "type": "npc",
     "locationId": "0283",
     "imageName": "Soldier",
     "mainQuestAvailabilityWindow": {
       "starts": 109
+    },
+    "party": [
+      {
+        "enemyId": 411,
+        "groupId": 196
+      },
+      {
+        "enemyId": 412,
+        "groupId": 196
+      }
+    ],
+    "exp": 503,
+    "dvexp": 50,
+    "bit": 1000
+  },
+  "adminFloor1OptionalSoldier2": {
+    "type": "npc",
+    "locationId": "0283",
+    "imageName": "Soldier",
+    "mainQuestAvailabilityWindow": {
+      "starts": 110
     },
     "party": [
       {

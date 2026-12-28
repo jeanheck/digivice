@@ -79,7 +79,7 @@ Definitions paths are relative to `App/src/data/memory-addresses/`.
 - 2026-12-22 — chapter 7 "Os ID Passes e a MAGAMI" steps 103–115: Lisa `0x4B3E9` `0x01`+`0x02`, Resistance `0x4B3B2` `0x10`, report Lisa `0x4B370` `0x02`+`0x20`, Bai Hu `0x48DC8`, Xuan Wu `0x48DC9`, Bridge `0x4B3E9` `0x10`, lobby `0x4B396` `0x08`, Admin 1F `0x4B396` `0x80`, Admin 2F soldiers `0x4B397` `0x10`/`0x08`, Admin 2F attacker `0x4B398` `0x01`, Royal Guards `0x4B398` `0x08`, MAGAMI President `0x4B3EA` `0x80` (battle-start bit; lost fight has no after). Original 108/109 merged into the bridge step; original Master Room auto-scene omitted (no story flag). Provisional coords (50,50) on chapter 7 steps and MAGAMI NPC pins. Wiki: map `0286`, NPCs, enemy variants 709–725 including Raidenmon
 - 2026-12-22 — inserted MQ step 114 Enter Master Room (`0287`, `0x4B3D0` `0x80`); former 114–115 became 115–116; chapter 7 now ends at 116. Provisional coords (50,50) on step 114
 - 2026-12-22 — `after-magami-president.bin` confirms MQ 116 start=after on `0x4B3EA` `0x80` (no extra win bit); rewards EXP 1224 / DVEXP base 57 / bits 2515 already in `npc.json`
-- 2026-12-23 — 12 optional Amaterasu Admin NPCs integrated (`adminFloor1OptionalSoldier`, stairs/B1F/2F soldiers and terrorists). Win bits `0x4B396`–`0x4B399`. Group 199 enemies `726`/`727`. Provisional availability `starts` 109/110 and map coords 50,50
+- 2026-12-23 — 12 optional Amaterasu Admin NPCs integrated (`adminFloor1OptionalSoldier1`, stairs/B1F/2F soldiers and terrorists). Win bits `0x4B396`–`0x4B399`. Group 199 enemies `726`/`727`. Provisional availability `starts` 109/110 and map coords 50,50
 
 ## Palette notes
 

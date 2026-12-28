@@ -18,7 +18,7 @@ Each before→after compare added exactly one unmapped bit in `0x4B396`–`0x4B3
 
 | Proposed `npcId` | Map | Snap prefix | Address | Mask | Group | Party (`memoryId`) | EXP / Bits |
 |------------------|-----|-------------|---------|------|-------|--------------------|------------|
-| `adminFloor1OptionalSoldier` | `0283` | `admin-floor-1-optional-soldier-1` | `0x4B396` | `0x40` | 196 | 411 Maildramon(Black), 412 Guardromon(White) | 503 / 1000 |
+| `adminFloor1OptionalSoldier1` | `0283` | `admin-floor-1-optional-soldier-1` | `0x4B396` | `0x40` | 196 | 411 Maildramon(Black), 412 Guardromon(White) | 503 / 1000 |
 | `basementStairsOptionalSoldier1` | `0284` | `basement-stairs-optional-soldier-1` | `0x4B397` | `0x01` | 196 | same | 503 / 1000 |
 | `basementStairsOptionalSoldier2` | `0284` | `basement-stairs-optional-soldier-2` | `0x4B397` | `0x02` | 196 | same | 503 / 1000 |
 | `basementStairsOptionalTerrorist` | `0284` | `basement-stairs-optional-terrorist-1` | `0x4B397` | `0x04` | 196 | same (filename says terrorist; RAM is soldier party) | 503 / 1000 |
@@ -60,9 +60,18 @@ Availability windows are not proven: these snaps only show the fights themselves
 |---------|--------|
 | `0x4B370` | stayed `0x25` |
 | MQ bits on `0x4B396` `0x08`/`0x80`, `0x4B397` `0x10`/`0x08`, `0x4B398` `0x01` | already set before the matching optional fight; unchanged |
-| `0x4B396` `0x20` | still unset after all 12 optional wins |
+| `0x4B396` `0x20` | still unset after all 12 optional wins — **resolved 2026-12-28**: 13th optional fight, see below |
 | MapId / PreviousMapId / Reward Screen | map transition noise |
 | Encounter cache `0x4B824+` | session noise |
+
+## 13th optional fight — second 1F soldier (confirmed 2026-12-28)
+
+Snaps `second-optional-soldier-{before,maildramon-black,guardromon-white,after}.bin`, map `0283`, solo Kotemon lv36.
+
+- Win bit `0x4B396` `0x20` (`0xC8`→`0xE8`), set on battle start; only progress-like change in `0x4B300`–`0x4B5FF`. Story counter stayed `0x25`.
+- Group 196, party 411 Maildramon(Black) + 412 Guardromon(White), HP 1320 each. EXP +503, Bits +1000, DVEXP +10.
+- Guardromon(White) combatant pair captured in the after snap: 677/812/520/541/368, resists 112/60/385/112/60/385/112 — `enemy.json` `721` **validated**.
+- **Integrated** as `adminFloor1OptionalSoldier2` (`starts: 110`, marker 43,27 estimated from the player tile after the fight).
 
 ## Status
 

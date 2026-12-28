@@ -135,32 +135,35 @@
     "magamiPresident": {
       "name": "MAGAMI President"
     },
-    "adminFloor1OptionalSoldier": {
-      "name": "Soldier"
+    "adminFloor1OptionalSoldier1": {
+      "name": "1º Soldier"
+    },
+    "adminFloor1OptionalSoldier2": {
+      "name": "2º Soldier"
     },
     "basementStairsOptionalSoldier1": {
-      "name": "Soldier"
+      "name": "1º Soldier"
     },
     "basementStairsOptionalSoldier2": {
-      "name": "Soldier"
+      "name": "2º Soldier"
     },
     "basementStairsOptionalTerrorist": {
       "name": "Terrorist"
     },
     "adminB1FOptionalSoldier1": {
-      "name": "Soldier"
+      "name": "1º Soldier"
     },
     "adminB1FOptionalSoldier2": {
-      "name": "Soldier"
+      "name": "2º Soldier"
     },
     "adminB1FOptionalSoldier3": {
-      "name": "Soldier"
+      "name": "3º Soldier"
     },
     "adminB1FOptionalTerrorist1": {
-      "name": "Terrorist"
+      "name": "1º Terrorist"
     },
     "adminB1FOptionalTerrorist2": {
-      "name": "Terrorist"
+      "name": "2º Terrorist"
     },
     "adminFloor2OptionalSoldier1": {
       "name": "Soldier"

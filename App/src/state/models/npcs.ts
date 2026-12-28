@@ -65,7 +65,8 @@ export interface Npcs {
   patrolSouthBadlandAmaterasu: Npc;
   patrolTranquilSwampAmaterasu: Npc;
   patrolWindPrairieAmaterasu: Npc;
-  adminFloor1OptionalSoldier: Npc;
+  adminFloor1OptionalSoldier1: Npc;
+  adminFloor1OptionalSoldier2: Npc;
   basementStairsOptionalSoldier1: Npc;
   basementStairsOptionalSoldier2: Npc;
   basementStairsOptionalTerrorist: Npc;

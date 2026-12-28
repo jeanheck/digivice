@@ -3320,10 +3320,18 @@
         "labelPlacement": "below"
       },
       {
-        "id": "adminFloor1OptionalSoldier",
+        "id": "adminFloor1OptionalSoldier1",
         "coordinates": {
           "x": 81,
           "y": 91
+        },
+        "labelPlacement": "below"
+      },
+      {
+        "id": "adminFloor1OptionalSoldier2",
+        "coordinates": {
+          "x": 43,
+          "y": 27
         },
         "labelPlacement": "below"
       }
