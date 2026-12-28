@@ -1086,7 +1086,7 @@
     "locationId": "0284",
     "imageName": "Soldier",
     "mainQuestAvailabilityWindow": {
-      "starts": 110
+      "starts": 109
     },
     "party": [
       {
@@ -1107,7 +1107,7 @@
     "locationId": "0284",
     "imageName": "Soldier",
     "mainQuestAvailabilityWindow": {
-      "starts": 110
+      "starts": 109
     },
     "party": [
       {
@@ -1123,12 +1123,12 @@
     "dvexp": 50,
     "bit": 1000
   },
-  "basementStairsOptionalSoldier3": {
+  "basementStairsOptionalTerrorist": {
     "type": "npc",
     "locationId": "0284",
-    "imageName": "Soldier",
+    "imageName": "A.o.A Attacker",
     "mainQuestAvailabilityWindow": {
-      "starts": 110
+      "starts": 109
     },
     "party": [
       {
@@ -1149,7 +1149,7 @@
     "locationId": "0289",
     "imageName": "Soldier",
     "mainQuestAvailabilityWindow": {
-      "starts": 110
+      "starts": 109
     },
     "party": [
       {
@@ -1170,7 +1170,7 @@
     "locationId": "0289",
     "imageName": "Soldier",
     "mainQuestAvailabilityWindow": {
-      "starts": 110
+      "starts": 109
     },
     "party": [
       {
@@ -1191,7 +1191,7 @@
     "locationId": "0289",
     "imageName": "Soldier",
     "mainQuestAvailabilityWindow": {
-      "starts": 110
+      "starts": 109
     },
     "party": [
       {
@@ -1212,7 +1212,7 @@
     "locationId": "0289",
     "imageName": "A.o.A Attacker",
     "mainQuestAvailabilityWindow": {
-      "starts": 110
+      "starts": 109
     },
     "party": [
       {
@@ -1233,7 +1233,7 @@
     "locationId": "0289",
     "imageName": "A.o.A Attacker",
     "mainQuestAvailabilityWindow": {
-      "starts": 110
+      "starts": 109
     },
     "party": [
       {

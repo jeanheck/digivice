@@ -248,7 +248,7 @@ export const FieldCentralParkExpected: State = {
     adminFloor1OptionalSoldier: npc(["first", false]),
     basementStairsOptionalSoldier1: npc(["first", false]),
     basementStairsOptionalSoldier2: npc(["first", false]),
-    basementStairsOptionalSoldier3: npc(["first", false]),
+    basementStairsOptionalTerrorist: npc(["first", false]),
     adminB1FOptionalSoldier1: npc(["first", false]),
     adminB1FOptionalSoldier2: npc(["first", false]),
     adminB1FOptionalSoldier3: npc(["first", false]),

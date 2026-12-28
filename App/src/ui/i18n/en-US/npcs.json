@@ -144,8 +144,8 @@
     "basementStairsOptionalSoldier2": {
       "name": "Soldier"
     },
-    "basementStairsOptionalSoldier3": {
-      "name": "Soldier"
+    "basementStairsOptionalTerrorist": {
+      "name": "Terrorist"
     },
     "adminB1FOptionalSoldier1": {
       "name": "Soldier"

@@ -68,7 +68,7 @@ export interface Npcs {
   adminFloor1OptionalSoldier: Npc;
   basementStairsOptionalSoldier1: Npc;
   basementStairsOptionalSoldier2: Npc;
-  basementStairsOptionalSoldier3: Npc;
+  basementStairsOptionalTerrorist: Npc;
   adminB1FOptionalSoldier1: Npc;
   adminB1FOptionalSoldier2: Npc;
   adminB1FOptionalSoldier3: Npc;

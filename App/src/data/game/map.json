@@ -2997,17 +2997,7 @@
     "worldLocation": {
       "x": 50.5,
       "y": 43
-    },
-    "tamers": [
-      {
-        "id": "genji",
-        "coordinates": {
-          "x": 84,
-          "y": 30
-        },
-        "labelPlacement": "below"
-      }
-    ]
+    }
   },
   "0271": {
     "imageName": "Amaterasu City 2",
@@ -3332,8 +3322,8 @@
       {
         "id": "adminFloor1OptionalSoldier",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 81,
+          "y": 91
         },
         "labelPlacement": "below"
       }
@@ -3350,24 +3340,24 @@
       {
         "id": "basementStairsOptionalSoldier1",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 48,
+          "y": 33
         },
-        "labelPlacement": "below"
+        "labelPlacement": "above"
       },
       {
         "id": "basementStairsOptionalSoldier2",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 60,
+          "y": 38
         },
         "labelPlacement": "below"
       },
       {
-        "id": "basementStairsOptionalSoldier3",
+        "id": "basementStairsOptionalTerrorist",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 24,
+          "y": 55
         },
         "labelPlacement": "below"
       }
@@ -3493,40 +3483,40 @@
       {
         "id": "adminB1FOptionalSoldier1",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 75,
+          "y": 26
         },
         "labelPlacement": "below"
       },
       {
         "id": "adminB1FOptionalSoldier2",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 42,
+          "y": 76
         },
         "labelPlacement": "below"
       },
       {
         "id": "adminB1FOptionalSoldier3",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 24,
+          "y": 80.5
         },
         "labelPlacement": "below"
       },
       {
         "id": "adminB1FOptionalTerrorist1",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 38,
+          "y": 34
         },
         "labelPlacement": "below"
       },
       {
         "id": "adminB1FOptionalTerrorist2",
         "coordinates": {
-          "x": 50,
-          "y": 50
+          "x": 59,
+          "y": 68
         },
         "labelPlacement": "below"
       }
@@ -5362,18 +5352,10 @@
     ],
     "npcs": [
       {
-        "id": "fakeByakkoLeader",
-        "coordinates": {
-          "x": 40,
-          "y": 26
-        },
-        "labelPlacement": "below"
-      },
-      {
         "id": "baiHuChief",
         "coordinates": {
-          "x": 40,
-          "y": 26
+          "x": 36,
+          "y": 23
         },
         "labelPlacement": "below"
       }

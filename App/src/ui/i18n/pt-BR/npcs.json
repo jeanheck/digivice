@@ -139,28 +139,28 @@
       "name": "Soldado"
     },
     "basementStairsOptionalSoldier1": {
-      "name": "Soldado"
+      "name": "1º Soldado"
     },
     "basementStairsOptionalSoldier2": {
-      "name": "Soldado"
+      "name": "2º Soldado"
     },
-    "basementStairsOptionalSoldier3": {
-      "name": "Soldado"
+    "basementStairsOptionalTerrorist": {
+      "name": "Terrorista"
     },
     "adminB1FOptionalSoldier1": {
-      "name": "Soldado"
+      "name": "1º Soldado"
     },
     "adminB1FOptionalSoldier2": {
-      "name": "Soldado"
+      "name": "2º Soldado"
     },
     "adminB1FOptionalSoldier3": {
-      "name": "Soldado"
+      "name": "3º Soldado"
     },
     "adminB1FOptionalTerrorist1": {
-      "name": "Terrorista"
+      "name": "1º Terrorista"
     },
     "adminB1FOptionalTerrorist2": {
-      "name": "Terrorista"
+      "name": "2º Terrorista"
     },
     "adminFloor2OptionalSoldier1": {
       "name": "Soldado"

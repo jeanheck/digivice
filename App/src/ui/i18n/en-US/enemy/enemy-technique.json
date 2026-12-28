@@ -48,6 +48,7 @@
     "cycloneTurbine": "Cyclone Turbine (Physical)",
     "iceRain": "Ice Rain (Magic, Ice)",
     "gigaFreeze": "Giga Freeze (Magic, Ice)",
-    "titanicWave": "Titanic Wave (Magic, Water)"
+    "titanicWave": "Titanic Wave (Magic, Water)",
+    "electroBolt": "Electro Bolt (Magic, Thunder)"
   }
 }

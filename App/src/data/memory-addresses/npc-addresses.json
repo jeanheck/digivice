@@ -539,7 +539,7 @@
       }
     }
   },
-  "basementStairsOptionalSoldier3": {
+  "basementStairsOptionalTerrorist": {
     "battles": {
       "first": {
         "address": "0x0004B397",

@@ -21,7 +21,7 @@ Each before→after compare added exactly one unmapped bit in `0x4B396`–`0x4B3
 | `adminFloor1OptionalSoldier` | `0283` | `admin-floor-1-optional-soldier-1` | `0x4B396` | `0x40` | 196 | 411 Maildramon(Black), 412 Guardromon(White) | 503 / 1000 |
 | `basementStairsOptionalSoldier1` | `0284` | `basement-stairs-optional-soldier-1` | `0x4B397` | `0x01` | 196 | same | 503 / 1000 |
 | `basementStairsOptionalSoldier2` | `0284` | `basement-stairs-optional-soldier-2` | `0x4B397` | `0x02` | 196 | same | 503 / 1000 |
-| `basementStairsOptionalSoldier3` | `0284` | `basement-stairs-optional-terrorist-1` | `0x4B397` | `0x04` | 196 | same (filename says terrorist; RAM is soldier party) | 503 / 1000 |
+| `basementStairsOptionalTerrorist` | `0284` | `basement-stairs-optional-terrorist-1` | `0x4B397` | `0x04` | 196 | same (filename says terrorist; RAM is soldier party) | 503 / 1000 |
 | `adminB1FOptionalSoldier1` | `0289` | `admin-center-b1f-optional-soldier-1` | `0x4B398` | `0x40` | 195 | 427 MegaSeadramon(Gold), 411 Maildramon(Black) | 493 / 990 |
 | `adminB1FOptionalSoldier2` | `0289` | `admin-center-b1f-optional-soldier-2` | `0x4B398` | `0x20` | 195 | same (`megaseadramon` snap is still Gold `427`) | 493 / 990 |
 | `adminB1FOptionalSoldier3` | `0289` | `admin-center-b1f-optional-soldier-3` | `0x4B398` | `0x10` | 195 | same | 493 / 990 |

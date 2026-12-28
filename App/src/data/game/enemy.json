@@ -8324,7 +8324,7 @@
     "exp": 242,
     "bits": 480,
     "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "techniqueId": "electroBolt",
     "memoryId": 411,
     "groupId": 163,
     "drops": [
@@ -19134,7 +19134,7 @@
     "spdDown": "Yes",
     "canEscape": false,
     "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "techniqueId": "electroBolt",
     "memoryId": 411,
     "groupId": 195
   },
@@ -19290,7 +19290,7 @@
     "spdDown": "Yes",
     "canEscape": false,
     "regularAttackId": "noElement",
-    "techniqueId": "none",
+    "techniqueId": "electroBolt",
     "memoryId": 411,
     "groupId": 196
   },
