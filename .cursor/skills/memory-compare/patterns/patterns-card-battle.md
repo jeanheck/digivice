@@ -173,6 +173,8 @@ Not yet validated against a lose / reload.
 [`npc-addresses.json`](../../../../App/src/data/memory-addresses/npc-addresses.json)
 (battle id `first`) and through the Npcs pipeline / frontend sync.
 
+**Chapter 8 Gunslinger metal soldiers (suspected 2026-12-28):** group **194**, maps `02DE`. Two fights, same party Infermon 245 + Apokarimon 251. No BattledTamer bit (group ≥ 200 would use `0x4B39A+`; this group is 194). Progress bits are main-quest `0x4B3EC` `0x01` then `0x02`, set on battle start. Rewards each: EXP +558, bits +1080. See chapter 8 investigation.
+
 **North Sector main quest NPCs (suspected 2026-11-05):** `before/after-{ice-witch-99,fire-knight-100,dark-knight-101}` + mid-battle snaps. `robot-103` snaps are the optional Mech Soldier (not an MQ step).
 Group ids < 200 (not BattledTamer). Each sets a bit on **battle start** and
 (except Robot) another on **win**; rewards measured with Kotemon fighting alone.

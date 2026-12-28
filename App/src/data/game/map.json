@@ -3154,6 +3154,70 @@
       }
     ]
   },
+  "027C": {
+    "imageName": "Edges Shop",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 50.5,
+      "y": 43
+    },
+    "equipmentShops": [
+      {
+        "id": "amaterasuArsenal",
+        "coordinates": {
+          "x": 49,
+          "y": 72
+        },
+        "labelPlacement": "below"
+      },
+      {
+        "id": "amaterasuPawnshop",
+        "coordinates": {
+          "x": 56,
+          "y": 60
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "itemShops": [
+      {
+        "id": "amaterasuItemShop",
+        "coordinates": {
+          "x": 70,
+          "y": 50
+        },
+        "labelPlacement": "above"
+      }
+    ]
+  },
+  "027D": {
+    "imageName": "Junk Shop Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 50.5,
+      "y": 43
+    },
+    "equipmentShops": [
+      {
+        "id": "amaterasuHeavyArsenal",
+        "coordinates": {
+          "x": 58,
+          "y": 66
+        },
+        "labelPlacement": "below"
+      }
+    ],
+    "itemShops": [
+      {
+        "id": "amaterasuBlackMarket",
+        "coordinates": {
+          "x": 70,
+          "y": 34
+        },
+        "labelPlacement": "below"
+      }
+    ]
+  },
   "027E": {
     "imageName": "Lamb Chop Amaterasu",
     "theme": "amaterasu",
@@ -3260,6 +3324,14 @@
         "labelPlacement": "below"
       }
     ]
+  },
+  "0281": {
+    "imageName": "Water Tunnel Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 50.5,
+      "y": 43
+    }
   },
   "0282": {
     "imageName": "El Dorado Amaterasu",
@@ -4466,6 +4538,18 @@
   },
   "02DC": {
     "imageName": "Magasta",
+    "theme": "undefined"
+  },
+  "02DD": {
+    "imageName": "Gunslinger 1F",
+    "theme": "undefined"
+  },
+  "02DE": {
+    "imageName": "Gunslinger 2F",
+    "theme": "undefined"
+  },
+  "02DF": {
+    "imageName": "Command Room",
     "theme": "undefined"
   },
   "029F": {

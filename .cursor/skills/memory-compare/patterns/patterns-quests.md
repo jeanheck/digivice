@@ -173,6 +173,42 @@ Que already `1` at `before-103`; `0x48DC8` Bai Hu; `0x48DC9` Xuan Wu.
 
 ---
 
+## Main quest 117–140 — Salvando o mundo! (suspected, 2026-12-28)
+
+Snapshots: `Tools/MemoryScanner/Snapshots/{before,after}-*-{117..140}.bin`,
+`after-124-a/b/c`, `after-140-a/b/c/d`, plus battle dumps. Not integrated.
+Full log: [main-quest-chapter-8-investigation.md](../../docs/investigations/main-quest-chapter-8-investigation.md).
+
+Story bytes: `0x4B3EB` (talk / field events) and `0x4B3EC` (Gunslinger battles, set on battle start). `0x4B3DB` `0x20`/`0x40`/`0x80` are Gunslinger / Command Room visit bits.
+
+| Step | Address | BitMask | Notes |
+|------|---------|---------|-------|
+| 117 | — | — | only transient `0x48ABC` |
+| 118 | `0x4B3AC` | `0x02` | byte already MQ 37 `0x04` / 46 `0x08` |
+| 119 | `0x4B3AD` | `0x04` | byte already MQ 29 `0x10` |
+| 120 | — | — | only transient `0x48ABC` |
+| 121 | `0x4B3EB` | `0x02` | enter Asuka Master Room |
+| 122 | — | — | HQ map change only |
+| 123 | `0x4B3EB` | `0x04` | Amaterasu Bridge |
+| 124 | `0x4B3EB` | `0x10` | only `after-124-c`; a/b are map enters |
+| 125 | `0x4B3DB` | `0x20` | enter Gunslinger 1F; map-visited, sticky |
+| 126 | `0x4B3EB` | `0x20` | after VenomMyotismon rewards; also `0x4B3BC` `0x04` |
+| 127 | `0x4B3DB` | `0x40` | enter Gunslinger 2F |
+| 128 | `0x4B3EC` | `0x01` | metal soldier 1, start=after |
+| 129 / 131 / 133 / 135 | — | — | floor changes, no new flag |
+| 130 | `0x4B3EB` | `0x40` | MetalSeadramon(Black), start=after; also `0x4B3BC` `0x08` |
+| 132 | `0x4B3EC` | `0x02` | metal soldier 2, start=after |
+| 134 | `0x4B3EB` | `0x80` | also `0x4B3BC` `0x10` |
+| 136 | `0x4B3EC` | `0x08` | Armageddemon, start=after. `0x04` set in the `0E09` gap before this step |
+| 137 | `0x4B3DB` | `0x80` | enter Command Room |
+| 138 | `0x4B3EC` | `0x10` | Lord MegaDeath, start=after |
+| 139 | `0x4B3EC` | `0x20` | already set in `before-139` |
+| 140 | `0x4B370` | value `0x2D` | no win bit. `0x2B` at battle start / credits / Corner Street; `0x2D` from Login Room onward |
+
+`0x4B3EB` never sets `0x01` or `0x08` on this path. Steps 117, 120, 122 and the floor returns have no sticky save flag.
+
+---
+
 ## Raw byte step (confirmed)
 
 Empty `bitMasks: []` → step complete when `byte != 0`.

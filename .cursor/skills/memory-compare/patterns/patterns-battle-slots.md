@@ -225,3 +225,19 @@ live `0x42B6C` reads.
 
 **Sources:** GameFAQs Patch Code Generation Guide (item Val); Card Battle FAQ
 (Cardmon booster-by-sector notes).
+
+---
+
+## Chapter 8 encounters (suspected, 2026-12-28)
+
+Snaps in `Tools/MemoryScanner/Snapshots/`. Groups not yet in `enemy.json` / `npc.json`. Full notes: [main-quest-chapter-8-investigation.md](../../../docs/investigations/main-quest-chapter-8-investigation.md).
+
+| Dump | groupId | memoryIds | Notes |
+|------|---------|-----------|-------|
+| VenomMyotismon wild `02DD` | 140 | 236 | matches wild enemy 177; win rewards before MQ 126 |
+| Infermon wild `02DD` | 135 | 245 | matches wild 172; snap left with PreviousMapId `0600` and no rewards |
+| Metal soldier ×2 `02DE` | 194 | 245 + 251 | Infermon + Apokarimon; MQ bits `0x4B3EC` `0x01` / `0x02` set on start |
+| MetalSeadramon(Black) `02DD` | 185 | 432 | matches enemy 222/723, not wild MetalSeadramon 160; no rewards in the after snap |
+| Armageddemon `02DE` | 144 | 382 | matches wild 181 |
+| Lord MegaDeath `02DF` | 33 | 439 / 440 / 441 | Fujinmon / Suijinmon / Raijinmon; no catalog rows yet |
+| Galacticmon `02DF` | 324 | 442 / 466 / 467 | body / cannon / head; phases rewrite slot 0; no rewards through the ending |

@@ -174,3 +174,17 @@ Full evidence, snapshot matrix, Makisha notes, next steps:
 
 ---
 
+## Gunslinger / Command Room visit bits (suspected, 2026-12-28)
+
+`0x4B3DB` gains a sticky bit on first entry and the player cannot return to the previous world:
+
+| Bit | Map |
+|-----|-----|
+| `0x20` | Gunslinger 1F `02DD` (MQ 125) |
+| `0x40` | Gunslinger 2F `02DE` (MQ 127) |
+| `0x80` | Command Room `02DF` (MQ 137) |
+
+Same byte already uses `0x04` `02DA` and `0x08` `02DB`. Later floor walks between `02DD` and `02DE` do not set new bits. Evidence: MQ 125–137 snapshots; [main-quest-chapter-8-investigation.md](../../../docs/investigations/main-quest-chapter-8-investigation.md).
+
+---
+

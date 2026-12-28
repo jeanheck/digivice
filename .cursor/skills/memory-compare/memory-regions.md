@@ -83,7 +83,7 @@ Definitions root: `App/src/data/memory-addresses/quests/`
 | 0x0004B3E6 | North Sector story byte — sequential bits: `0x01` Fire Knight win, `0x02` Dark Knight battle start, `0x04` Dark Knight win, `0x08` entering `02DB`, `0x10` Robot/Mech Soldier battle start (optional), `0x20` set while exploring `02DB` after Robot (not the win) | North Sector snapshots 2026-11-05 — **integrated** as MQ steps 100 (`0x01`), 101 (`0x04`); `0x10` is optional NPC battle, not an MQ step |
 | 0x0004B3EE | Amaterasu dungeon Masters — sequential bits: Ice Master start `0x04` / win `0x08`, Fire Master start `0x10` / win `0x20`, Dark Master start `0x40` / win `0x80` | Amaterasu Masters snaps 2026-12-05 — **integrated** as `iceMaster` / `fireMaster` / `darkMaster` win bits in `npc-addresses.json` |
 | 0x00042B2C | Rockmon wild encounter `groupId` **71** (memoryId 108) on Circuit Board `02E9` | `rockmon.bin` 2026-12-05 — **integrated** on enemy `108` + `map.json` `02E9` |
-| 0x0004B3DB | Map visited flags (suspected) — `0x04` `02DA`, `0x08` `02DB` | North Sector snapshots 2026-11-05 |
+| 0x0004B3DB | Map visited flags (suspected) — `0x04` `02DA`, `0x08` `02DB`; chapter 8 adds `0x20` `02DD`, `0x40` `02DE`, `0x80` `02DF` | North Sector snapshots 2026-11-05; MQ 125/127/137 snapshots 2026-12-28 |
 | 0x0004B380 / 0x0004B381 | Chest-like flags (suspected) — gain bits alongside item-like `0x48E7B` / `0x48E90` `0→1` on `02DB` | North Sector snapshots 2026-11-05 |
 | 0x0004B3D1 – 0x0004B3D5, 0x0004B3DC | Map visited flags (suspected) — gain bits on entering Amaterasu maps, between quest snapshots | MQ 89–99 snapshots |
 | 0x00048DC1 / 0x00048DC6 / 0x00048DC7 / 0x00048F3C | Important-item-like possession `0→1` (Digi-Egg; Qing Long Leader; Zhu Que Leader; Kenny) | MQ 89–99 snapshots — not in `important-items-addresses.json` |
@@ -99,6 +99,14 @@ Definitions root: `App/src/data/memory-addresses/quests/`
 | 0x0004B3CE / 0x0004B3CF / 0x0004B3F7 | Map-like bits on entering Amaterasu Bridge / City (`0x4B3CE` later fills to `0xEF` while walking) | MQ 108–110 snapshots — discard as quest steps |
 | 0x0004B3D0 bit `0x80` | Sticky flag on entering Amaterasu Master Room `0287` (`0x48`→`0xC8`); stays set in HQ `0288` | `before/after-enter-master-room.bin` 2026-12-22 — **integrated** as MQ 114; same byte also holds MAGAMI map-like bits |
 | 0x0004B3D1 bit `0x01` | Set by HQ arrival `0288` (`after-115`, `B4`→`B5`); not set on Master Room enter | Chapter 7 snapshots 2026-12-22 — map-like, not a story bit |
+| 0x0004B3EB | Chapter 8 story byte — `0x02` Asuka Master Room, `0x04` Amaterasu Bridge, `0x10` HQ talk, `0x20` after VenomMyotismon, `0x40` MetalSeadramon(Black), `0x80` Gunslinger 1F event. Bits `0x01` and `0x08` unused in this path | MQ 117–140 snapshots 2026-12-28 — not integrated; see `main-quest-chapter-8-investigation.md` |
+| 0x0004B3EC | Chapter 8 battle / follow-up byte — `0x01`/`0x02` metal soldiers (set on battle start), `0x04` cutscene before Armageddemon, `0x08` Armageddemon start, `0x10` Lord MegaDeath start, `0x20` after Lord MegaDeath (set before `before-139`) | MQ 128–139 snapshots 2026-12-28 — not integrated |
+| 0x0004B3AC bit `0x02` / 0x0004B3AD bit `0x04` | Chapter 8 tower flags; bytes already hold MQ 37/46 and MQ 29 | MQ 118–119 snapshots 2026-12-28 — not integrated |
+| 0x0004B3BC bits `0x04`/`0x08`/`0x10` | Parallel to `0x4B3EB` `0x20`/`0x40`/`0x80` on steps 126/130/134. Byte already holds Sun Trophy step 4 `0x80` | MQ 126–134 snapshots 2026-12-28 — prefer `0x4B3EB` |
+| 0x0004B3DB bits `0x20`/`0x40`/`0x80` | Map-visited Gunslinger 1F `02DD` / 2F `02DE` / Command Room `02DF`; sticky, no return | MQ 125/127/137 snapshots 2026-12-28 — same pattern as `0x04` `02DA` / `0x08` `02DB` |
+| 0x0004B370 (value) | Chapter 8 counter `0x26`→`0x2D`. Galacticmon start sets `0x2B`; completion candidate is `0x2D` after credits (`after-140-c`/`d`). No `0x4B3xx` win bit for step 140 | MQ 140 snapshots 2026-12-28 — not integrated |
+| 0x0004B40C | Toggles on map / battle transitions in chapter 8 snaps; not a quest flag | MQ 117–140 snapshots 2026-12-28 — discard |
+| 0x000C965C | Enemy definition table (stride `0x46`); attrs match live combatants for memoryIds 236/245/251/382/432/439–442/466/467 | chapter 8 battle snaps 2026-12-28 — investigation only. `0x0B02BC` was a false positive |
 
 ## DRI agents
 
