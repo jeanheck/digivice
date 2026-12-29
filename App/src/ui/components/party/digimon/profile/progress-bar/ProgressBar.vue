@@ -7,6 +7,7 @@ defineProps<{
   transitionDurationClass: string;
   fillExtraClass?: string;
   trackExtraClass?: string;
+  label?: string;
 }>();
 
 const emit = defineEmits<{
@@ -33,7 +34,7 @@ const emit = defineEmits<{
     <span
       class="relative z-10 text-[12px] font-bold font-chakra-petch text-white text-outline-black px-1 tracking-wider"
     >
-      {{ `${currentValue} / ${maxValue}` }}
+      {{ label ?? `${currentValue} / ${maxValue}` }}
     </span>
   </div>
 </template>

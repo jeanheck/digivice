@@ -9,6 +9,7 @@
     "allDigimon": "All Digimon",
     "lv": "Lv",
     "experience": "Experience",
+    "maxLevel": "Max level",
     "hp": "HP",
     "status": {
       "healthy": "Healthy",

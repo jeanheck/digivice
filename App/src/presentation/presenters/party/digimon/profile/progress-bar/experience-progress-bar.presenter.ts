@@ -3,6 +3,7 @@ import type { ExperienceProgressBarViewModel } from "@/presentation/viewmodels/p
 
 export class ExperienceProgressBarPresenter {
   private static readonly MaxLevel = 99;
+  private static readonly MaxLevelLabelKey = "digimon.maxLevel";
 
   public static getCalculatedExperienceValues(
     digimonId: number,
@@ -11,8 +12,10 @@ export class ExperienceProgressBarPresenter {
   ): ExperienceProgressBarViewModel {
     if (level === this.MaxLevel) {
       return {
+        currentValue: 0,
         maxValue: 0,
         percentage: 100,
+        labelKey: this.MaxLevelLabelKey,
       };
     }
 
@@ -29,8 +32,10 @@ export class ExperienceProgressBarPresenter {
     const progressInThisLevel = experience - requiredExperienceForCurrentLevel;
 
     return {
-      maxValue: requiredExperienceForNextLevel,
+      currentValue: progressInThisLevel,
+      maxValue: totalRequiredInThisLevel,
       percentage: Math.calculatePercentage(progressInThisLevel, totalRequiredInThisLevel),
+      labelKey: null,
     };
   }
 }
