@@ -17,6 +17,11 @@ export interface AuctionsAddressesRaw {
   sniperGoggle: AuctionAddressesRaw;
   divineCrown: AuctionAddressesRaw;
   braveHelmet: AuctionAddressesRaw;
+  roninHelmet: AuctionAddressesRaw;
+  yinYangSuit: AuctionAddressesRaw;
+  roninArmor: AuctionAddressesRaw;
+  wildSuit: AuctionAddressesRaw;
+  braveArmor: AuctionAddressesRaw;
 }
 
 export interface AuctionAddresses {
@@ -36,4 +41,9 @@ export interface AuctionsAddresses {
   sniperGoggle: AuctionAddresses;
   divineCrown: AuctionAddresses;
   braveHelmet: AuctionAddresses;
+  roninHelmet: AuctionAddresses;
+  yinYangSuit: AuctionAddresses;
+  roninArmor: AuctionAddresses;
+  wildSuit: AuctionAddresses;
+  braveArmor: AuctionAddresses;
 }

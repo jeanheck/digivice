@@ -108,5 +108,55 @@
     },
     "bid": 8700,
     "resale": 11000
+  },
+  {
+    "id": "roninHelmet",
+    "equipmentId": "243",
+    "mainQuestAvailabilityWindow": {
+      "starts": 105,
+      "ends": 106
+    },
+    "bid": 8700,
+    "resale": 0
+  },
+  {
+    "id": "yinYangSuit",
+    "equipmentId": "257",
+    "mainQuestAvailabilityWindow": {
+      "starts": 107,
+      "ends": 108
+    },
+    "bid": 11500,
+    "resale": 0
+  },
+  {
+    "id": "roninArmor",
+    "equipmentId": "269",
+    "mainQuestAvailabilityWindow": {
+      "starts": 108,
+      "ends": 114
+    },
+    "bid": 17500,
+    "resale": 0
+  },
+  {
+    "id": "wildSuit",
+    "equipmentId": "258",
+    "mainQuestAvailabilityWindow": {
+      "starts": 116,
+      "ends": 120
+    },
+    "bid": 24000,
+    "resale": 0
+  },
+  {
+    "id": "braveArmor",
+    "equipmentId": "271",
+    "mainQuestAvailabilityWindow": {
+      "starts": 121,
+      "ends": 122
+    },
+    "bid": 32000,
+    "resale": 0
   }
 ]

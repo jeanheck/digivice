@@ -22,6 +22,11 @@ const SyntheticAddresses: AuctionsAddresses = {
   sniperGoggle: { address: SecondByteAddress, bitMask: 0x01 },
   divineCrown: { address: SecondByteAddress, bitMask: 0x02 },
   braveHelmet: { address: SecondByteAddress, bitMask: 0x04 },
+  roninHelmet: { address: SecondByteAddress, bitMask: 0x08 },
+  yinYangSuit: { address: SecondByteAddress, bitMask: 0x10 },
+  roninArmor: { address: SecondByteAddress, bitMask: 0x20 },
+  wildSuit: { address: SecondByteAddress, bitMask: 0x40 },
+  braveArmor: { address: SecondByteAddress, bitMask: 0x80 },
 };
 
 function createSnapshot(firstByteValue: number, secondByteValue: number): MemorySnapshot {
@@ -36,7 +41,7 @@ function createSnapshot(firstByteValue: number, secondByteValue: number): Memory
 describe("AuctionsReader", () => {
   describe("read", () => {
     it("should map all auction flags from both bytes", () => {
-      const resource = AuctionsReader.read(createSnapshot(0x65, 0x05), SyntheticAddresses);
+      const resource = AuctionsReader.read(createSnapshot(0x65, 0x8d), SyntheticAddresses);
 
       expect(resource).toEqual({
         divineBarrier: 0x01,
@@ -50,6 +55,11 @@ describe("AuctionsReader", () => {
         sniperGoggle: 0x01,
         divineCrown: 0x00,
         braveHelmet: 0x04,
+        roninHelmet: 0x08,
+        yinYangSuit: 0x00,
+        roninArmor: 0x00,
+        wildSuit: 0x00,
+        braveArmor: 0x80,
       });
     });
 
@@ -59,15 +69,9 @@ describe("AuctionsReader", () => {
       expect(Object.values(resource).every((value) => value === 0)).toBe(true);
     });
 
-    it("should ignore bits outside the auction masks", () => {
-      const resource = AuctionsReader.read(createSnapshot(0x00, 0xf8), SyntheticAddresses);
-
-      expect(Object.values(resource).every((value) => value === 0)).toBe(true);
-    });
-
     it("should map the auctions resource when the addresses come from the real definitions", () => {
       const resource = AuctionsReader.read(
-        createSnapshot(0x83, 0x02),
+        createSnapshot(0x83, 0x52),
         AddressesRepository.getAuctionsAddresses(),
       );
 
@@ -83,6 +87,11 @@ describe("AuctionsReader", () => {
         sniperGoggle: 0x00,
         divineCrown: 0x02,
         braveHelmet: 0x00,
+        roninHelmet: 0x00,
+        yinYangSuit: 0x10,
+        roninArmor: 0x00,
+        wildSuit: 0x40,
+        braveArmor: 0x00,
       });
     });
 

@@ -16,6 +16,11 @@ describe("AuctionsAssembler", () => {
         sniperGoggle: 0x01,
         divineCrown: 0x00,
         braveHelmet: 0x04,
+        roninHelmet: 0x08,
+        yinYangSuit: 0x00,
+        roninArmor: 0x20,
+        wildSuit: 0x00,
+        braveArmor: 0x80,
       });
 
       expect(auctions).toEqual({
@@ -30,6 +35,11 @@ describe("AuctionsAssembler", () => {
         sniperGoggle: true,
         divineCrown: false,
         braveHelmet: true,
+        roninHelmet: true,
+        yinYangSuit: false,
+        roninArmor: true,
+        wildSuit: false,
+        braveArmor: true,
       });
     });
 
@@ -46,6 +56,11 @@ describe("AuctionsAssembler", () => {
         sniperGoggle: 0,
         divineCrown: 0,
         braveHelmet: 0,
+        roninHelmet: 0,
+        yinYangSuit: 0,
+        roninArmor: 0,
+        wildSuit: 0,
+        braveArmor: 0,
       });
 
       expect(Object.values(auctions).every((consumed) => consumed === false)).toBe(true);

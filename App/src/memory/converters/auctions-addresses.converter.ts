@@ -27,6 +27,11 @@ export class AuctionsAddressesConverter {
       sniperGoggle: AuctionsAddressesConverter.convertAuction(raw.sniperGoggle),
       divineCrown: AuctionsAddressesConverter.convertAuction(raw.divineCrown),
       braveHelmet: AuctionsAddressesConverter.convertAuction(raw.braveHelmet),
+      roninHelmet: AuctionsAddressesConverter.convertAuction(raw.roninHelmet),
+      yinYangSuit: AuctionsAddressesConverter.convertAuction(raw.yinYangSuit),
+      roninArmor: AuctionsAddressesConverter.convertAuction(raw.roninArmor),
+      wildSuit: AuctionsAddressesConverter.convertAuction(raw.wildSuit),
+      braveArmor: AuctionsAddressesConverter.convertAuction(raw.braveArmor),
     };
   }
 }

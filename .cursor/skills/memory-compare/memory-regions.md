@@ -67,7 +67,7 @@ Definitions root: `App/src/data/memory-addresses/quests/`
 |-----------------|---------|--------|
 | 0x0004B370 | Main quest + auction story window | `quests/main-quest-addresses.json`; Divine Barrier investigation |
 | 0x0004B38A | Auction instance consumed (bits `0x01`–`0x80`) | **integrated** — `auction-addresses.json` (DivineBarrier, HazardShield, SniperShield, DramonShield, YinYangWand, HazardFang, SniperCannon, RoninBlade) |
-| 0x0004B38B | Auction instance consumed (bits `0x01`–`0x04`), continues `0x4B38A` | **integrated** — `auction-addresses.json` (SniperGoggle, DivineCrown, BraveHelmet); `before-buy-*` / `after-buy-*` snapshots |
+| 0x0004B38B | Auction instance consumed (bits `0x01`–`0x80`), continues `0x4B38A` | **integrated** — `auction-addresses.json` (SniperGoggle `0x01`, DivineCrown `0x02`, BraveHelmet `0x04`, RoninHelmet `0x08`, YinYangSuit `0x10`, RoninArmor `0x20`, WildSuit `0x40`, BraveArmor `0x80`); `*-before-buy` / `*-after-buy` 2026-12-29 |
 | 0x0004B38E | Legendary weapons | `quests/legendary-weapons/` — Eternally 0x01, Invincible 0x02, Muramasa 0x04, Super Nova 0x08, Punishment 0x10 |
 | 0x0004B3B6 – 0x0004B3FF | Main quest steps | `quests/main-quest-addresses.json` |
 | 0x0004B3DF bit `0x20` | Genji tutorial digimon battle done (suspected) | genji-before/after-first; MQ step 44 uses same byte `0x10` |
@@ -156,6 +156,7 @@ Snapshots: `Tools/MemoryScanner/Snapshots/investigation_agumon/`,
 | 0x0004858F – 0x000486FF | Consumable/equipment **quantity** table (1 byte per item ID) | GameFAQs item guide; TNT Ball compare investigation |
 | 0x000485BE | TNT Ball quantity (item Val. `0x005A`) | GameFAQs `dmw3.i05`; snapshots `99-tnt-ball` / `98-tnt-ball` |
 | 0x00048EC9 | Divine Barrier — current possession | Divine Barrier investigation (clears on sell) |
+| 0x00048EA3 / 0x00048EB1 / 0x00048EBD / 0x00048EB2 / 0x00048EBF | Auction equipment possession `0→1` (Ronin Helmet / Yin Yang Suit / Ronin Armor / Wild Suit / Brave Armor) | `*-before-buy` / `*-after-buy` 2026-12-29 — possession, not the consumed-instance flag (`0x4B38B`) |
 | 0x00048DD2 | Guilmon DNA — important item (permanent after obtain) | DriAgents/Guilmon investigation |
 | 0x00048DB6 | Agumon DNA — important item (permanent after obtain) | DriAgents/Agumon investigation |
 | 0x00048DC3 | Kotemon DNA — important item (permanent after obtain) | DriAgents/Kotemon investigation |

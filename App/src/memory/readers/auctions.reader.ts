@@ -20,6 +20,11 @@ export class AuctionsReader {
       sniperGoggle: AuctionsReader.readAuction(snapshot, addresses.sniperGoggle),
       divineCrown: AuctionsReader.readAuction(snapshot, addresses.divineCrown),
       braveHelmet: AuctionsReader.readAuction(snapshot, addresses.braveHelmet),
+      roninHelmet: AuctionsReader.readAuction(snapshot, addresses.roninHelmet),
+      yinYangSuit: AuctionsReader.readAuction(snapshot, addresses.yinYangSuit),
+      roninArmor: AuctionsReader.readAuction(snapshot, addresses.roninArmor),
+      wildSuit: AuctionsReader.readAuction(snapshot, addresses.wildSuit),
+      braveArmor: AuctionsReader.readAuction(snapshot, addresses.braveArmor),
     };
   }
 }

@@ -15,6 +15,11 @@ export class AuctionsAssembler {
       sniperGoggle: resource.sniperGoggle !== 0,
       divineCrown: resource.divineCrown !== 0,
       braveHelmet: resource.braveHelmet !== 0,
+      roninHelmet: resource.roninHelmet !== 0,
+      yinYangSuit: resource.yinYangSuit !== 0,
+      roninArmor: resource.roninArmor !== 0,
+      wildSuit: resource.wildSuit !== 0,
+      braveArmor: resource.braveArmor !== 0,
     };
   }
 }

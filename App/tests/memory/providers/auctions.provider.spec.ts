@@ -23,12 +23,17 @@ describe("AuctionsProvider", () => {
         sniperGoggle: false,
         divineCrown: false,
         braveHelmet: false,
+        roninHelmet: false,
+        yinYangSuit: false,
+        roninArmor: false,
+        wildSuit: false,
+        braveArmor: false,
       });
     });
 
     it("should read the real auctions addresses when the snapshot is synthetic", () => {
       const snapshot = new MemorySnapshot(
-        new FakeSnapshotBuilder().writeByte(0x0004b38a, 0xff).writeByte(0x0004b38b, 0x07).build(),
+        new FakeSnapshotBuilder().writeByte(0x0004b38a, 0xff).writeByte(0x0004b38b, 0xff).build(),
       );
 
       const auctions = AuctionsProvider.get(snapshot);

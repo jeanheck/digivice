@@ -10,4 +10,9 @@ export interface Auctions {
   sniperGoggle: boolean;
   divineCrown: boolean;
   braveHelmet: boolean;
+  roninHelmet: boolean;
+  yinYangSuit: boolean;
+  roninArmor: boolean;
+  wildSuit: boolean;
+  braveArmor: boolean;
 }

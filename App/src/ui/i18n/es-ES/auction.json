@@ -38,7 +38,12 @@
       "roninBlade": "atravieses el Laberinto Bug hasta el servidor de Amaterasu (paso 92) o participes en la subasta",
       "sniperGoggle": "preguntes al Líder de Zhu Que por el Digi-Huevo del Conocimiento (paso 96) o participes en la subasta",
       "divineCrown": "derrotes al Líder de Genbu en Genbu City (paso 98) o participes en la subasta",
-      "braveHelmet": "hables con el Operador en la Emergency Room para volver al mundo real (paso 102) o participes en la subasta"
+      "braveHelmet": "hables con el Operador en la Emergency Room para volver al mundo real (paso 102) o participes en la subasta",
+      "roninHelmet": "",
+      "yinYangSuit": "",
+      "roninArmor": "",
+      "wildSuit": "",
+      "braveArmor": ""
     }
   }
 }

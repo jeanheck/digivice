@@ -10,4 +10,9 @@ export interface AuctionsResource {
   sniperGoggle: number;
   divineCrown: number;
   braveHelmet: number;
+  roninHelmet: number;
+  yinYangSuit: number;
+  roninArmor: number;
+  wildSuit: number;
+  braveArmor: number;
 }

@@ -42,5 +42,25 @@
   "braveHelmet": {
     "address": "0x0004B38B",
     "bitMask": "0x04"
+  },
+  "roninHelmet": {
+    "address": "0x0004B38B",
+    "bitMask": "0x08"
+  },
+  "yinYangSuit": {
+    "address": "0x0004B38B",
+    "bitMask": "0x10"
+  },
+  "roninArmor": {
+    "address": "0x0004B38B",
+    "bitMask": "0x20"
+  },
+  "wildSuit": {
+    "address": "0x0004B38B",
+    "bitMask": "0x40"
+  },
+  "braveArmor": {
+    "address": "0x0004B38B",
+    "bitMask": "0x80"
   }
 }
