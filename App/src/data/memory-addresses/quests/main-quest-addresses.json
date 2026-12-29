@@ -586,6 +586,126 @@
       "number": 116,
       "address": "0x0004B3EA",
       "bitMasks": ["0x80"]
+    },
+    {
+      "number": 117,
+      "address": "0x0004B3AC",
+      "bitMasks": ["0x02"]
+    },
+    {
+      "number": 118,
+      "address": "0x0004B3AC",
+      "bitMasks": ["0x02"]
+    },
+    {
+      "number": 119,
+      "address": "0x0004B3AD",
+      "bitMasks": ["0x04"]
+    },
+    {
+      "number": 120,
+      "address": "0x0004B3EB",
+      "bitMasks": ["0x02"]
+    },
+    {
+      "number": 121,
+      "address": "0x0004B3EB",
+      "bitMasks": ["0x02"]
+    },
+    {
+      "number": 122,
+      "address": "0x0004B3EB",
+      "bitMasks": ["0x04"]
+    },
+    {
+      "number": 123,
+      "address": "0x0004B3EB",
+      "bitMasks": ["0x04"]
+    },
+    {
+      "number": 124,
+      "address": "0x0004B3EB",
+      "bitMasks": ["0x10"]
+    },
+    {
+      "number": 125,
+      "address": "0x0004B3DB",
+      "bitMasks": ["0x20"]
+    },
+    {
+      "number": 126,
+      "address": "0x0004B3EB",
+      "bitMasks": ["0x20"]
+    },
+    {
+      "number": 127,
+      "address": "0x0004B3DB",
+      "bitMasks": ["0x40"]
+    },
+    {
+      "number": 128,
+      "address": "0x0004B3EC",
+      "bitMasks": ["0x01"]
+    },
+    {
+      "number": 129,
+      "address": "0x0004B3EB",
+      "bitMasks": ["0x40"]
+    },
+    {
+      "number": 130,
+      "address": "0x0004B3EB",
+      "bitMasks": ["0x40"]
+    },
+    {
+      "number": 131,
+      "address": "0x0004B3EC",
+      "bitMasks": ["0x02"]
+    },
+    {
+      "number": 132,
+      "address": "0x0004B3EC",
+      "bitMasks": ["0x02"]
+    },
+    {
+      "number": 133,
+      "address": "0x0004B3EB",
+      "bitMasks": ["0x80"]
+    },
+    {
+      "number": 134,
+      "address": "0x0004B3EB",
+      "bitMasks": ["0x80"]
+    },
+    {
+      "number": 135,
+      "address": "0x0004B3EC",
+      "bitMasks": ["0x08"]
+    },
+    {
+      "number": 136,
+      "address": "0x0004B3EC",
+      "bitMasks": ["0x08"]
+    },
+    {
+      "number": 137,
+      "address": "0x0004B3DB",
+      "bitMasks": ["0x80"]
+    },
+    {
+      "number": 138,
+      "address": "0x0004B3EC",
+      "bitMasks": ["0x10"]
+    },
+    {
+      "number": 139,
+      "address": "0x0004B3EC",
+      "bitMasks": ["0x20"]
+    },
+    {
+      "number": 140,
+      "address": "0x0004B370",
+      "bitMasks": ["0x01", "0x04", "0x08", "0x20"]
     }
   ]
 }

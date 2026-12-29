@@ -230,7 +230,7 @@ live `0x42B6C` reads.
 
 ## Chapter 8 encounters (suspected, 2026-12-28)
 
-Snaps in `Tools/MemoryScanner/Snapshots/`. Groups not yet in `enemy.json` / `npc.json`. Full notes: [main-quest-chapter-8-investigation.md](../../../docs/investigations/main-quest-chapter-8-investigation.md).
+Snaps in `Tools/MemoryScanner/Snapshots/`. Wiki rows added 2026-12-29: wilds `177`/`172` on `02DD`, metal soldiers in `npc.json`, Lord MegaDeath / Galacticmon enemies `728`–`733`. Full notes: [main-quest-chapter-8-investigation.md](../../../docs/investigations/main-quest-chapter-8-investigation.md).
 
 | Dump | groupId | memoryIds | Notes |
 |------|---------|-----------|-------|

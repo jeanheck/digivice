@@ -4542,15 +4542,116 @@
   },
   "02DD": {
     "imageName": "Gunslinger 1F",
-    "theme": "undefined"
+    "theme": "undefined",
+    "innerLocation": [
+      {
+        "location": "0288",
+        "coordinates": {
+          "x": 50,
+          "y": 50
+        }
+      }
+    ],
+    "enemies": {
+      "walking": [
+        "177",
+        "172"
+      ],
+      "boss": [
+        {
+          "id": "222",
+          "coordinates": {
+            "x": 88,
+            "y": 16.5
+          },
+          "labelPlacement": "below",
+          "moment": {
+            "quest": "mainQuest",
+            "starts": 128,
+            "ends": 130
+          }
+        }
+      ]
+    }
   },
   "02DE": {
     "imageName": "Gunslinger 2F",
-    "theme": "undefined"
+    "theme": "undefined",
+    "innerLocation": [
+      {
+        "location": "02DD",
+        "coordinates": {
+          "x": 50,
+          "y": 50
+        }
+      }
+    ],
+    "enemies": {
+      "boss": [
+        {
+          "id": "181",
+          "coordinates": {
+            "x": 38.1,
+            "y": 28.1
+          },
+          "labelPlacement": "below",
+          "moment": {
+            "quest": "mainQuest",
+            "starts": 134,
+            "ends": 136
+          }
+        }
+      ]
+    },
+    "npcs": [
+      {
+        "id": "gunslingerMetalSoldier1",
+        "coordinates": {
+          "x": 33.6,
+          "y": 70.8
+        },
+        "labelPlacement": "below"
+      },
+      {
+        "id": "gunslingerMetalSoldier2",
+        "coordinates": {
+          "x": 96,
+          "y": 25.1
+        },
+        "labelPlacement": "below"
+      }
+    ]
   },
   "02DF": {
     "imageName": "Command Room",
-    "theme": "undefined"
+    "theme": "undefined",
+    "innerLocation": [
+      {
+        "location": "02DE",
+        "coordinates": {
+          "x": 50,
+          "y": 50
+        }
+      }
+    ],
+    "npcs": [
+      {
+        "id": "lordMegaDeath",
+        "coordinates": {
+          "x": 63.2,
+          "y": 43
+        },
+        "labelPlacement": "below"
+      },
+      {
+        "id": "galacticmon",
+        "coordinates": {
+          "x": 63.2,
+          "y": 43
+        },
+        "labelPlacement": "below"
+      }
+    ]
   },
   "029F": {
     "imageName": "Gale Tower Amaterasu",

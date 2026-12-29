@@ -1336,5 +1336,101 @@
     "exp": 503,
     "dvexp": 50,
     "bit": 1000
+  },
+  "gunslingerMetalSoldier1": {
+    "type": "npc",
+    "locationId": "02DE",
+    "imageName": "Soldier",
+    "mainQuestAvailabilityWindow": {
+      "starts": 127,
+      "ends": 128
+    },
+    "party": [
+      {
+        "enemyId": 172,
+        "groupId": 194
+      },
+      {
+        "enemyId": 178,
+        "groupId": 194
+      }
+    ],
+    "exp": 558,
+    "dvexp": 56,
+    "bit": 1080
+  },
+  "gunslingerMetalSoldier2": {
+    "type": "npc",
+    "locationId": "02DE",
+    "imageName": "Soldier",
+    "mainQuestAvailabilityWindow": {
+      "starts": 130,
+      "ends": 132
+    },
+    "party": [
+      {
+        "enemyId": 172,
+        "groupId": 194
+      },
+      {
+        "enemyId": 178,
+        "groupId": 194
+      }
+    ],
+    "exp": 558,
+    "dvexp": 56,
+    "bit": 1080
+  },
+  "lordMegaDeath": {
+    "type": "npc",
+    "locationId": "02DF",
+    "imageName": null,
+    "mainQuestAvailabilityWindow": {
+      "starts": 137,
+      "ends": 138
+    },
+    "party": [
+      {
+        "enemyId": 728,
+        "groupId": 33
+      },
+      {
+        "enemyId": 729,
+        "groupId": 33
+      },
+      {
+        "enemyId": 730,
+        "groupId": 33
+      }
+    ],
+    "exp": 1700,
+    "dvexp": 57,
+    "bit": 3000
+  },
+  "galacticmon": {
+    "type": "npc",
+    "locationId": "02DF",
+    "imageName": null,
+    "mainQuestAvailabilityWindow": {
+      "starts": 139,
+      "ends": 140
+    },
+    "party": [
+      {
+        "enemyId": 731,
+        "groupId": 324
+      },
+      {
+        "enemyId": 732,
+        "groupId": 324
+      },
+      {
+        "enemyId": 733,
+        "groupId": 324
+      }
+    ],
+    "exp": 0,
+    "dvexp": 0,
+    "bit": 0
   }
 }

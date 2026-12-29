@@ -23,6 +23,9 @@
       },
       "7": {
         "name": "Stop Destromon!"
+      },
+      "8": {
+        "name": "Saving the world!"
       }
     },
     "steps": {
@@ -492,6 +495,102 @@
       "116": {
         "description": "Defeat the MAGAMI President to stop Destromon",
         "locationTarget": "MAGAMI President"
+      },
+      "117": {
+        "description": "Talk to someone in Amaterasu City",
+        "locationTarget": "Amaterasu City"
+      },
+      "118": {
+        "description": "Go to Qing Long Tower",
+        "locationTarget": "Qing Long Tower"
+      },
+      "119": {
+        "description": "Go to Gale Tower",
+        "locationTarget": "Gale Tower"
+      },
+      "120": {
+        "description": "Enter the Login Room",
+        "locationTarget": "Login Room"
+      },
+      "121": {
+        "description": "Enter the Master Room",
+        "locationTarget": "Master Room"
+      },
+      "122": {
+        "description": "Enter A.o.A Headquarters",
+        "locationTarget": "A.o.A Headquarters"
+      },
+      "123": {
+        "description": "Go to Amaterasu Bridge",
+        "locationTarget": "Amaterasu Bridge"
+      },
+      "124": {
+        "description": "Talk to the person in charge at A.o.A Headquarters",
+        "locationTarget": "A.o.A Headquarters"
+      },
+      "125": {
+        "description": "Enter Gunslinger 1F",
+        "locationTarget": "Gunslinger 1F"
+      },
+      "126": {
+        "description": "Advance through Gunslinger 1F",
+        "locationTarget": "Gunslinger 1F"
+      },
+      "127": {
+        "description": "Go up to Gunslinger 2F",
+        "locationTarget": "Gunslinger 2F"
+      },
+      "128": {
+        "description": "Defeat the Metal Soldier on Gunslinger 2F",
+        "locationTarget": "Metal Soldier"
+      },
+      "129": {
+        "description": "Return to Gunslinger 1F",
+        "locationTarget": "Gunslinger 1F"
+      },
+      "130": {
+        "description": "Defeat MetalSeadramon on Gunslinger 1F",
+        "locationTarget": "MetalSeadramon"
+      },
+      "131": {
+        "description": "Go up to Gunslinger 2F again",
+        "locationTarget": "Gunslinger 2F"
+      },
+      "132": {
+        "description": "Defeat the second Metal Soldier on Gunslinger 2F",
+        "locationTarget": "Metal Soldier"
+      },
+      "133": {
+        "description": "Return to Gunslinger 1F",
+        "locationTarget": "Gunslinger 1F"
+      },
+      "134": {
+        "description": "Advance through Gunslinger 1F",
+        "locationTarget": "Gunslinger 1F"
+      },
+      "135": {
+        "description": "Go up to Gunslinger 2F",
+        "locationTarget": "Gunslinger 2F"
+      },
+      "136": {
+        "description": "Defeat Armageddemon on Gunslinger 2F",
+        "locationTarget": "Armageddemon"
+      },
+      "137": {
+        "description": "Enter the Command Room",
+        "locationTarget": "Command Room"
+      },
+      "138": {
+        "description": "Defeat Lord MegaDeath",
+        "locationTarget": "Lord MegaDeath"
+      },
+      "139": {
+        "description": "Continue in the Command Room",
+        "locationTarget": "Command Room"
+      },
+      "140": {
+        "description": "Defeat Galacticmon",
+        "locationTarget": "Galacticmon"
       }
     }
   }

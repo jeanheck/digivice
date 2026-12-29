@@ -4,7 +4,7 @@ Domain: quest
 Item/Event: main quest steps 117–140, plus wild / NPC / boss battles on the same path
 Location: Amaterasu City → towers → Asuka Admin → Gunslinger → Command Room → ending
 
-Not integrated. Chapter name is product text only.
+Integrated 2026-12-29 as chapter 8. Steps without their own flag reuse the next flagged step.
 
 ## Gameplay context
 
@@ -126,5 +126,5 @@ Maps `02DD` / `02DE` / `02DF` exist in `map.json` with `theme: undefined` and no
 ## Status
 
 - [x] Confirmed from snapshots 2026-12-28
-- [ ] Integrated in Definitions JSON
+- [x] Integrated in Definitions JSON
 - [x] Retrofed to memory-regions.md / patterns/*.md

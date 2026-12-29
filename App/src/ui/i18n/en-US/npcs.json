@@ -173,6 +173,18 @@
     },
     "adminFloor2OptionalSoldier2": {
       "name": "4º Soldier"
+    },
+    "gunslingerMetalSoldier1": {
+      "name": "1º Metal Soldier"
+    },
+    "gunslingerMetalSoldier2": {
+      "name": "2º Metal Soldier"
+    },
+    "lordMegaDeath": {
+      "name": "Lord MegaDeath"
+    },
+    "galacticmon": {
+      "name": "Galacticmon"
     }
   }
 }
