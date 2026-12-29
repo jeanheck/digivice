@@ -180,11 +180,11 @@ Full evidence, snapshot matrix, Makisha notes, next steps:
 
 | Bit | Map |
 |-----|-----|
-| `0x20` | Gunslinger 1F `02DD` (MQ 125) |
-| `0x40` | Gunslinger 2F `02DE` (MQ 127) |
-| `0x80` | Command Room `02DF` (MQ 137) |
+| `0x20` | Gunslinger 1F `02DD` (MQ 123) |
+| `0x40` | Gunslinger 2F `02DE` (MQ 125) |
+| `0x80` | Command Room `02DF` (MQ 135) |
 
-Same byte already uses `0x04` `02DA` and `0x08` `02DB`. Later floor walks between `02DD` and `02DE` do not set new bits. Evidence: MQ 125–137 snapshots. **Integrated** 2026-12-29 as MQ 125 / 127 / 137. [main-quest-chapter-8-investigation.md](../../../docs/investigations/main-quest-chapter-8-investigation.md).
+Same byte already uses `0x04` `02DA` and `0x08` `02DB`. Later floor walks between `02DD` and `02DE` do not set new bits. Evidence: MQ 123–135 snapshots. **Integrated** 2026-12-29 as MQ 123 / 125 / 135. [main-quest-chapter-8-investigation.md](../../../docs/investigations/main-quest-chapter-8-investigation.md).
 
 ---
 

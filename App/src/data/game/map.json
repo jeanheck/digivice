@@ -4567,8 +4567,8 @@
           "labelPlacement": "below",
           "moment": {
             "quest": "mainQuest",
-            "starts": 128,
-            "ends": 130
+            "starts": 126,
+            "ends": 128
           }
         }
       ]
@@ -4597,8 +4597,8 @@
           "labelPlacement": "below",
           "moment": {
             "quest": "mainQuest",
-            "starts": 134,
-            "ends": 136
+            "starts": 132,
+            "ends": 134
           }
         }
       ]

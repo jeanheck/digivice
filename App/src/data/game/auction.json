@@ -144,7 +144,7 @@
     "equipmentId": "258",
     "mainQuestAvailabilityWindow": {
       "starts": 116,
-      "ends": 120
+      "ends": 119
     },
     "bid": 24000,
     "resale": 0
@@ -153,8 +153,8 @@
     "id": "braveArmor",
     "equipmentId": "271",
     "mainQuestAvailabilityWindow": {
-      "starts": 121,
-      "ends": 122
+      "starts": 119,
+      "ends": 120
     },
     "bid": 32000,
     "resale": 0

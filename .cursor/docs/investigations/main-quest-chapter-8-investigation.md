@@ -1,10 +1,10 @@
-# Main quest 117–140 — chapter 8 (Salvando o mundo!)
+# Main quest 117–138 — chapter 8 (Salvando o mundo!)
 
 Domain: quest
-Item/Event: main quest steps 117–140, plus wild / NPC / boss battles on the same path
-Location: Amaterasu City → towers → Asuka Admin → Gunslinger → Command Room → ending
+Item/Event: main quest steps 117–138, plus wild / NPC / boss battles on the same path
+Location: towers → Asuka Admin → Gunslinger → Command Room → ending
 
-Integrated 2026-12-29 as chapter 8. Steps without their own flag reuse the next flagged step.
+Integrated 2026-12-29 as chapter 8. Steps without their own flag reuse the next flagged step. Former steps 117 (Amaterasu City) and 120 (Login Room) were removed on 2026-12-29: they had no sticky flag. Snapshot filenames still use the original capture numbering (`before/after-{117..140}.bin`).
 
 ## Gameplay context
 
@@ -20,37 +20,35 @@ Suggested JSON (not applied): `App/src/data/memory-addresses/quests/main-quest-a
 
 | Step | Event (from maps / dumps) | MapId | Address | Mask / value | Evidence |
 |------|---------------------------|-------|---------|--------------|----------|
-| 117 | Amaterasu City | `0270` | — | — | only transient `0x48ABC` `0→1` |
-| 118 | Qing Long Tower | `029E` | `0x4B3AC` | `0x02` | `0x3D→0x3F`; byte already holds MQ 37 `0x04` and 46 `0x08` |
-| 119 | Gale Tower | `0231` | `0x4B3AD` | `0x04` | `0xD3→0xD7`; byte already holds MQ 29 `0x10` |
-| 120 | Login Room | `0276` | — | — | only transient `0x48ABC` `0→1` |
-| 121 | Enter Asuka Master Room | `0217`→`0218` | `0x4B3EB` | `0x02` | `0x00→0x02` |
-| 122 | Master Room → A.o.A HQ | `0219` | — | — | map change only; counter `0x26→0x27` happens later, between 122 and 123 |
-| 123 | Go to Amaterasu Bridge | `028C`→`0272` | `0x4B3EB` | `0x04` | `0x02→0x06` |
-| 124 | HQ conversation | `0288` | `0x4B3EB` | `0x10` | after-a (`0287`) and after-b (`0288`) only change MapId; after-c sets `0x06→0x16` and counter `0x27→0x28` |
-| 125 | Enter Gunslinger 1F | `0288`→`02DD` | `0x4B3DB` | `0x20` | `0x1F→0x3F`; map-visited bit, sticky; no return to the previous world |
-| 126 | After VenomMyotismon | `02DD` | `0x4B3EB` | `0x20` | `0x16→0x36`; also `0x4B3BC` `0x04`. Flags set after the reward screen, not during the fight |
-| 127 | Enter Gunslinger 2F | `02DD`→`02DE` | `0x4B3DB` | `0x40` | `0x3F→0x7F`; map-visited |
-| 128 | Metal soldier 1 | `02DE` | `0x4B3EC` | `0x01` | `0x00→0x01`; already set mid-battle |
-| 129 | Back to 1F | `02DE`→`02DD` | — | — | map change only |
-| 130 | MetalSeadramon(Black) | `02DD` | `0x4B3EB` | `0x40` | `0x36→0x76`; also `0x4B3BC` `0x08`. Already set mid-battle |
-| 131 | To 2F | `02DD`→`02DE` | — | — | map change only |
-| 132 | Metal soldier 2 | `02DE` | `0x4B3EC` | `0x02` | `0x01→0x03`; already set mid-battle |
-| 133 | Back to 1F | `02DE`→`02DD` | — | — | map change only |
-| 134 | 1F event | `02DD` | `0x4B3EB` | `0x80` | `0x76→0xF6`; also `0x4B3BC` `0x10` |
-| 135 | To 2F | `02DD`→`02DE` | — | — | map change only; counter `0x28→0x29` between 134 and 135 |
-| 136 | Armageddemon | `02DE` | `0x4B3EC` | `0x08` | `0x07→0x0F`; already set mid-battle. `0x04` set earlier, between 135 and 136 |
-| 137 | Enter Command Room | `02DE`→`02DF` | `0x4B3DB` | `0x80` | `0x7F→0xFF`; map-visited |
-| 138 | Lord MegaDeath | `02DF` | `0x4B3EC` | `0x10` | `0x0F→0x1F`; already set mid-battle |
-| 139 | Command Room follow-up | `02DF` | `0x4B3EC` | `0x20` | set between `after-138` and `before-139` (`0x1F→0x3F`); `before-139` and `after-139` are identical |
-| 140 | Galacticmon / ending | `02DF` | `0x4B370` | value `0x2D` (`0x01`+`0x04`+`0x08`+`0x20`) | no `0x4B3xx` win bit. See step 140 below |
+| 117 | Qing Long Tower | `029E` | `0x4B3AC` | `0x02` | `0x3D→0x3F`; byte already holds MQ 37 `0x04` and 46 `0x08` |
+| 118 | Gale Tower | `0231` | `0x4B3AD` | `0x04` | `0xD3→0xD7`; byte already holds MQ 29 `0x10` |
+| 119 | Enter Asuka Master Room | `0217`→`0218` | `0x4B3EB` | `0x02` | `0x00→0x02` |
+| 120 | Master Room → A.o.A HQ | `0219` | — | — | map change only; counter `0x26→0x27` happens later, between 120 and 121 |
+| 121 | Go to Amaterasu Bridge | `028C`→`0272` | `0x4B3EB` | `0x04` | `0x02→0x06` |
+| 122 | HQ conversation | `0288` | `0x4B3EB` | `0x10` | after-a (`0287`) and after-b (`0288`) only change MapId; after-c sets `0x06→0x16` and counter `0x27→0x28` |
+| 123 | Enter Gunslinger 1F | `0288`→`02DD` | `0x4B3DB` | `0x20` | `0x1F→0x3F`; map-visited bit, sticky; no return to the previous world |
+| 124 | After VenomMyotismon | `02DD` | `0x4B3EB` | `0x20` | `0x16→0x36`; also `0x4B3BC` `0x04`. Flags set after the reward screen, not during the fight |
+| 125 | Enter Gunslinger 2F | `02DD`→`02DE` | `0x4B3DB` | `0x40` | `0x3F→0x7F`; map-visited |
+| 126 | Metal soldier 1 | `02DE` | `0x4B3EC` | `0x01` | `0x00→0x01`; already set mid-battle |
+| 127 | Back to 1F | `02DE`→`02DD` | — | — | map change only |
+| 128 | MetalSeadramon(Black) | `02DD` | `0x4B3EB` | `0x40` | `0x36→0x76`; also `0x4B3BC` `0x08`. Already set mid-battle |
+| 129 | To 2F | `02DD`→`02DE` | — | — | map change only |
+| 130 | Metal soldier 2 | `02DE` | `0x4B3EC` | `0x02` | `0x01→0x03`; already set mid-battle |
+| 131 | Back to 1F | `02DE`→`02DD` | — | — | map change only |
+| 132 | 1F event | `02DD` | `0x4B3EB` | `0x80` | `0x76→0xF6`; also `0x4B3BC` `0x10` |
+| 133 | To 2F | `02DD`→`02DE` | — | — | map change only; counter `0x28→0x29` between 132 and 133 |
+| 134 | Armageddemon | `02DE` | `0x4B3EC` | `0x08` | `0x07→0x0F`; already set mid-battle. `0x04` set earlier, between 133 and 134 |
+| 135 | Enter Command Room | `02DE`→`02DF` | `0x4B3DB` | `0x80` | `0x7F→0xFF`; map-visited |
+| 136 | Lord MegaDeath | `02DF` | `0x4B3EC` | `0x10` | `0x0F→0x1F`; already set mid-battle |
+| 137 | Command Room follow-up | `02DF` | `0x4B3EC` | `0x20` | set between `after-138` and `before-139` (`0x1F→0x3F`); `before-139` and `after-139` are identical |
+| 138 | Galacticmon / ending | `02DF` | `0x4B370` | value `0x2D` (`0x01`+`0x04`+`0x08`+`0x20`) | no `0x4B3xx` win bit. See step 138 below |
 
 `0x4B3EB` bits `0x01` and `0x08` never set in this path (`after-140-d` = `0xF6`).
 `0x4B3BC` also holds Sun Trophy / rematch step 4 mask `0x80`. Chapter-8 masks `0x04` / `0x08` / `0x10` do not collide with that bit. The same three events also set `0x4B3EB`; prefer `0x4B3EB` if a single flag is enough.
 
 `0x4B3DB` already used as map-visited: `0x04` `02DA`, `0x08` `02DB`. New bits `0x20` / `0x40` / `0x80` follow the same pattern for `02DD` / `02DE` / `02DF`.
 
-### Step 124 afters
+### Step 122 afters
 
 | Snap | Map | Quest flags |
 |------|-----|-------------|
@@ -60,11 +58,11 @@ Suggested JSON (not applied): `App/src/data/memory-addresses/quests/main-quest-a
 
 Use `after-124-c`.
 
-### Step 125
+### Step 123
 
 The only sticky save flag is `0x4B3DB` `0x20`. It behaves like the other Gunslinger / Command Room visit bits. There is no separate story bit. Because the map change cannot be undone, this visit bit can stand in for the step, same idea as MQ 114 using the Master Room enter bit.
 
-### Step 140 afters
+### Step 138 afters
 
 | Snap | Map | Counter | Notes |
 |------|-----|---------|-------|
@@ -74,7 +72,7 @@ The only sticky save flag is `0x4B3DB` `0x20`. It behaves like the other Gunslin
 | `after-140-c` | Login Room `0276` | `0x2D` | first snap with `0x2D` |
 | `after-140-d` | Main Lobby `0273` | `0x2D` | also `0x4B3F7` `0x04→0x24` (map-like, already discarded in chapter 7) |
 
-No sticky win bit in `0x4B3xx`. Encoding `0x2B` is unsafe: bit `0x02` of the counter is set at `0x2B` and clear at `0x2D`, and 140 is currently the last step so cascade cannot hold it. Bit `0x04` alone is also unsafe: set at chapter start (`0x26`/`0x27`), clear later, set again at `0x2D`.
+No sticky win bit in `0x4B3xx`. Encoding `0x2B` is unsafe: bit `0x02` of the counter is set at `0x2B` and clear at `0x2D`, and 138 is currently the last step so cascade cannot hold it. Bit `0x04` alone is also unsafe: set at chapter start (`0x26`/`0x27`), clear later, set again at `0x2D`.
 
 Best current completion marker: `0x4B370` value `0x2D`, after the player is back in Login Room / Main Lobby. `after-140-a` and `after-140-b` would still read incomplete.
 
@@ -100,7 +98,7 @@ Enemy definition table found at `0x0C965C` (stride `0x46`). An earlier hit at `0
 
 Galacticmon phases rewrite slot 0: start body 442 with 466 and 467 in the other slots; cannon snap slot 0 = 466; head snap only slot 0 = 467. Combatant pair can lag one action (cannon snap still showed body attrs; Raijinmon attrs appear in `lord-megadeath-raijinmon-b`).
 
-Lord MegaDeath and metal-soldier flags set on battle start, same pattern as chapter 7 MAGAMI fights. Wild VenomMyotismon does not set the step-126 flags; those set after the reward screen.
+Lord MegaDeath and metal-soldier flags set on battle start, same pattern as chapter 7 MAGAMI fights. Wild VenomMyotismon does not set the step-124 flags; those set after the reward screen.
 
 Maps `02DD` / `02DE` / `02DF` exist in `map.json` with `theme: undefined` and no enemy lists. Groups 135 / 140 / 144 / 185 / 194 / 33 / 324 are not in `npc.json`.
 
@@ -108,23 +106,24 @@ Maps `02DD` / `02DE` / `02DF` exist in `map.json` with `theme: undefined` and no
 
 | Address | Reason |
 |---------|--------|
-| `0x48ABC` | Transient dialog byte on 117 and 120 |
+| `0x48ABC` | Transient dialog byte on former steps 117 (Amaterasu City) and 120 (Login Room); those steps were removed |
 | `0x4B40C` | Toggles on map / battle transitions |
 | `0x4B404`–`0x4B407` | Card-battle id; `0` in battle, `FF` outside. `before-136` was taken while it was `0` |
-| `0x4B370` `0x27` / `0x28` / `0x29` / `0x2B` | Counter beats; later bits toggle. `0x2B` is battle start of 140, not completion |
+| `0x4B370` `0x27` / `0x28` / `0x29` / `0x2B` | Counter beats; later bits toggle. `0x2B` is battle start of 138, not completion |
 | `0x48DDC` / `0x48DDD` / `0x48DF7` | Decrement by 1 after the ending; not flags |
 | `0x4B3F7` `0x20` | Map-like on Main Lobby after the ending |
-| `0x4B3F3` `0x02` | Sets with `0x4B3EC` `0x04` between 135 and 136; secondary |
-| `0x4B3BC` `0x04`/`0x08`/`0x10` | Parallel to `0x4B3EB` on 126 / 130 / 134 |
-| `0x4B3EC` `0x04` | Sets in the `0E09` cutscene gap before Armageddemon, not on the 135 map change |
+| `0x4B3F3` `0x02` | Sets with `0x4B3EC` `0x04` between 133 and 134; secondary |
+| `0x4B3BC` `0x04`/`0x08`/`0x10` | Parallel to `0x4B3EB` on 124 / 128 / 132 |
+| `0x4B3EC` `0x04` | Sets in the `0E09` cutscene gap before Armageddemon, not on the 133 map change |
 
 ## Related (same region)
 
-- `0x4B370`: `0x26` (117–122) → `0x27` (123–124-b) → `0x28` (124-c–134) → `0x29` (135–140 before) → `0x2B` (battle / credits / Corner Street) → `0x2D` (Login Room / Main Lobby). `0x2A` and `0x2C` were not observed.
-- Player tiles (journal markers): 117 `94.5,28.0` `0270`; 118 `60.0,17.9` `029E`; 119 `68.5,47.8` `0231`; 120 `88.4,29.7` `0276`; 124-c / 125 `23.4,45.1` `0288`; 126 `15.1,33.8` `02DD`; 128 after `33.6,70.8` `02DE`; 130 after `88.0,16.5` `02DD`; 132 after `96.0,25.1` `02DE`; 134 `81.2,17.9` `02DD`; 136 after `38.1,28.1` `02DE`; 138–140 `63.2,43.0` `02DF`.
+- `0x4B370`: `0x26` (117–120) → `0x27` (121–122-b) → `0x28` (122-c–132) → `0x29` (133–138 before) → `0x2B` (battle / credits / Corner Street) → `0x2D` (Login Room / Main Lobby). `0x2A` and `0x2C` were not observed.
+- Player tiles (journal markers): 117 `60.0,17.9` `029E`; 118 `68.5,47.8` `0231`; 122-c / 123 `23.4,45.1` `0288`; 124 `15.1,33.8` `02DD`; 126 after `33.6,70.8` `02DE`; 128 after `88.0,16.5` `02DD`; 130 after `96.0,25.1` `02DE`; 132 `81.2,17.9` `02DD`; 134 after `38.1,28.1` `02DE`; 136–138 `63.2,43.0` `02DF`.
 
 ## Status
 
 - [x] Confirmed from snapshots 2026-12-28
 - [x] Integrated in Definitions JSON
 - [x] Retrofed to memory-regions.md / patterns/*.md
+- [x] Removed former steps 117 and 120 (no sticky flag) and renumbered 2026-12-29

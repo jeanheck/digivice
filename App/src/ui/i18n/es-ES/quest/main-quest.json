@@ -497,98 +497,90 @@
         "locationTarget": "Presidente MAGAMI"
       },
       "117": {
-        "description": "Habla con alguien en la Ciudad Amaterasu",
-        "locationTarget": "Ciudad Amaterasu"
-      },
-      "118": {
         "description": "Ve a la Torre Qing Long",
         "locationTarget": "Torre Qing Long"
       },
-      "119": {
+      "118": {
         "description": "Ve a la Torre Gale",
         "locationTarget": "Torre Gale"
       },
-      "120": {
-        "description": "Entra en la Sala de Login",
-        "locationTarget": "Sala de Login"
-      },
-      "121": {
+      "119": {
         "description": "Entra en la Sala Maestra",
         "locationTarget": "Sala Maestra"
       },
-      "122": {
+      "120": {
         "description": "Entra en el Quartel General A.o.A",
         "locationTarget": "Quartel General A.o.A"
       },
-      "123": {
+      "121": {
         "description": "Ve al Puente Amaterasu",
         "locationTarget": "Puente Amaterasu"
       },
-      "124": {
+      "122": {
         "description": "Habla con el responsable en el Quartel General A.o.A",
         "locationTarget": "Quartel General A.o.A"
       },
-      "125": {
+      "123": {
         "description": "Entra en Gunslinger Andar 1",
         "locationTarget": "Gunslinger: Andar 1"
       },
-      "126": {
+      "124": {
         "description": "Avanza en Gunslinger Andar 1",
         "locationTarget": "Gunslinger: Andar 1"
       },
-      "127": {
+      "125": {
         "description": "Sube a Gunslinger Andar 2",
         "locationTarget": "Gunslinger: Andar 2"
       },
-      "128": {
+      "126": {
         "description": "Derrota al Soldado de Metal en Gunslinger Andar 2",
         "locationTarget": "Soldado de Metal"
       },
-      "129": {
+      "127": {
         "description": "Vuelve a Gunslinger Andar 1",
         "locationTarget": "Gunslinger: Andar 1"
       },
-      "130": {
+      "128": {
         "description": "Derrota a MetalSeadramon en Gunslinger Andar 1",
         "locationTarget": "MetalSeadramon"
       },
-      "131": {
+      "129": {
         "description": "Sube de nuevo a Gunslinger Andar 2",
         "locationTarget": "Gunslinger: Andar 2"
       },
-      "132": {
+      "130": {
         "description": "Derrota al segundo Soldado de Metal en Gunslinger Andar 2",
         "locationTarget": "Soldado de Metal"
       },
-      "133": {
+      "131": {
         "description": "Vuelve a Gunslinger Andar 1",
         "locationTarget": "Gunslinger: Andar 1"
       },
-      "134": {
+      "132": {
         "description": "Avanza en Gunslinger Andar 1",
         "locationTarget": "Gunslinger: Andar 1"
       },
-      "135": {
+      "133": {
         "description": "Sube a Gunslinger Andar 2",
         "locationTarget": "Gunslinger: Andar 2"
       },
-      "136": {
+      "134": {
         "description": "Derrota a Armageddemon en Gunslinger Andar 2",
         "locationTarget": "Armageddemon"
       },
-      "137": {
+      "135": {
         "description": "Entra en la Sala de Comando",
         "locationTarget": "Sala de Comando"
       },
-      "138": {
+      "136": {
         "description": "Derrota a Lord MegaDeath",
         "locationTarget": "Lord MegaDeath"
       },
-      "139": {
+      "137": {
         "description": "Continúa en la Sala de Comando",
         "locationTarget": "Sala de Comando"
       },
-      "140": {
+      "138": {
         "description": "Derrota a Galacticmon",
         "locationTarget": "Galacticmon"
       }

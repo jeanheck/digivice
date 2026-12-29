@@ -1342,8 +1342,8 @@
     "locationId": "02DE",
     "imageName": "Soldier",
     "mainQuestAvailabilityWindow": {
-      "starts": 127,
-      "ends": 128
+      "starts": 125,
+      "ends": 126
     },
     "party": [
       {
@@ -1364,8 +1364,8 @@
     "locationId": "02DE",
     "imageName": "Soldier",
     "mainQuestAvailabilityWindow": {
-      "starts": 130,
-      "ends": 132
+      "starts": 128,
+      "ends": 130
     },
     "party": [
       {
@@ -1386,8 +1386,8 @@
     "locationId": "02DF",
     "imageName": null,
     "mainQuestAvailabilityWindow": {
-      "starts": 137,
-      "ends": 138
+      "starts": 135,
+      "ends": 136
     },
     "party": [
       {
@@ -1412,8 +1412,8 @@
     "locationId": "02DF",
     "imageName": null,
     "mainQuestAvailabilityWindow": {
-      "starts": 139,
-      "ends": 140
+      "starts": 137,
+      "ends": 138
     },
     "party": [
       {

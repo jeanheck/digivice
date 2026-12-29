@@ -234,7 +234,7 @@ Snaps in `Tools/MemoryScanner/Snapshots/`. Wiki rows added 2026-12-29: wilds `17
 
 | Dump | groupId | memoryIds | Notes |
 |------|---------|-----------|-------|
-| VenomMyotismon wild `02DD` | 140 | 236 | matches wild enemy 177; win rewards before MQ 126 |
+| VenomMyotismon wild `02DD` | 140 | 236 | matches wild enemy 177; win rewards before MQ 124 |
 | Infermon wild `02DD` | 135 | 245 | matches wild 172; snap left with PreviousMapId `0600` and no rewards |
 | Metal soldier ×2 `02DE` | 194 | 245 + 251 | Infermon + Apokarimon; MQ bits `0x4B3EC` `0x01` / `0x02` set on start |
 | MetalSeadramon(Black) `02DD` | 185 | 432 | matches enemy 222/723, not wild MetalSeadramon 160; no rewards in the after snap |

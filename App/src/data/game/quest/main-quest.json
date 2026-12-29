@@ -40,7 +40,7 @@
     {
       "number": 8,
       "starts": 117,
-      "ends": 140
+      "ends": 138
     }
   ],
   "steps": {
@@ -1086,14 +1086,6 @@
       "requisites": []
     },
     "117": {
-      "location": "0270",
-      "coordinates": {
-        "x": 94.5,
-        "y": 28
-      },
-      "requisites": []
-    },
-    "118": {
       "location": "029E",
       "coordinates": {
         "x": 60,
@@ -1101,7 +1093,7 @@
       },
       "requisites": []
     },
-    "119": {
+    "118": {
       "location": "0231",
       "coordinates": {
         "x": 68.5,
@@ -1109,15 +1101,7 @@
       },
       "requisites": []
     },
-    "120": {
-      "location": "0276",
-      "coordinates": {
-        "x": 88.4,
-        "y": 29.7
-      },
-      "requisites": []
-    },
-    "121": {
+    "119": {
       "location": "0218",
       "coordinates": {
         "x": 107.8,
@@ -1125,7 +1109,7 @@
       },
       "requisites": []
     },
-    "122": {
+    "120": {
       "location": "0219",
       "coordinates": {
         "x": 39.2,
@@ -1133,7 +1117,7 @@
       },
       "requisites": []
     },
-    "123": {
+    "121": {
       "location": "028C",
       "coordinates": {
         "x": 88.1,
@@ -1141,7 +1125,7 @@
       },
       "requisites": []
     },
-    "124": {
+    "122": {
       "location": "0288",
       "coordinates": {
         "x": 23.4,
@@ -1149,7 +1133,7 @@
       },
       "requisites": []
     },
-    "125": {
+    "123": {
       "location": "02DD",
       "coordinates": {
         "x": 29.1,
@@ -1157,7 +1141,7 @@
       },
       "requisites": []
     },
-    "126": {
+    "124": {
       "location": "02DD",
       "coordinates": {
         "x": 15.1,
@@ -1165,7 +1149,7 @@
       },
       "requisites": []
     },
-    "127": {
+    "125": {
       "location": "02DE",
       "coordinates": {
         "x": 126.4,
@@ -1173,7 +1157,7 @@
       },
       "requisites": []
     },
-    "128": {
+    "126": {
       "location": "02DE",
       "coordinates": {
         "x": 33.6,
@@ -1181,7 +1165,7 @@
       },
       "requisites": []
     },
-    "129": {
+    "127": {
       "location": "02DD",
       "coordinates": {
         "x": 18.8,
@@ -1189,7 +1173,7 @@
       },
       "requisites": []
     },
-    "130": {
+    "128": {
       "location": "02DD",
       "coordinates": {
         "x": 88,
@@ -1197,7 +1181,7 @@
       },
       "requisites": []
     },
-    "131": {
+    "129": {
       "location": "02DE",
       "coordinates": {
         "x": 68.8,
@@ -1205,7 +1189,7 @@
       },
       "requisites": []
     },
-    "132": {
+    "130": {
       "location": "02DE",
       "coordinates": {
         "x": 96,
@@ -1213,23 +1197,23 @@
       },
       "requisites": []
     },
+    "131": {
+      "location": "02DD",
+      "coordinates": {
+        "x": 81.2,
+        "y": 17.9
+      },
+      "requisites": []
+    },
+    "132": {
+      "location": "02DD",
+      "coordinates": {
+        "x": 81.2,
+        "y": 17.9
+      },
+      "requisites": []
+    },
     "133": {
-      "location": "02DD",
-      "coordinates": {
-        "x": 81.2,
-        "y": 17.9
-      },
-      "requisites": []
-    },
-    "134": {
-      "location": "02DD",
-      "coordinates": {
-        "x": 81.2,
-        "y": 17.9
-      },
-      "requisites": []
-    },
-    "135": {
       "location": "02DE",
       "coordinates": {
         "x": 12.8,
@@ -1237,7 +1221,7 @@
       },
       "requisites": []
     },
-    "136": {
+    "134": {
       "location": "02DE",
       "coordinates": {
         "x": 38.1,
@@ -1245,7 +1229,7 @@
       },
       "requisites": []
     },
-    "137": {
+    "135": {
       "location": "02DF",
       "coordinates": {
         "x": 0.6,
@@ -1253,23 +1237,23 @@
       },
       "requisites": []
     },
+    "136": {
+      "location": "02DF",
+      "coordinates": {
+        "x": 63.2,
+        "y": 43
+      },
+      "requisites": []
+    },
+    "137": {
+      "location": "02DF",
+      "coordinates": {
+        "x": 63.2,
+        "y": 43
+      },
+      "requisites": []
+    },
     "138": {
-      "location": "02DF",
-      "coordinates": {
-        "x": 63.2,
-        "y": 43
-      },
-      "requisites": []
-    },
-    "139": {
-      "location": "02DF",
-      "coordinates": {
-        "x": 63.2,
-        "y": 43
-      },
-      "requisites": []
-    },
-    "140": {
       "location": "02DF",
       "coordinates": {
         "x": 63.2,
