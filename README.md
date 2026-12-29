@@ -308,6 +308,13 @@ Below are the links to where the Digimon images were taken from, as well as the 
 - **Knightmon** *by ShikaSS* [Digimon Wiki](https://digitalmonster.fandom.com/pt/wiki/Knightmon?file=Knightmon_b.jpg)
 - **VenomMyotismon** *by KrytenKoro* [Digimon Wiki](https://digimon.fandom.com/wiki/VenomMyotismon?file=VenomMyotismon_b.jpg)
 - **Raidenmon** *by ShikaSS* [Digimon Wiki](https://digitalmonster.fandom.com/pt/wiki/Raidenmon?file=Raidenmon_b.jpg)
+- **Apokarimon** *by KrytenKoro* [Digimon Wiki](https://digimon.fandom.com/wiki/Apocalymon?file=Apocalymon_b.jpg)
+- **Armageddemon** *by KrytenKoro* [Digimon Wiki](https://digimon.fandom.com/wiki/Armageddemon?file=Armageddemon_b.jpg)
+- **Fujinmon** *by Kamirisu JxS* [Digimon Wiki](https://digitalmonster.fandom.com/pt/wiki/Fujinmon?file=Fujinmon_b.jpg)
+- **Suijinmon** *by ShikaSS* [Digimon Wiki](https://digitalmonster.fandom.com/pt/wiki/Suijinmon?file=Suijinmon_b.jpg)
+- **Raijinmon** *by ShikaSS* [Digimon Wiki](https://digitalmonster.fandom.com/pt/wiki/Raijinmon?file=Raijinmon_b.jpg)
+- **Galacticmon** *by Chimera-gui* [Digimon Wiki](https://digimon.fandom.com/wiki/Galacticmon?file=Galacticmon_b.jpg)
+- **MetalSeadramon(Black)** *by Me, using the follow image as inspiration* [Digimon Wiki](https://digitalmonster.fandom.com/pt/wiki/MetalSeadramon?file=MetalSeadramon_b.jpg)
 
 ### Digievolutions
 
