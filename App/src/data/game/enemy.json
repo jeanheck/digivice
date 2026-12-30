@@ -9255,6 +9255,12 @@
         ]
       },
       {
+        "id": "028A",
+        "sources": [
+          "walking"
+        ]
+      },
+      {
         "id": "028E",
         "sources": [
           "walking"
@@ -10441,6 +10447,57 @@
     "locations": [
       {
         "id": "02BE",
+        "sources": [
+          "boss"
+        ]
+      }
+    ]
+  },
+  "416": {
+    "name": "BK WarGreymon",
+    "level": 53,
+    "hp": 2784,
+    "species": "rare",
+    "rate": 0,
+    "strength": 725,
+    "defense": 580,
+    "spirit": 700,
+    "wisdom": 493,
+    "speed": 580,
+    "fire": 116,
+    "water": 116,
+    "ice": 116,
+    "wind": 116,
+    "thunder": 116,
+    "machine": 116,
+    "dark": 420,
+    "canPoison": false,
+    "poison": 0,
+    "canParalyze": false,
+    "paralyze": 0,
+    "canConfuse": false,
+    "confuse": 0,
+    "canSleep": false,
+    "sleep": 0,
+    "canKO": false,
+    "ko": 0,
+    "canDrain": true,
+    "canSteal": true,
+    "strDown": "No",
+    "defDown": "No",
+    "spdDown": "No",
+    "canEscape": false,
+    "dvexp": 53,
+    "exp": 530,
+    "bits": 1060,
+    "boss": true,
+    "regularAttackId": "noElement",
+    "techniqueId": "none",
+    "memoryId": 448,
+    "groupId": 31,
+    "locations": [
+      {
+        "id": "028B",
         "sources": [
           "boss"
         ]

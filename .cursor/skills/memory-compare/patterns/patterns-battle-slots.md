@@ -241,3 +241,10 @@ Snaps in `Tools/MemoryScanner/Snapshots/`. Wiki rows added 2026-12-29: wilds `17
 | Armageddemon `02DE` | 144 | 382 | matches wild 181 |
 | Lord MegaDeath `02DF` | 33 | 439 / 440 / 441 | Fujinmon / Suijinmon / Raijinmon; no catalog rows yet |
 | Galacticmon `02DF` | 324 | 442 / 466 / 467 | body / cannon / head; phases rewrite slot 0; no rewards through the ending |
+
+## Amaterasu Sewers and Control Room (2026-12-30)
+
+- (confirmed) `amaterasu-sewers-mega-seadramon.bin`: `028A`, group 179, memoryId 427, lv44, HP 1176 = enemy `216` MegaSeadramon(Gold).
+- (confirmed) `bk-war-greymon-1/2.bin`: `028B`, group 31, memoryId 448, lv53, HP 2784, attrs 725/580/700/493/580, resists 116 x6 + dark 420, species `0x100`. Solo win: EXP +530, bits +1060, DVEXP +10 (capped). Integrated as enemy `416` (DVEXP base 53 inferred, immunities provisional).
+- (suspected) `0x42B5A`-`0x42B65` per-group immunity bytes: poison, paralyze, confuse, sleep, KO, drain, steal, unknown, STR/DEF/SPD down, escape. Matches Datamon (group 9) and Bulbmon (group 12) `strDown`/`defDown`/`spdDown`. Group 31 = `11111 00 1 111 1`.
+

@@ -8,8 +8,16 @@ export class LocationEncounterHelper {
   private static readonly FishingPoleQuestId = "fishingPole";
   private static readonly TreeBootsQuestId = "treeBoots";
 
-  public static isAsukaSewersSafeZone(locationId: string, previousMapId: string): boolean {
-    return locationId === MapId.asukaSewers && previousMapId === MapId.undergroundPath;
+  public static isSewersSafeZone(locationId: string, previousMapId: string): boolean {
+    if (locationId === MapId.asukaSewers) {
+      return previousMapId === MapId.undergroundPath;
+    }
+
+    if (locationId === MapId.amaterasuSewers) {
+      return previousMapId === MapId.amaterasuUndergroundPath;
+    }
+
+    return false;
   }
 
   public static resolveWalkingIds(
@@ -17,7 +25,7 @@ export class LocationEncounterHelper {
     mainQuest: Quest,
     previousMapId: string,
   ): string[] {
-    if (this.isAsukaSewersSafeZone(locationId, previousMapId)) {
+    if (this.isSewersSafeZone(locationId, previousMapId)) {
       return [];
     }
 

@@ -3644,8 +3644,57 @@
     ],
     "enemies": {
       "walking": [
-        "122",
-        "123"
+        "216"
+      ]
+    }
+  },
+  "028B": {
+    "imageName": "Control Room Amaterasu",
+    "theme": "amaterasu",
+    "worldLocation": {
+      "x": 50.5,
+      "y": 43
+    },
+    "innerLocation": [
+      {
+        "location": "0272",
+        "coordinates": {
+          "x": 75,
+          "y": 77.5
+        }
+      },
+      {
+        "location": "02E1",
+        "coordinates": {
+          "x": 85.5,
+          "y": 43
+        }
+      },
+      {
+        "location": "02E0",
+        "coordinates": {
+          "x": 75,
+          "y": 40
+        }
+      },
+      {
+        "location": "028A",
+        "coordinates": {
+          "x": 89,
+          "y": 80
+        }
+      }
+    ],
+    "enemies": {
+      "boss": [
+        {
+          "id": "416",
+          "coordinates": {
+            "x": 69,
+            "y": 50
+          },
+          "labelPlacement": "below"
+        }
       ]
     }
   },
