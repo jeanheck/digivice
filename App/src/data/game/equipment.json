@@ -144,6 +144,8 @@
   },
   "99": {
     "type": "oneHandedWeapon",
+    "imageName": "OneHandSword1",
+    "price": 15000,
     "attributes": [
       {
         "attribute": "strength",
@@ -162,6 +164,8 @@
   },
   "100": {
     "type": "oneHandedWeapon",
+    "imageName": "OneHandSword1",
+    "price": 22000,
     "attributes": [
       {
         "attribute": "strength",
@@ -428,6 +432,8 @@
   },
   "113": {
     "type": "oneHandedWeapon",
+    "imageName": "Glove",
+    "price": 15000,
     "attributes": [
       {
         "attribute": "strength",
@@ -446,6 +452,8 @@
   },
   "114": {
     "type": "oneHandedWeapon",
+    "imageName": "Glove",
+    "price": 22000,
     "attributes": [
       {
         "attribute": "strength",
@@ -660,6 +668,8 @@
   },
   "125": {
     "type": "oneHandedWeapon",
+    "imageName": "Revolver",
+    "price": 15000,
     "attributes": [
       {
         "attribute": "strength",
@@ -678,6 +688,8 @@
   },
   "126": {
     "type": "oneHandedWeapon",
+    "imageName": "Revolver",
+    "price": 22000,
     "attributes": [
       {
         "attribute": "strength",
@@ -934,6 +946,8 @@
   },
   "138": {
     "type": "oneHandedWeapon",
+    "imageName": "Staff",
+    "price": 15000,
     "attributes": [
       {
         "attribute": "strength",
@@ -958,6 +972,8 @@
   },
   "139": {
     "type": "oneHandedWeapon",
+    "imageName": "Staff",
+    "price": 22000,
     "attributes": [
       {
         "attribute": "strength",
@@ -1206,6 +1222,8 @@
   },
   "150": {
     "type": "oneHandedWeapon",
+    "imageName": "Claw",
+    "price": 15000,
     "attributes": [
       {
         "attribute": "strength",
@@ -1226,6 +1244,8 @@
   },
   "151": {
     "type": "oneHandedWeapon",
+    "imageName": "Claw",
+    "price": 22000,
     "attributes": [
       {
         "attribute": "strength",
@@ -1514,6 +1534,8 @@
   },
   "164": {
     "type": "oneHandedWeapon",
+    "imageName": "OneHandSword2",
+    "price": 15000,
     "attributes": [
       {
         "attribute": "strength",
@@ -1535,6 +1557,8 @@
   },
   "165": {
     "type": "oneHandedWeapon",
+    "imageName": "OneHandSword2",
+    "price": 22000,
     "attributes": [
       {
         "attribute": "strength",
@@ -1705,6 +1729,8 @@
   },
   "173": {
     "type": "oneHandedWeapon",
+    "imageName": "Spear",
+    "price": 14000,
     "attributes": [
       {
         "attribute": "strength",
@@ -1724,6 +1750,8 @@
   },
   "174": {
     "type": "oneHandedWeapon",
+    "imageName": "Spear",
+    "price": 20000,
     "attributes": [
       {
         "attribute": "strength",
@@ -1873,6 +1901,8 @@
   },
   "180": {
     "type": "twoHandedWeapon",
+    "imageName": "DualHandSword",
+    "price": 14000,
     "attributes": [
       {
         "attribute": "strength",
@@ -1899,6 +1929,8 @@
   },
   "181": {
     "type": "twoHandedWeapon",
+    "imageName": "DualHandSword",
+    "price": 20000,
     "attributes": [
       {
         "attribute": "strength",
@@ -2053,6 +2085,8 @@
   },
   "187": {
     "type": "twoHandedWeapon",
+    "imageName": "Halberd",
+    "price": 14000,
     "attributes": [
       {
         "attribute": "strength",
@@ -2077,6 +2111,8 @@
   },
   "188": {
     "type": "twoHandedWeapon",
+    "imageName": "Halberd",
+    "price": 20000,
     "attributes": [
       {
         "attribute": "strength",
@@ -2250,6 +2286,8 @@
   },
   "196": {
     "type": "twoHandedWeapon",
+    "imageName": "Bow",
+    "price": 14000,
     "attributes": [
       {
         "attribute": "strength",
@@ -2268,6 +2306,8 @@
   },
   "197": {
     "type": "twoHandedWeapon",
+    "imageName": "Bow",
+    "price": 20000,
     "attributes": [
       {
         "attribute": "strength",
@@ -2436,6 +2476,8 @@
   },
   "204": {
     "type": "oneHandedWeapon",
+    "imageName": "Shield2",
+    "price": 15000,
     "attributes": [
       {
         "attribute": "strength",
@@ -2462,6 +2504,8 @@
   },
   "205": {
     "type": "oneHandedWeapon",
+    "imageName": "Shield2",
+    "price": 22000,
     "attributes": [
       {
         "attribute": "strength",
@@ -2663,6 +2707,8 @@
   },
   "212": {
     "type": "headArmor",
+    "imageName": "Head4",
+    "price": 15000,
     "attributes": [
       {
         "attribute": "strength",
@@ -2693,6 +2739,8 @@
   },
   "213": {
     "type": "headArmor",
+    "imageName": "Head4",
+    "price": 22000,
     "attributes": [
       {
         "attribute": "strength",
@@ -2966,6 +3014,8 @@
   },
   "223": {
     "type": "headArmor",
+    "imageName": "Head3",
+    "price": 2800,
     "attributes": [
       {
         "attribute": "defense",
@@ -2985,6 +3035,8 @@
   },
   "224": {
     "type": "headArmor",
+    "imageName": "Head3",
+    "price": 3200,
     "attributes": [
       {
         "attribute": "defense",
@@ -3202,6 +3254,8 @@
   },
   "233": {
     "type": "headArmor",
+    "imageName": "Head1",
+    "price": 5600,
     "attributes": [
       {
         "attribute": "defense",
@@ -3221,6 +3275,8 @@
   },
   "234": {
     "type": "headArmor",
+    "imageName": "Head1",
+    "price": 6800,
     "attributes": [
       {
         "attribute": "defense",
@@ -3495,6 +3551,8 @@
   },
   "246": {
     "type": "headArmor",
+    "imageName": "Head2",
+    "price": 7000,
     "attributes": [
       {
         "attribute": "defense",
@@ -3518,6 +3576,8 @@
   },
   "247": {
     "type": "headArmor",
+    "imageName": "Head2",
+    "price": 7500,
     "attributes": [
       {
         "attribute": "defense",
@@ -3797,6 +3857,8 @@
   },
   "259": {
     "type": "bodyArmor",
+    "imageName": "Armor1",
+    "price": 8500,
     "attributes": [
       {
         "attribute": "defense",
@@ -3823,6 +3885,8 @@
   },
   "260": {
     "type": "bodyArmor",
+    "imageName": "Armor1",
+    "price": 12000,
     "attributes": [
       {
         "attribute": "defense",
@@ -4103,6 +4167,8 @@
   },
   "272": {
     "type": "bodyArmor",
+    "imageName": "Armor2",
+    "price": 11000,
     "attributes": [
       {
         "attribute": "fire",
@@ -4126,6 +4192,8 @@
   },
   "273": {
     "type": "bodyArmor",
+    "imageName": "Armor2",
+    "price": 18000,
     "attributes": [
       {
         "attribute": "defense",
@@ -4478,6 +4546,8 @@
   },
   "289": {
     "type": "shield",
+    "imageName": "Shield1",
+    "price": 7000,
     "attributes": [
       {
         "attribute": "defense",
@@ -4508,6 +4578,8 @@
   },
   "290": {
     "type": "shield",
+    "imageName": "Shield1",
+    "price": 7500,
     "attributes": [
       {
         "attribute": "defense",

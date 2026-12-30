@@ -187,5 +187,24 @@
         ]
       }
     ]
+  },
+  "baiHuCardShop": {
+    "locationId": "02C7",
+    "imageName": "Divermon",
+    "phases": [
+      {
+        "mainQuestAvailabilityWindow": {
+          "starts": 0
+        },
+        "inventory": [
+          "1155",
+          "1069",
+          "1199",
+          "1108",
+          "1284",
+          "1026"
+        ]
+      }
+    ]
   }
 }

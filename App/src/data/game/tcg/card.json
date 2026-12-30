@@ -319,6 +319,7 @@
   "1069": {
     "imageName": "PaildramonII",
     "type": "white",
+    "price": 7000,
     "points": {
       "ap": 33,
       "hp": 33
@@ -637,6 +638,7 @@
   "1108": {
     "imageName": "SuperStarmon",
     "type": "blue",
+    "price": 8000,
     "points": {
       "ap": 39,
       "hp": 35
@@ -1019,6 +1021,7 @@
   "1155": {
     "imageName": "MegaKabuterimon",
     "type": "green",
+    "price": 7000,
     "points": {
       "ap": 33,
       "hp": 36
@@ -1377,6 +1380,7 @@
   "1199": {
     "imageName": "MetalGreymon",
     "type": "red",
+    "price": 7000,
     "points": {
       "ap": 34,
       "hp": 32
@@ -2070,6 +2074,7 @@
   "1284": {
     "imageName": "Shakkoumon",
     "type": "brown",
+    "price": 9000,
     "points": {
       "ap": 32,
       "hp": 34

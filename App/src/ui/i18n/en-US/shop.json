@@ -20,6 +20,9 @@
     },
     "zhuQueCardShop": {
       "name": "Card Shop"
+    },
+    "baiHuCardShop": {
+      "name": "Card Shop"
     }
   },
   "equipmentShop": {
@@ -41,6 +44,9 @@
     "byakkoArsenal": {
       "name": "Byakko Arsenal"
     },
+    "mirageArsenal": {
+      "name": "Mirage Arsenal"
+    },
     "genbuArsenal": {
       "name": "Genbu Arsenal"
     },
@@ -52,6 +58,12 @@
     },
     "zhuQueArsenal": {
       "name": "Zhu Que Arsenal"
+    },
+    "baiHuArsenal": {
+      "name": "Bai Hu Arsenal"
+    },
+    "baiHuArsenal2": {
+      "name": "Bai Hu Arsenal 2"
     },
     "zhuQuePawnshop": {
       "name": "Zhu Que Pawnshop"
@@ -81,6 +93,9 @@
     },
     "zhuQueItemShop": {
       "name": "Zhu Que Items"
+    },
+    "baiHuItemShop": {
+      "name": "Bai Hu Items"
     }
   }
 }

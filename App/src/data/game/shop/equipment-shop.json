@@ -103,6 +103,31 @@
       "278"
     ]
   },
+  "mirageArsenal": {
+    "locationId": "025B",
+    "imageName": "Gargomon",
+    "inventoryOrder": "fixed",
+    "inventory": [
+      "95",
+      "120",
+      "145",
+      "170",
+      "183",
+      "199",
+      "218",
+      "239",
+      "265",
+      "109",
+      "132",
+      "160",
+      "176",
+      "193",
+      "207",
+      "229",
+      "252",
+      "278"
+    ]
+  },
   "genbuArsenal": {
     "locationId": "026F",
     "imageName": "Gargomon",
@@ -176,6 +201,56 @@
       "231",
       "254",
       "280"
+    ]
+  },
+  "baiHuArsenal": {
+    "locationId": "02C6",
+    "imageName": "Gargomon",
+    "inventoryOrder": "fixed",
+    "inventory": [
+      "100",
+      "126",
+      "151",
+      "174",
+      "188",
+      "205",
+      "224",
+      "247",
+      "273",
+      "114",
+      "139",
+      "165",
+      "181",
+      "197",
+      "213",
+      "234",
+      "260",
+      "290"
+    ]
+  },
+  "baiHuArsenal2": {
+    "locationId": "02C4",
+    "imageName": "Gargomon",
+    "inventoryOrder": "fixed",
+    "inventory": [
+      "99",
+      "125",
+      "150",
+      "173",
+      "187",
+      "204",
+      "223",
+      "246",
+      "272",
+      "113",
+      "138",
+      "164",
+      "180",
+      "196",
+      "212",
+      "233",
+      "259",
+      "289"
     ]
   },
   "asukaPawnshop": {
