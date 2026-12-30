@@ -122,6 +122,10 @@ export class MapService {
     return MapRepository.getMapById(id).imageName;
   }
 
+  public static getWorldMapImageName(theme: MapThemeRef): string {
+    return theme === "amaterasu" ? "Amaterasu" : "Asuka";
+  }
+
   public static getWorldLocation(mapId: string): CoordinatesRaw | undefined {
     return MapRepository.getMapById(mapId).worldLocation;
   }

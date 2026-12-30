@@ -37,8 +37,7 @@ export class WikiLocationsPanelPresenter {
   ): WikiLocationsPanelViewModel {
     const locationRaw = MapRepository.getMapById(locationId);
     const worldLocation = WikiLocationsPanelPresenter.toCoordinates(locationRaw.worldLocation);
-    const worldImageName =
-      MapService.getThemeByMapId(locationId) === "amaterasu" ? "Amaterasu" : "Asuka";
+    const worldImageName = MapService.getWorldMapImageName(MapService.getThemeByMapId(locationId));
     const localImageUrl = ImageCatalog.getLocationImageUrl(locationRaw.imageName);
 
     return {

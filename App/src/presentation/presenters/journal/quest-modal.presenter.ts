@@ -92,13 +92,14 @@ export class QuestModalPresenter {
       return [];
     }
 
-    const asukaMapUrl = ImageCatalog.getLocationImageUrl("Asuka");
-    if (asukaMapUrl === null) {
+    const theme = MapService.getThemeByMapId(selectedStep.location);
+    const worldMapUrl = ImageCatalog.getLocationImageUrl(MapService.getWorldMapImageName(theme));
+    if (worldMapUrl === null) {
       return [];
     }
 
     return [
-      MapFrameSlideConverter.convert(asukaMapUrl, worldLocation, `map.${selectedStep.location}`),
+      MapFrameSlideConverter.convert(worldMapUrl, worldLocation, `map.${selectedStep.location}`),
     ];
   }
 

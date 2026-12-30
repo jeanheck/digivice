@@ -6,10 +6,9 @@ import type { SeabedDirectionViewModel } from "@/presentation/viewmodels/seabed-
 
 export class SeabedDocksPresenter {
   public static getWorldMapImageUrl(mapId: string, previousMapId: string): string | null {
-    const worldImageName =
-      MapService.resolveEffectiveTheme(mapId, previousMapId) === "amaterasu"
-        ? "Amaterasu"
-        : "Asuka";
+    const worldImageName = MapService.getWorldMapImageName(
+      MapService.resolveEffectiveTheme(mapId, previousMapId),
+    );
 
     return ImageCatalog.getLocationImageUrl(worldImageName);
   }
