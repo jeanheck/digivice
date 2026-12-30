@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, ref, watch } from "vue";
+import { computed, ref, shallowRef, watch } from "vue";
 import { useI18n } from "vue-i18n";
 import Modal from "@/ui/components/modal/Modal.vue";
 import SearchBar from "@/ui/components/search/SearchBar.vue";
@@ -86,15 +86,32 @@ const searchItems = computed(() => {
   return CircuitBoardModalPresenter.getSearchItems(translateMap, t);
 });
 
+const playerLocation = shallowRef(
+  CircuitBoardModalPresenter.resolvePlayerLocation(gameState.value.player, null),
+);
+
+watch(
+  () => {
+    const player = gameState.value.player;
+    return [player.mapId, player.mapVariant, player.seabedRoute];
+  },
+  () => {
+    playerLocation.value = CircuitBoardModalPresenter.resolvePlayerLocation(
+      gameState.value.player,
+      playerLocation.value,
+    );
+  },
+);
+
 const viewModel = computed(() => {
-  const player = gameState.value.player;
+  const location = playerLocation.value;
 
   if (navigationKind.value === "map" && selectedSearchId.value !== null) {
     return CircuitBoardModalPresenter.getSearchMapViewModel(
       selectedSearchId.value,
-      player.mapId,
-      player.mapVariant,
-      player.seabedRoute,
+      location.mapId,
+      location.mapVariant,
+      location.seabedRoute,
       selectedEntryId.value,
       translateMap,
       t,
@@ -104,9 +121,9 @@ const viewModel = computed(() => {
   if (navigationKind.value === "route" && selectedSearchId.value !== null) {
     return CircuitBoardModalPresenter.getSearchRouteViewModel(
       selectedSearchId.value,
-      player.mapId,
-      player.mapVariant,
-      player.seabedRoute,
+      location.mapId,
+      location.mapVariant,
+      location.seabedRoute,
       selectedCellMapId.value,
       translateMap,
       t,
@@ -114,9 +131,9 @@ const viewModel = computed(() => {
   }
 
   return CircuitBoardModalPresenter.getDefaultViewModel(
-    player.mapId,
-    player.mapVariant,
-    player.seabedRoute,
+    location.mapId,
+    location.mapVariant,
+    location.seabedRoute,
     selectedEntryId.value,
     translateMap,
     t,

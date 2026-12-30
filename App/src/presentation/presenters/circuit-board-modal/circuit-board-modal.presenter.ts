@@ -11,6 +11,8 @@ import type {
   CircuitBoardModalMode,
   CircuitBoardModalViewModel,
 } from "@/presentation/viewmodels/circuit-board/circuit-board-modal.viewmodel";
+import type { CircuitBoardPlayerLocationViewModel } from "@/presentation/viewmodels/circuit-board/circuit-board-player-location.viewmodel";
+import type { Player } from "@/state/models";
 import type { MobiusDesertSpecialAreaTheme } from "@/shared/types/mobius-desert-special-area-theme.type";
 
 type Translate = (key: string) => string;
@@ -18,6 +20,21 @@ type Translate = (key: string) => string;
 export class CircuitBoardModalPresenter {
   public static isInsideCircuitBoard(mapId: string): boolean {
     return MapService.getThemeByMapId(mapId) === "circuitBoard";
+  }
+
+  public static resolvePlayerLocation(
+    player: Player,
+    lastLocation: CircuitBoardPlayerLocationViewModel | null,
+  ): CircuitBoardPlayerLocationViewModel {
+    if (lastLocation !== null && MapService.getThemeByMapId(player.mapId) === "previousMap") {
+      return lastLocation;
+    }
+
+    return {
+      mapId: player.mapId,
+      mapVariant: player.mapVariant,
+      seabedRoute: player.seabedRoute,
+    };
   }
 
   public static getEntryAreaTheme(surfaceMapId: string): MobiusDesertSpecialAreaTheme {
