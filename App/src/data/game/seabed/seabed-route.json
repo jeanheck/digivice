@@ -526,6 +526,45 @@
       }
     }
   },
+  "12": {
+    "enemies": {
+      "walking": [
+        "215"
+      ]
+    },
+    "maps": {
+      "02E1-1": {
+        "emerge": [
+          {
+            "on": "topLeft",
+            "location": "0272"
+          },
+          {
+            "on": "top",
+            "location": "0272"
+          }
+        ],
+        "left": [],
+        "right": [
+          "02E0",
+          "028A"
+        ]
+      },
+      "02E0-1": {
+        "emerge": [
+          {
+            "on": "topRight",
+            "location": "028A"
+          }
+        ],
+        "left": [
+          "02E1",
+          "0272"
+        ],
+        "right": []
+      }
+    }
+  },
   "13": {
     "enemies": {
       "walking": [
