@@ -1034,10 +1034,10 @@
     "dvexp": 53,
     "bit": 1060
   },
-  "magamiPresident": {
+  "chiefOfficer": {
     "type": "npc",
     "locationId": "0288",
-    "imageName": "Magami President",
+    "imageName": "Chief Officer",
     "mainQuestAvailabilityWindow": {
       "starts": 115,
       "ends": 116

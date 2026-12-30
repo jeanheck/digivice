@@ -33,7 +33,8 @@
       },
       {
         "mainQuestAvailabilityWindow": {
-          "starts": 94
+          "starts": 94,
+          "ends": 105
         },
         "inventory": [
           "1074",
@@ -42,6 +43,33 @@
           "1120",
           "1026",
           "1058"
+        ]
+      },
+      {
+        "mainQuestAvailabilityWindow": {
+          "starts": 105,
+          "ends": 116
+        },
+        "inventory": [
+          "1114",
+          "1156",
+          "1072",
+          "1203",
+          "1248",
+          "1026"
+        ]
+      },
+      {
+        "mainQuestAvailabilityWindow": {
+          "starts": 116
+        },
+        "inventory": [
+          "1200",
+          "1115",
+          "1152",
+          "1283",
+          "1026",
+          "1029"
         ]
       }
     ]
@@ -66,7 +94,8 @@
       },
       {
         "mainQuestAvailabilityWindow": {
-          "starts": 88
+          "starts": 88,
+          "ends": 105
         },
         "inventory": [
           "1208",
@@ -75,6 +104,33 @@
           "1081",
           "1127",
           "1258"
+        ]
+      },
+      {
+        "mainQuestAvailabilityWindow": {
+          "starts": 105,
+          "ends": 116
+        },
+        "inventory": [
+          "1071",
+          "1114",
+          "1156",
+          "1072",
+          "1203",
+          "1248"
+        ]
+      },
+      {
+        "mainQuestAvailabilityWindow": {
+          "starts": 116
+        },
+        "inventory": [
+          "1071",
+          "1114",
+          "1156",
+          "1072",
+          "1203",
+          "1284"
         ]
       }
     ]
@@ -99,7 +155,8 @@
       },
       {
         "mainQuestAvailabilityWindow": {
-          "starts": 88
+          "starts": 88,
+          "ends": 105
         },
         "inventory": [
           "1208",
@@ -108,6 +165,33 @@
           "1081",
           "1127",
           "1258"
+        ]
+      },
+      {
+        "mainQuestAvailabilityWindow": {
+          "starts": 105,
+          "ends": 116
+        },
+        "inventory": [
+          "1208",
+          "1071",
+          "1200",
+          "1115",
+          "1203",
+          "1248"
+        ]
+      },
+      {
+        "mainQuestAvailabilityWindow": {
+          "starts": 116
+        },
+        "inventory": [
+          "1071",
+          "1114",
+          "1156",
+          "1072",
+          "1203",
+          "1284"
         ]
       }
     ]
@@ -156,7 +240,8 @@
     "phases": [
       {
         "mainQuestAvailabilityWindow": {
-          "starts": 0
+          "starts": 0,
+          "ends": 116
         },
         "inventory": [
           "1029",
@@ -165,6 +250,19 @@
           "1163",
           "1120",
           "1026"
+        ]
+      },
+      {
+        "mainQuestAvailabilityWindow": {
+          "starts": 116
+        },
+        "inventory": [
+          "1155",
+          "1074",
+          "1201",
+          "1108",
+          "1152",
+          "1284"
         ]
       }
     ]
